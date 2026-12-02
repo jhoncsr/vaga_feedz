@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <source>
-  <lastBuildDate>Wed, 02 Dec 2026 17:16:41 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 18:15:15 GMT</lastBuildDate>
   <publisherUrl>https://www.totvs.com/</publisherUrl>
   <publisher>TOTVS</publisher>
-  <expectedJobCount><![CDATA[4201]]></expectedJobCount>
+  <expectedJobCount><![CDATA[4198]]></expectedJobCount>
   <job>
     <partnerJobId><![CDATA[1fa7930a-744d-4fe3-8b53-fc94f93c0ee0]]></partnerJobId>
     <partnerRequisitionId><![CDATA[1fa7930a-744d-4fe3-8b53-fc94f93c0ee0]]></partnerRequisitionId>
@@ -998,6 +998,26 @@ Salário + Produtividade;</li></ul>]]></description>
     <companyId><![CDATA[228296]]></companyId>
     <city><![CDATA[Joinville]]></city>
     <state><![CDATA[Santa Catarina]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[564a7414-5280-445e-9dbf-3d473d19c83c]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[564a7414-5280-445e-9dbf-3d473d19c83c]]></partnerRequisitionId>
+    <company><![CDATA[TOTVS]]></company>
+    <title><![CDATA[[Cyber] Analista em Segurança de Aplicações Pleno - AppSec | Corporativo (Remoto)]]></title>
+    <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um Analista de Security By Design para atuar de forma estratégica e operacional na gestão de vulnerabilidades em aplicações, na análise de reportes externos (Bug Bounty / divulgação responsável) e na comunicação de riscos de Security by Design, apoiando os times de produto na prevenção de incidentes e no desenvolvimento seguro das soluções TOTVS.<br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />O QUE VOCÊ VAI FAZER:<br /><ul><li>Gestão de Vulnerabilidades em Aplicações: Priorizar, acompanhar e assegurar a remediação de vulnerabilidades identificadas em sistemas e aplicações, trabalhando em parceria próxima com os times de desenvolvimento e produto.</li><li>Divulgação Responsável e Bug Bounty: Analisar, validar (triagem) e classificar reportes de vulnerabilidades enviados por pesquisadores externos e programas de Bug Bounty, conduzindo o fluxo de divulgação responsável até a correção.</li><li>Comunicados de Riscos (Security by Design): Elaborar e disseminar comunicados técnicos e executivos sobre riscos de segurança, alertas de vulnerabilidades críticas e recomendações preventivas para as squads de produto.</li><li>Governança e Indicadores: Manter registros atualizados do ciclo de vida das vulnerabilidades nos processos estabelecidos e gerar indicadores (KPIs) para acompanhar a evolução da maturidade e do SLA de correção</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><b>O QUE ESPERAMOS DE VOCÊ:</b><b><br /></b><ul><li>Formação: Ensino Superior completo ou em andamento nas áreas de Tecnologia da Informação, Segurança da Informação ou correlatas.</li><li>Experiência: Vivência consolidada na área de Segurança da Informação, com experiência prática em segurança de aplicações (AppSec), gestão de vulnerabilidades em software e atuação junto a times de desenvolvimento.</li><li>Processos de gestão de vulnerabilidades em aplicações (triagem, classificação de severidade/CVSS, acompanhamento de SLA e validação de correção).</li><li>Análise e resposta a programas de Bug Bounty e processos de Divulgação Responsável (CVD).</li><li>Conceitos de Security by Design, Privacy by Design e ciclo de vida de desenvolvimento seguro (SSDLC).</li><li>Familiaridade com ferramentas de análise de segurança de código e aplicações (SAST, DAST, SCA ou IAST) e vulnerabilidades web/API (OWASP Top 10).</li><li>Noções de arquitetura e design de soluções em nuvem e ambientes corporativos.</li><li>Conhecimento em automação de fluxos e integração de ferramentas (APIs, scripts ou plataformas low-code/no-code) e uso aplicado de IA generativa/agentes para produtividade em AppSec. </li><li>Idiomas: Inglês técnico (leitura e escrita para análise de reportes de pesquisadores, documentações de CVEs e comunicados).</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13361/cyber-analista-em-seguranca-de-aplicacoes-pleno-appsec-corporativo-remoto?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[228296]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
+    <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
@@ -4513,26 +4533,6 @@ avaliação de performance, treinamentos e outros);</li><li>Conhecimento em mode
     <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Desenvolver e sustentar funcionalidades de software, que agreguem valor ao produto, garantindo a satisfação do cliente dentro da área de atuação<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Desenvolver soluções técnicas de média complexidade, com nível de supervisão moderado e pouco apoio, através do desenvolvimento de requisitos de softwares utilizando-se das tecnologias envolvidas no projeto; <br /></li><li>Compreender a arquitetura do software e ser capaz de atuar nela através da análise de seus componentes, organização e funcionalidades; <br /></li><li>Criar testes de média complexidade, sejam estes manuais ou automatizados, que cubram o comportamento desejado dos componentes técnicos desenvolvidos utilizando os requisitos e ferramentas de testes; <br /></li><li>Documentar as etapas de desenvolvimento realizando o registro do desenvolvimento nas ferramentas de versionamento e documentação; <br /></li><li>Trabalhar com o time de desenvolvimento para encontrar soluções de negócio, arquitetura e desenho através da comunicação e trocas de conhecimento; <br /></li><li>Manter a qualidade do software verificando os processos, ferramentas e boas práticas disponíveis para o produto e tecnologia utilizados; <br /></li><li>Orientar desenvolvedores de menor senioridade apoiando suas dúvidas, disseminando seu conhecimento, desenhando e arquitetando soluções ou indicando documentação de apoio; <br /></li><li>Detalhar requisitos de baixa e média complexidade através do contato com clientes e áreas envolvidas no projeto/atendimento; <br /></li><li>Utiliza frameworks já definidos para o desenvolvimento de soluções</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Formação: : Superior completo em tecnologia e afins. </li></ul><ul><li>Lógica de Programação; <br /></li><li>Banco de Dados – nível intermediário; <br /></li><li>Linguagem de programação utilizada pelo time (exemplo: ADVLP, PO.UI, Angular); <br /></li><li>Fundamento em testes unitários; <br /></li><li>Arquitetura web – nível básico; <br /></li><li>Métodos ágeis de desenvolvimento de software – desejável nível Intermediário; <br /></li><li>Regras de negócio do Protheus e seus módulos.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Universidade em Rede TOTVS, uma universidade Corporativa com conteúdos e certificações gratuitos para cada pessoa colaboradora;</li><li>Programa +Saudáveis, que cuida de cada TOTVER com assessoria e ações voltadas para o bem estar em corpo, mente e finanças pessoais;</li><li>Programa +Vantagens, a maior rede de descontos da América Latina, exclusivos para nossas pessoas colaboradoras;</li><li>Programa + Cuidado, programa de apoio pessoal para pessoas colaboradoras e familiares, com orientações em diversas especialidades como: psicologia, serviço social, pet consultoria...</li><li>Einstein Conecta, benefício de orientação médica online pelos médicos do Hospital Israelita Albert Einstein, totalmente gratuito;</li><li>Plano de saúde e odontológico;</li><li>Vale refeição e / ou alimentação;</li><li>Vale transporte e fretados em algumas estações do metrô;</li><li>Licença maternidade e paternidade estendida;</li><li>Espaço de lactário;</li><li>Bicicletário;</li><li>Vestiário;</li><li>Seguro de vida;</li><li>Auxílio creche;</li><li>Previdência privada;</li><li>Escritório que estimula a criatividade e produtividade com ambientes para lanches, salas de jogos, mesas de bilhar e poltronas para relaxar;</li><li>Gympass.</li></ul><br />]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/9092/tech-engenharia-de-software-pleno-advpl-ti?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[228296]]></companyId>
-    <city><![CDATA[São Paulo]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[4eadbcdf-bda3-464c-ba9b-9fa765e5a96f]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[4eadbcdf-bda3-464c-ba9b-9fa765e5a96f]]></partnerRequisitionId>
-    <company><![CDATA[TOTVS]]></company>
-    <title><![CDATA[[RIG] Especialista em Automação de IA]]></title>
-    <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Transformar o mapeamento de processos de Relações Governamentais Institucionais em um ecossistema de Inteligência Artificial. O objetivo central é construir uma "fábrica de automação e posicionamentos", traduzindo o conhecimento técnico e institucional em fluxos automatizados. Além disso, será responsável por garantir que a IA gere minutas de alta qualidade, permitindo que as áreas técnicas atuem como revisoras estratégicas, eliminando o esforço de construção de textos do zero.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Compreender todos os processos da área de Relações Institucionais e governamentais, tanto do core da área, quanto os administrativos;</li><li>Projetar e implementar agentes de IA (via CrewAI, LangChain ou similares) focados na automação do ciclo de RIG, garantindo que a tecnologia suporte o fluxo de trabalho desenhado;</li><li>Atuar como ponte entre os especialistas de RIG e as áreas técnicas, demonstrando forte capacidade analítica para "traduzir" premissas políticas e regulatórias complexas em desenvolvimento de automações utilizando inteligência artificial;</li><li>Gerenciar o ciclo de vida dos modelos, realizando testes rápidos e ajustes contínuos nos agentes com base no feedback das áreas de negócios, mantendo uma mentalidade de melhoria constante do produto;</li><li>Garantir que o output da IA seja fluido e útil, com foco total na experiência do revisor final, assegurando que o texto gerado respeite o tom de voz e o rigor técnico da companhia;</li><li>Conectar as soluções de IA via Python e APIs aos sistemas de gestão e comunicação da empresa (Salesforce, Teams, Slack), garantindo fluidez no workflow;</li><li>Estabelecer KPIs para monitorar a assertividade das minutas e o ganho de produtividade real da área.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Nível avançado em frameworks de agentes, técnicas de Prompt Engineering (Chain of Thought, Few-shot) e aplicação prática de LLMs (GPT-4, Gemini, Claude);</li><li>Proficiência em Python para automação de scripts, tratamento de dados e consumo de APIs;</li><li>Conhecimento intermediário em estruturação de bases de conhecimento, incluindo Vector Databases e implementação de RAG (Retrieval-Augmented Generation);</li><li>Experiência avançada em design de workflows, automação de processos e identificação de gargalos operacionais;</li><li>Graduação em Engenharia, Ciência da Computação, Sistemas de Informação ou áreas correlatas com foco em tecnologia e desenvolvimento de soluções;</li><li>Familiaridade com o ambiente regulatório ou processos de relações governamentais será um diferencial, embora o foco da atuação seja estritamente tecnológico.</li></ul><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Universidade em Rede TOTVS, uma universidade Corporativa com conteúdos e certificações gratuitos para cada pessoa colaboradora;</li><li>Programa +Saudáveis, que cuida de cada TOTVER com assessoria e ações voltadas para o bem estar em corpo, mente e finanças pessoais;</li><li>Programa +Vantagens, a maior rede de descontos da América Latina, exclusivos para nossas pessoas colaboradoras;</li><li>Programa + Cuidado, programa de apoio pessoal para pessoas colaboradoras e familiares, com orientações em diversas especialidades como: psicologia, serviço social, pet consultoria...</li><li>Einstein Conecta, benefício de orientação médica online pelos médicos do Hospital Israelita Albert Einstein, totalmente gratuito;</li><li>Plano de saúde e odontológico;</li><li>Vale refeição e / ou alimentação;</li><li>Vale transporte e fretados em algumas estações do metrô;</li><li>Licença maternidade e paternidade estendida;</li><li>Espaço de lactário;</li><li>Bicicletário;</li><li>Vestiário;</li><li>Seguro de vida;</li><li>Auxílio creche;</li><li>Previdência privada;</li><li>Escritório que estimula a criatividade e produtividade com ambientes para lanches, salas de jogos, mesas de bilhar e poltronas para relaxar;</li><li>Gympass.</li></ul><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/9926/rig-especialista-em-automacao-de-ia?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[228296]]></companyId>
     <city><![CDATA[São Paulo]]></city>
     <state><![CDATA[São Paulo]]></state>
@@ -8324,26 +8324,6 @@ Idioma/Suporte de Idioma (inglês/coreano).
       </salary>
     </salaries>
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[81395a90-56f5-4e48-900c-8b69ae643916]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[81395a90-56f5-4e48-900c-8b69ae643916]]></partnerRequisitionId>
-    <company><![CDATA[Spotlar]]></company>
-    <title><![CDATA[Analista de Sucesso do Cliente]]></title>
-    <posterEmail><![CDATA[marina.freitas@spotlar.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um Analista de Experiência do Cliente que será o guardião da experiência do cliente B2C na Spotlar. Este profissional executará todo o processo de relacionamento pós-venda, realizando a gestão e acompanhamento de todas as etapas da jornada: do contrato até o pós entrega de chaves, a fim de garantir o acompanhamento e a satisfação do cliente. Seu papel é assegurar que a jornada de transformar um imóvel na planta em um apartamento pronto para morar seja fluída, transparente e encantadora.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Atuar como o ponto focal de relacionamento com os clientes B2C em toda a esteira e no pós-vendas.</li><li>Realizar o onboarding dos novos clientes, alinhando expectativas e explicando as etapas da jornada Spotlar.</li><li>Acompanhar a evolução dos projetos de interiores e obras junto às equipes internas, mantendo o cliente informado e esclarecendo dúvidas.</li><li>Identificar e solucionar proativamente possíveis dúvidas durante a jornada, agindo como facilitador entre o cliente e as áreas técnicas.</li><li>Monitorar indicadores de saúde do cliente e satisfação (como NPS), colhendo feedbacks para melhoria contínua dos processos.</li><li>Garantir o sucesso na entrega final do imóvel, assegurando que o resultado esteja alinhado à expectativa do cliente.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Experiência mínima de 2 anos em Customer Success (CS), Experiência do Cliente (CX) ou pós-venda consultivo.</li><li>Excelente comunicação verbal e escrita (capacidade de traduzir termos técnicos para o cliente).</li><li>Habilidade de negociação e gestão de conflitos com foco em solução de problemas.</li><li>Organização e capacidade de gerenciar múltiplos clientes/projetos simultaneamente.</li><li>Ensino Superior completo (Administração, Marketing, Comunicação, Engenharia de produção, Arquitetura ou áreas correlatas).</li></ul><br /><br /><b>Benefícios</b><br /><br />Plano de saúde Unimed;Vale refeição R$ 34,00 por dia útil;<br />Gympass;<br />Conexa saúde;<br />Day off de aniversário.<br /><br /><br /><br /><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/spotlar/71/analista-de-sucesso-do-cliente?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[75055670]]></companyId>
-    <city><![CDATA[Florianópolis]]></city>
-    <state><![CDATA[Santa Catarina]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
   </job>
   <job>
     <partnerJobId><![CDATA[3ec01271-ba7c-474b-823b-1d84c4dcac46]]></partnerJobId>
@@ -18839,6 +18819,26 @@ Comprometimento com prazos e qualidade.</li></ul><br /><br /><b>Benefícios</b><
     <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[4cfe06e1-4e40-4596-8831-d8ed2ac3fd19]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[4cfe06e1-4e40-4596-8831-d8ed2ac3fd19]]></partnerRequisitionId>
+    <company><![CDATA[EasyChef Foods]]></company>
+    <title><![CDATA[Assistente de Controle de Estoque]]></title>
+    <posterEmail><![CDATA[lais.rosseto@easychef.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de um(a) <strong>Assistente de Controle de Estoque</strong> para integrar nosso time de Logística e Operações!Esse profissional será responsável por apoiar o controle e a gestão dos estoques, garantindo a precisão das informações, a organização das movimentações e a integridade dos produtos. Buscamos alguém organizado, atento aos detalhes e comprometido com a eficiência dos processos.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar o controle de entradas, saídas e movimentações internas de mercadorias.</li><li>Executar contagens físicas, inventários cíclicos e gerais, identificando possíveis divergências.</li><li>Conferir notas fiscais e documentos de recebimento, verificando quantidades, lotes e validades.</li><li>Monitorar a validade dos produtos, contribuindo para a prevenção de perdas.</li><li>Acompanhar a organização e o armazenamento adequado dos produtos.</li><li>Apoiar os processos de separação, conferência e expedição de mercadorias.</li><li>Investigar e reportar divergências, avarias e inconsistências de estoque.</li><li>Manter atualizados os registros, planilhas e controles de movimentação.</li><li>Realizar lançamentos e ajustes no sistema, conforme os procedimentos internos.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Realizar o controle de entradas, saídas e movimentações internas de mercadorias.</li><li>Executar contagens físicas, inventários cíclicos e gerais, identificando possíveis divergências.</li><li>Conferir notas fiscais e documentos de recebimento, verificando quantidades, lotes e validades.</li><li>Monitorar a validade dos produtos, contribuindo para a prevenção de perdas.</li><li>Acompanhar a organização e o armazenamento adequado dos produtos.</li><li>Apoiar os processos de separação, conferência e expedição de mercadorias.</li><li>Investigar e reportar divergências, avarias e inconsistências de estoque.</li><li>Manter atualizados os registros, planilhas e controles de movimentação.</li><li>Realizar lançamentos e ajustes no sistema, conforme os procedimentos internos.</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vemsereasy/32/assistente-de-controle-de-estoque?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[47033991]]></companyId>
+    <city><![CDATA[Camboriú]]></city>
+    <state><![CDATA[Santa Catarina]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[dfd5c755-0bdc-4a7e-918f-0026d532bcf9]]></partnerJobId>
     <partnerRequisitionId><![CDATA[dfd5c755-0bdc-4a7e-918f-0026d532bcf9]]></partnerRequisitionId>
     <company><![CDATA[EasyChef Foods]]></company>
@@ -20083,58 +20083,6 @@ Remuneração variável.
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[06949f5a-ece2-4473-a4d9-936f4278b87f]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[06949f5a-ece2-4473-a4d9-936f4278b87f]]></partnerRequisitionId>
-    <company><![CDATA[Vexia]]></company>
-    <title><![CDATA[Analista de Redes e Telecomunicações]]></title>
-    <posterEmail><![CDATA[emanuele.lima.partner@vexia.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Para nós, Excelência , Talento Humano , Integridade , Cliente  e Atitude de Dono  são mais do que palavras; são as bases que orientam nosso dia a dia na Vexia.<br /><br /><br />♿️ Aqui valorizamos e incentivamos a diversidade! Esta oportunidade está aberta para pessoas com deficiência (PCDs)<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><li>Realizar a <strong>sustentação e suporte ao ambiente de Redes e Telecomunicações</strong> da Vexia e de seus clientes.
-</li>
-<li>
-Administrar e prestar suporte a <strong>equipamentos e soluções de rede</strong>, atuando com Fortinet, Cisco, Huawei e HP.
-</li>
-<li>
-Monitorar a infraestrutura de rede por meio de ferramentas como <strong>Zabbix</strong>, identificando e atuando na resolução de incidentes.
-</li>
-<li>
-Realizar atividades básicas de <strong>administração do Active Directory</strong>, incluindo gestão de usuários e grupos.
-</li>
-<li>
-Atender e acompanhar <strong>chamados e incidentes</strong>, cumprindo SLAs e processos ITIL, além de atuar em GMUD e demais rotinas de gestão de mudanças.</li><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Graduação em TI ou correlatas.</li><li>Vivência profissional na área de redes e telecomunicações.</li><li>Conhecimento em FortiNet.</li></ul><br /><br /><b>Benefícios</b><br /><br />Modalidade Contratação PJ]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vexia/79/analista-de-redes-e-telecomunicacoes?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[15212290]]></companyId>
-    <city><![CDATA[Americana]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[f2a82715-8892-4785-9785-0b9dbaac4850]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[f2a82715-8892-4785-9785-0b9dbaac4850]]></partnerRequisitionId>
-    <company><![CDATA[Vexia]]></company>
-    <title><![CDATA[Líder Técnico em RH/DP]]></title>
-    <posterEmail><![CDATA[emanuele.lima.partner@vexia.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Para nós, Excelência , Talento Humano , Integridade , Cliente  e Atitude de Dono  são mais do que palavras; são as bases que orientam nosso dia a dia na Vexia.<br /><br /><br />♿️ Aqui valorizamos e incentivamos a diversidade! Esta oportunidade está aberta para pessoas com deficiência (PCDs)<br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Liderança da equipe de RH e gestão de clientes.</li><li>Ser referência técnica de folha de pagamento, férias, rescisões, admissões e benefícios.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Superior completo em Administração, Recursos Humanos ou áreas correlatas.</li><li>Conhecimentos em sistemas de operação de folha de pagamento.</li><li>Vivência profissional com a área de departamento pessoal.</li><li>Bagagem de liderança em equipes de RH.</li></ul><br /><br /><b>Benefícios</b><br /><br />Modalidade Contratação PJ]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vexia/86/lider-tecnico-em-rh-dp?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[15212290]]></companyId>
-    <city><![CDATA[Americana]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[78967352-01d9-4f45-baed-2f34c7b01402]]></partnerJobId>
     <partnerRequisitionId><![CDATA[78967352-01d9-4f45-baed-2f34c7b01402]]></partnerRequisitionId>
     <company><![CDATA[Vexia]]></company>
@@ -20155,26 +20103,6 @@ Atender e acompanhar <strong>chamados e incidentes</strong>, cumprindo SLAs e pr
     <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[2a663af4-a84f-499c-8e2c-7c6110ab8a68]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[2a663af4-a84f-499c-8e2c-7c6110ab8a68]]></partnerRequisitionId>
-    <company><![CDATA[Vexia]]></company>
-    <title><![CDATA[Analista Contábil]]></title>
-    <posterEmail><![CDATA[emanuele.lima.partner@vexia.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Para nós, Excelência , Talento Humano , Integridade , Cliente  e Atitude de Dono  são mais do que palavras; são as bases que orientam nosso dia a dia na Vexia.<br /><br /><br />♿️ Aqui valorizamos e incentivamos a diversidade! Esta oportunidade está aberta para pessoas com deficiência (PCDs) <br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Fechamentos contábil mensal</li><li>Cálculos de equivalências patrimoniais e controles de investimentos</li><li>Conciliações contábeis</li><li>Apuração de IRPJ e CSLL (lucro real)</li><li>Elaboração e entrega de ECD e ECF</li><li>Prestar atendimento ao cliente, esclarecendo dúvidas sobre processos contábeis;</li><li>Elaborar e atualizar controles e relatórios em planilhas para acompanhamento das atividades contábeis;</li><li>Prestar suporte em diversas atividades da área Contábil.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Superior em Ciências Contábeis ou áreas correlatas;</li><li>Conhecimento em Office, principalmente Excel;</li><li>Disponibilidade para atuar de Segunda à Sexta das 08:00 às 17:48 em modelo de trabalho Híbrido, com presença no escritório em Americana-SP três vezes por semana.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Assistência Médica;</li><li>Vale Alimentação/Vale Refeição (Ifood Beneficios);</li><li>Vale Transporte ou Vale Combustível;</li><li>Wellhub (Gympass); </li><li>Programa de bem-estar (Starbem e Avus).</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vexia/81/analista-contabil?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[15212290]]></companyId>
-    <city><![CDATA[Americana]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[2492292d-57fc-44fd-b954-f3faaaf32d51]]></partnerJobId>
     <partnerRequisitionId><![CDATA[2492292d-57fc-44fd-b954-f3faaaf32d51]]></partnerRequisitionId>
     <company><![CDATA[Vexia]]></company>
@@ -20182,26 +20110,6 @@ Atender e acompanhar <strong>chamados e incidentes</strong>, cumprindo SLAs e pr
     <posterEmail><![CDATA[emanuele.lima.partner@vexia.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Para nós, Excelência , Talento Humano , Integridade , Cliente  e Atitude de Dono  são mais do que palavras; são as bases que orientam nosso dia a dia na Vexia.<br /><br /><br />♿️ Aqui valorizamos e incentivamos a diversidade! Esta oportunidade está aberta para pessoas com deficiência (PCDs) <br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Apurações de Impostos Fiscais (ICMS. IPI, PIS, COFINS, IRPJ, CSLL, Impostos retidos) - Empresas de Lucro Real/Presumido/Simples Nacional;</li><li>Elaborações e entregas em elaboração e entregas de obrigações acessórias;</li><li>Prestar atendimento ao cliente, esclarecendo dúvidas sobre processos fiscais;</li><li>Elaborar e atualizar controles e relatórios em planilhas para acompanhamento das atividades fiscais;</li><li>Prestar suporte em diversas atividades da área Fiscal.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Superior em Administração, Ciências Contábeis ou áreas correlatas;</li><li>Conhecimento em Office, principalmente Excel;</li><li>Disponibilidade para atuar de Segunda à Sexta das 08:00 às 17:48 em modelo de trabalho Híbrido, com presença no escritório em Americana-SP três vezes por semana.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Assistência Médica;</li><li>Vale Alimentação/Vale Refeição (Ifood Beneficios);</li><li>Vale Transporte ou Vale Combustível;</li><li>Wellhub (Gympass); </li><li>Programa de bem-estar (Starbem e Avus).</li></ul>]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vexia/80/analista-fiscal?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[15212290]]></companyId>
-    <city><![CDATA[Americana]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[0deb847a-bdf3-4cc7-a64d-c382bc68046c]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[0deb847a-bdf3-4cc7-a64d-c382bc68046c]]></partnerRequisitionId>
-    <company><![CDATA[Vexia]]></company>
-    <title><![CDATA[Analista Adm Pessoal]]></title>
-    <posterEmail><![CDATA[emanuele.lima.partner@vexia.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Para nós, Excelência , Talento Humano , Integridade , Cliente  e Atitude de Dono  são mais do que palavras; são as bases que orientam nosso dia a dia na Vexia.<br /><br /><br />♿️ Aqui valorizamos e incentivamos a diversidade! Esta oportunidade está aberta para pessoas com deficiência (PCDs) <br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Acompanhamento das atividades de folha de pagamento, benefícios, rescisões, férias, homologações e admissões.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Superior em Administração, Recursos Humanos ou áreas correlatas;</li><li>Conhecimento em Office, principalmente Excel;</li><li>Conhecimento em sistema Metadados Flow, Vibe, Admissão Digital;</li><li>Disponibilidade para atuar presencialmente em Campinas/SP.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Assistência Médica;</li><li>Vale Alimentação/Vale Refeição (Ifood Beneficios);</li><li>Vale Transporte ou Vale Combustível;</li><li>Wellhub (Gympass); </li><li>Programa de bem-estar (Starbem e Avus).</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vexia/76/analista-adm-pessoal?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[15212290]]></companyId>
     <city><![CDATA[Americana]]></city>
     <state><![CDATA[São Paulo]]></state>
@@ -20244,26 +20152,6 @@ Atender e acompanhar <strong>chamados e incidentes</strong>, cumprindo SLAs e pr
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vexia/65/assistente-contabil?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[15212290]]></companyId>
     <city><![CDATA[Americana]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[ecf6892b-19b7-471f-b21b-44aa86da9e35]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[ecf6892b-19b7-471f-b21b-44aa86da9e35]]></partnerRequisitionId>
-    <company><![CDATA[Vexia]]></company>
-    <title><![CDATA[Auxiliar Técnico em Informática]]></title>
-    <posterEmail><![CDATA[emanuele.lima.partner@vexia.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br /> Você é apaixonado(a) pelo que faz, tem atitude de dono e está sempre em busca de novos desafios? Nós queremos conhecer você!<br /><br /><br /> Na Vexia, estamos sempre à procura de talentos para se juntarem à nossa equipe. Nossa empresa é o lugar ideal para você que deseja fazer parte de um time inovador, colaborativo e que preze pela excelência.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Recebimento, conferência e lançamento de notas fiscais de fornecedores no sistema do cliente, validando pedido, valores e vencimentos.</li><li>Organização de documentos e planilhas de controle.</li><li>Interface com fornecedores para divergências, cobranças e envio de documentação.</li><li>Controle de inventário de ativos e emissão de termos de responsabilidade de equipamentos.</li><li>Conferência de faturas recorrentes (telefonia, links, licenças e serviços) contra contrato.</li><li>Controle de contratos, licenças e garantias de TI: vigências, renovações e vencimentos.</li><li>Abertura e acompanhamento de requisições e pedidos de compra de TI, incluindo apoio em cotações.</li><li>Acompanhamento do fluxo de aprovação e pagamento junto ao Financeiro e Suprimentos, tratando pendências.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Superior cursando em Tecnologia da Informação, Ciência da Computação, Engenharia ou áreas afins;</li><li>Disponibilidade para atuar em SP (Marginal Pinheiros) presencialmente de 2 a 3x por semana.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Assistência Médica;</li><li>Vale Alimentação/Vale Refeição;</li><li>Vale Transporte ou Vale Combustível;</li><li>Wellhub (Gympass).</li></ul><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vexia/83/auxiliar-tecnico-em-informatica?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[15212290]]></companyId>
-    <city><![CDATA[São Paulo]]></city>
     <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
@@ -37209,26 +37097,6 @@ alta performance, esta vaga é para você! Vamos conversar? <br /><br /><b>Resp
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[ebeed675-cd0d-4392-a749-9b554bd315ab]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[ebeed675-cd0d-4392-a749-9b554bd315ab]]></partnerRequisitionId>
-    <company><![CDATA[Delta Sucroenergia]]></company>
-    <title><![CDATA[Motorista Cavalo Mecânico]]></title>
-    <posterEmail><![CDATA[giovanna.esmeralda@deltasucroenergia.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />A Delta Sucroenergia está em busca de um(a) profissional engajado(a) para se juntar à nossa equipe! Se você é apaixonado(a) pelo agronegócio, tem experiência na função e busca um ambiente de trabalho dinâmico e desafiador, essa pode ser a oportunidade ideal para você. Vem ser Delta!<br /><br /><b>Responsabilidades e atribuições</b><br /><br />-<br /><br /><b>Requisitos e qualificações</b><br /><br /><li>Ensino fundamental completo.</li><li>CNH categoria E válida.</li><li>Residir em Conceição das Alagoas - MG.</li><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Remuneração Competitiva</li><li>Vale Alimentação</li><li>Plano de Saúde </li><li>Plano Odontológico</li><li>Refeitório</li><li>Transporte Fretado</li><li>Convênio com farmácias, universidades e clubes</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasdelta/1982/motorista-cavalo-mecanico?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[2796119]]></companyId>
-    <city><![CDATA[Conceição das Alagoas]]></city>
-    <state><![CDATA[Minas Gerais]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[d5da80f9-beb0-4738-8438-ce2cef36c525]]></partnerJobId>
     <partnerRequisitionId><![CDATA[d5da80f9-beb0-4738-8438-ce2cef36c525]]></partnerRequisitionId>
     <company><![CDATA[Delta Sucroenergia]]></company>
@@ -39075,6 +38943,35 @@ Grande parte do trabalho é conversa direta com a equipe de TI do cliente. Saber
     <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[bb2fed70-ef28-462a-915f-5a8f0324a4fd]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[bb2fed70-ef28-462a-915f-5a8f0324a4fd]]></partnerRequisitionId>
+    <company><![CDATA[Colégio Lerote]]></company>
+    <title><![CDATA[PROFESSOR(A) DE LÍNGUA PORTUGUESA-REDAÇÃO]]></title>
+    <posterEmail><![CDATA[recursoshumanos@lerote.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />É apaixonado(a) pela Língua Portuguesa e deseja transformar a aprendizagem em uma experiência inspiradora? Estamos em busca de um(a) Professor(a) de Redação criativo(a), comprometido(a) e apaixonado(a) pela educação, que queira desenvolver habilidades, estimular o pensamento crítico e fazer a diferença na formação dos nossos alunos. Venha fazer parte da nossa equipe e construir histórias por meio da educação!<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Planejar e desenvolver aulas e materiais didáticos alinhados à proposta pedagógica e à faixa etária dos alunos;</li><li>Ministrar aulas de forma dinâmica, criativa e didática, estimulando o interesse pela aprendizagem;</li><li>Acompanhar e avaliar o desenvolvimento acadêmico e socioemocional dos estudantes;</li><li>Elaborar atividades de reforço e desenvolver projetos educativos;</li><li>Orientar os alunos quanto aos hábitos de estudo, organização e convivência;</li><li>Participar de reuniões pedagógicas, planejamentos e formações continuadas;</li><li>Colaborar na realização de eventos escolares e atividades extracurriculares.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Formação superior em Letras – Português;</li><li>Experiência no ensino de Redação, com domínio de técnicas de produção textual e interpretação;</li><li>Conhecimento em metodologias ativas e práticas pedagógicas inovadoras;</li><li>Habilidade na elaboração de materiais didáticos e atividades que estimulem a criatividade, a argumentação e o pensamento crítico dos estudantes;</li><li>Domínio da norma-padrão da Língua Portuguesa, das regras gramaticais e dos diferentes gêneros textuais;</li><li>Boa comunicação, didática e habilidade para engajar os alunos no processo de aprendizagem;</li><li>Facilidade de relacionamento interpessoal, trabalho em equipe e colaboração com a equipe pedagógica;</li><li>Interesse em participar de projetos educacionais e buscar constantemente o aprimoramento de suas práticas docentes.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul>
+ <li>Salário acima do valor do mercado;</li>
+ <li>Vale transporte (cartão SETUT);</li>
+ <li>Plano de saúde (Intermed);</li>
+ <li>Plano odontológico ( Unimed Odonto);</li>
+ <li>Parceria com SESC;</li>
+ <li>Clube de descontos exclusivo;</li>
+ <li>Curso de inglês on-line (plataforma Edify);</li>
+ <li>Espaço para refeições e descanso.</li>
+</ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/lerotetrabalheconosco/57/professor-a-de-lingua-portuguesa-redacao?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[77041440]]></companyId>
+    <city><![CDATA[Teresina]]></city>
+    <state><![CDATA[Piauí]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[ce2d8009-cee7-4caf-bd45-a0b69fc3eaf9]]></partnerJobId>
     <partnerRequisitionId><![CDATA[ce2d8009-cee7-4caf-bd45-a0b69fc3eaf9]]></partnerRequisitionId>
     <company><![CDATA[Colégio Lerote]]></company>
@@ -40050,26 +39947,6 @@ organização e senso de responsabilidade.<br /><br /><b>Benefícios</b><br /><b
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[cca02b1d-5632-46c4-b38c-7fbd074150e0]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[cca02b1d-5632-46c4-b38c-7fbd074150e0]]></partnerRequisitionId>
-    <company><![CDATA[Grupo Weiku]]></company>
-    <title><![CDATA[Auxiliar de instalação]]></title>
-    <posterEmail><![CDATA[rh06@weiku.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de um Auxiliar de Instalação de Esquadrias de PVC para integrar nossa equipe dinâmica e colaborativa. Este profissional atuará ao lado de um instalador experiente, auxiliando na instalação de esquadrias de PVC, com foco em aprender e desenvolver suas habilidades para, futuramente, tornar-se um instalador.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Auxiliar o instalador na preparação e organização do local de instalação.</li><li>Transportar e manusear os materiais e ferramentas necessárias para a instalação.</li><li>Apoiar na montagem e fixação das esquadrias de PVC conforme as especificações técnicas.</li><li>Aprender técnicas de instalação sob a orientação do instalador, visando o desenvolvimento profissional.</li><li>Contribuir para a limpeza e manutenção do local de trabalho após a instalação.</li><li>Seguir as normas de segurança no trabalho, garantindo um ambiente seguro para todos.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Desejo de aprender e desenvolver novas habilidades na área de instalação de esquadrias.</li><li>Capacidade de trabalhar em equipe e seguir instruções.</li><li>Boa disposição física para atividades que exigem esforço.</li><li>Comprometimento com a qualidade e a excelência no atendimento ao cliente.</li><li>Disponibilidade para viagens.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Oportunidade de desenvolvimento profissional e crescimento na empresa.</li><li>Ambiente de trabalho colaborativo e acolhedor.</li><li>Treinamento e suporte contínuo para aprimoramento das habilidades.</li><li>Pacote de benefícios compatível com o mercado.</li></ul><br /><br />Se você busca uma oportunidade para iniciar sua carreira e desenvolver-se em uma empresa líder no setor de aberturas, a Weiku do Brasil é o lugar certo para você! <br /><br />Envie seu currículo e venha fazer parte do nosso time de sucesso.<br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/grupoweiku/122/auxiliar-de-instalacao?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[3772730]]></companyId>
-    <city><![CDATA[Ijuí]]></city>
-    <state><![CDATA[Rio Grande do Sul]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[49068dec-a1bf-429f-baf1-37ca28d8d1e3]]></partnerJobId>
     <partnerRequisitionId><![CDATA[49068dec-a1bf-429f-baf1-37ca28d8d1e3]]></partnerRequisitionId>
     <company><![CDATA[Grupo Weiku]]></company>
@@ -40080,52 +39957,6 @@ organização e senso de responsabilidade.<br /><br /><b>Benefícios</b><br /><b
     <companyId><![CDATA[3772730]]></companyId>
     <city><![CDATA[Pomerode]]></city>
     <state><![CDATA[Santa Catarina]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[7688d479-50e6-4aec-96b2-05f66ca78e0d]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[7688d479-50e6-4aec-96b2-05f66ca78e0d]]></partnerRequisitionId>
-    <company><![CDATA[Grupo Weiku]]></company>
-    <title><![CDATA[Instalador]]></title>
-    <posterEmail><![CDATA[rh06@weiku.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de um Auxiliar de Instalação de Esquadrias de PVC para integrar nossa equipe dinâmica e colaborativa. Este profissional atuará ao lado de um instalador experiente, auxiliando na instalação de esquadrias de PVC, com foco em aprender e desenvolver suas habilidades para, futuramente, tornar-se um instalador.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Auxiliar o instalador na preparação e organização do local de instalação.</li><li>Transportar e manusear os materiais e ferramentas necessárias para a instalação.</li><li>Apoiar na montagem e fixação das esquadrias de PVC conforme as especificações técnicas.</li><li>Aprender técnicas de instalação sob a orientação do instalador, visando o desenvolvimento profissional.</li><li>Contribuir para a limpeza e manutenção do local de trabalho após a instalação.</li><li>Seguir as normas de segurança no trabalho, garantindo um ambiente seguro para todos.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Desejo de aprender e desenvolver novas habilidades na área de instalação de esquadrias.</li><li>Capacidade de trabalhar em equipe e seguir instruções.</li><li>Boa disposição física para atividades que exigem esforço.</li><li>Comprometimento com a qualidade e a excelência no atendimento ao cliente.</li><li>Disponibilidade para viagens.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Oportunidade de desenvolvimento profissional e crescimento na empresa.</li><li>Ambiente de trabalho colaborativo e acolhedor.</li><li>Treinamento e suporte contínuo para aprimoramento das habilidades.</li><li>Pacote de benefícios compatível com o mercado.</li></ul><br /><br />Se você busca uma oportunidade para iniciar sua carreira e desenvolver-se em uma empresa líder no setor de aberturas, a Weiku do Brasil é o lugar certo para você! <br /><br />Envie seu currículo e venha fazer parte do nosso time de sucesso.<br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/grupoweiku/81/instalador?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[3772730]]></companyId>
-    <city><![CDATA[Araçariguama]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[56551968-153a-4e34-b7b8-8e07afc67e33]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[56551968-153a-4e34-b7b8-8e07afc67e33]]></partnerRequisitionId>
-    <company><![CDATA[Cardeal Distribuidora]]></company>
-    <title><![CDATA[VENDEDOR - CARUARU]]></title>
-    <posterEmail><![CDATA[ricardo.cosme@cardealdistribuidora.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Garantir por meio da execução de rotina básica do PDV, o
-cumprimento das metas de vendas de acordo com métricas de sell-out e cobertura;
-Prospectar novos clientes; e apoiar o financeiro no controle da inadimplência.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />1- Planejar as atividades que serão desempenhadas no dia. 2- Verificar no PDV o estoque disponível e a correta
-exposição dos produtos <br />3- Identificar oportunidades de negócios (ponto extra,
-ampliação de participação e mix ). <br />4- Tomar a iniciativa de venda. <br />5- Prospectar novos clientes. <br />6- Apoiar o financeiro no controle da inadimplência.<br />7- Participar de reuniões<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />* Ensino médio completo *  Experiência prévia com atendimento
-ao cliente e reposição de mercadoria <br />* Residir na região <br />* Disponibilidade para viagens<br />* CNH<br />* Transporte Próprio<br />* Conhecimento em
-informática básica<br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Depreciação</li><li>Auxilio combustível</li><li>Auxilio alimentação</li><li>Comissão e premiações</li><li>Totalpass</li><li>Cesta de Natal</li></ul><br /><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/cardealdistribuidoravagas/726/vendedor-caruaru?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[11322443]]></companyId>
-    <city><![CDATA[Caruaru]]></city>
-    <state><![CDATA[Pernambuco]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
@@ -53029,6 +52860,59 @@ função, a critério do seu superior imediato.</li></ul><br /><br /><br /><br /
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[dad0a090-48bb-4f0d-98f6-7bb786421823]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[dad0a090-48bb-4f0d-98f6-7bb786421823]]></partnerRequisitionId>
+    <company><![CDATA[OSS Hospital do Tricentenário]]></company>
+    <title><![CDATA[CONDUTOR DE AMBULÂNCIA  - HOSPITAL BRITES DE ALBUQUERQUE | OLINDA-PE]]></title>
+    <posterEmail><![CDATA[wilmarosa@live.com]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><b>Período de inscrição: 02</b><b> a 04/12/2026 até às 16h</b><br /><b><br /></b><br />Tipo de Contrato: <b>Por prazo indeterminado</b> <br /> Regime/Jornada de Trabalho: <b>Plantonista ou Diarista 42h semanais</b> <br /><b>Salário: Compatível praticado na instituição</b> <br /><b><br /></b><br /><b>01 Vaga imediata + Cadastro de Reserva (Validade de 6 meses)</b><br /><br /><b><br /></b><br /><b>VAGAS EXTENSIVAS A PESSOAS COM DEFICIÊNCIA (PCD)</b><b></b><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul>
+ <li> Conduzir ambulâncias em vias urbanas e
+     rodoviárias, seguindo normas de trânsito e protocolos de segurança, para
+     garantir o transporte seguro de pacientes, equipes e materiais;</li>
+ <li>Verificar os itens essenciais do veículo, como nível de óleo,
+     combustível, freios, pneus e iluminação, por meio de checklist
+     pré-estabelecido, para assegurar o pleno funcionamento e evitar falhas
+     durante os deslocamentos;</li>
+ <li>Zelar pela limpeza interna e externa da ambulância,
+     em parceria com a equipe de higienização, para manter o ambiente
+     sanitariamente adequado e confortável aos usuários;</li>
+ <li> Acompanhar sempre que acionado os profissionais de saúde durante o
+     transporte de pacientes, prestando suporte na movimentação e acomodação
+     dos mesmos, para contribuir com a segurança e o bem-estar durante o
+     trajeto;</li>
+ <li> Registrar as ocorrências, rotas e quilometragem dos
+     atendimentos em formulários físicos ou sistemas digitais, com precisão e
+     clareza, para manter o controle e rastreabilidade das atividades
+     realizadas;</li>
+ <li>Comunicar-se com a central de regulação e com a equipe
+     assistencial por meio de rádio ou telefone, seguindo os fluxos
+     operacionais, para otimizar o tempo de resposta e garantir a efetividade
+     no transporte;</li>
+ <li>Realizar o abastecimento da ambulância em postos
+     autorizados, conforme programação e orientações recebidas, para manter o
+     veículo disponível e pronto para uso;</li>
+ <li>Reportar falhas mecânicas ou necessidades de manutenção à equipe
+     responsável, sempre que detectado, de forma imediata e detalhada, para
+     prevenir acidentes e preservar a funcionalidade da frota;</li>
+ <li>Executar
+     outras tarefas correlatas ao cargo ou função, a critério do seu superior
+     imediato. </li>
+</ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Fundamental Completo;</li><li>Experiência mínima de 6 (seis) meses comprovada como Condutor de Ambulância;</li><li>Curso de Condutores de
+Veículos de Emergência atualizado, oferecidos por instituições reconhecidas pelo Detran;</li><li>Possuir Carteira Nacional de Habilitação CNH <b>atualizada</b> na categoria D ou E.</li><li>Ter acima de 21 anos de idade.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Refeitório;</li><li>Seguro de Vida;</li><li>Assistência Médica Hapvida (opcional);</li><li>Assistência Odontológica (opcional);</li><li>Cartão de Benefícios Bullla;</li><li>Credenciamento com o SESC;</li><li>Vale Transporte (opcional). </li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagashtri/343/condutor-de-ambulancia-hospital-brites-de-albuquerque-olinda-pe?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[75944743]]></companyId>
+    <city><![CDATA[Olinda]]></city>
+    <state><![CDATA[Pernambuco]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[dcbee784-972c-476f-a1cf-0b561f420ca6]]></partnerJobId>
     <partnerRequisitionId><![CDATA[dcbee784-972c-476f-a1cf-0b561f420ca6]]></partnerRequisitionId>
     <company><![CDATA[OSS Hospital do Tricentenário]]></company>
@@ -56609,26 +56493,6 @@ em Fonoaudiologia.<br /><br /><b>Benefícios</b><br /><br /><ul><li>Totalpass </
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[b6c9f2c1-45ff-407c-85cf-00cb96ce6550]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[b6c9f2c1-45ff-407c-85cf-00cb96ce6550]]></partnerRequisitionId>
-    <company><![CDATA[Liga Álvaro Bahia Contra a Mortalidade Infantil - LABCMI]]></company>
-    <title><![CDATA[TECNICO DE ENFERMAGEM | HMG]]></title>
-    <posterEmail><![CDATA[lais.sena@labcmi.org.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um profissional comprometido, responsável e dedicado para atuar como <b>Técnico(a) de Enfermagem </b>no Centro Cirúrgico, do Hospital Martagão Gesteira.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Preparar a sala cirúrgica antes dos procedimentos, organizando materiais, instrumentais e equipamentos conforme tipo de cirurgia e especialidade.</li><li>Auxiliar a equipe cirúrgica durante o procedimento, atuando como circulante de sala, garantindo suporte às necessidades da equipe e segurança do paciente.</li><li>Conferir materiais, instrumentais e equipamentos antes, durante e após o procedimento, assegurando disponibilidade e funcionamento adequado.</li><li>Realizar a contagem de materiais cirúrgicos (compressas, gazes, instrumentais), em conjunto com a equipe, garantindo segurança e prevenção de eventos adversos.</li><li>Auxiliar no posicionamento do paciente em mesa cirúrgica, conforme orientação do enfermeiro, garantindo conforto e prevenção de lesões.</li><li>Apoiar na aplicação do checklist de cirurgia segura, conforme protocolo institucional.</li><li>Encaminhar e acompanhar materiais para exames intraoperatórios (ex.: anatomia patológica), garantindo identificação e acondicionamento corretos.</li><li>Encaminhar materiais e instrumentais utilizados para a CME, conforme fluxo institucional.</li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br />Curso Técnico em Enfermagem completo. Necessário possuir registro ativo no COREN. <br /><br /><br /><b>Benefícios</b><br /><br />* Plano de saúde e odontológico; <br />* Refeitório na unidade;<br />* Total Pass; <br />* Day Off no aniversário; <br />* Desconto em redes de farmácias;<br />* Desconto em cursos de graduação e pós-graduação.<br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/labcmicarreira/4848/tecnico-de-enfermagem-hmg?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[24910672]]></companyId>
-    <city><![CDATA[Salvador]]></city>
-    <state><![CDATA[Bahia]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[aab8ed9c-2019-472a-b4fb-67611c3cc796]]></partnerJobId>
     <partnerRequisitionId><![CDATA[aab8ed9c-2019-472a-b4fb-67611c3cc796]]></partnerRequisitionId>
     <company><![CDATA[Liga Álvaro Bahia Contra a Mortalidade Infantil - LABCMI]]></company>
@@ -58464,6 +58328,26 @@ Pacote Office e CRM (Salesforce, Pipedrive ou similar).</li></ul><br /><br /><b>
     <companyId><![CDATA[1204811]]></companyId>
     <city><![CDATA[Rio de Janeiro]]></city>
     <state><![CDATA[Rio de Janeiro]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[ee6cb08c-84d6-4bf5-9973-3c41b1320d05]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[ee6cb08c-84d6-4bf5-9973-3c41b1320d05]]></partnerRequisitionId>
+    <company><![CDATA[Pensalab]]></company>
+    <title><![CDATA[TÉCNICO I - ÓLEO & GÁS | INSTRUMENTAÇÃO]]></title>
+    <posterEmail><![CDATA[william.calderaro@pensalab.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de um profissional com perfil técnico em Instrumentação para atuar em atividades de manutenção preventiva e corretiva em campo, além de prestar suporte a equipamentos analíticos utilizados nos contratos da REPLAN.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar testes e calibrações para validar o equipamento em manutenção interna;</li><li>Realizar check-lists (entrada e saída da manutenção) de equipamentos vendidos para clientes, garantindo que e entrega de todos os acessórios de compra e proposta aprovada, em conjunto com PEC;</li><li>Realizar manutenção preventiva e corretiva em analisadores de combustível (gasolina, diesel, água e gases);</li><li>Atuar em campo dentro da refinaria, acompanhando inspeções, testes e intervenções nos equipamentos;</li><li>Executar atividades em altura e em ambientes industriais com condições variadas de luminosidade e temperatura;</li><li>Seguir rigorosamente os procedimentos de segurança, normas técnicas e exigências da refinaria;</li><li>Participar de atendimentos emergenciais e chamados de manutenção quando necessário.</li></ul><br /><br /><br /><br /><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Curso Técnico concluído na área de Elétrica, Eletrônica, Instrumentação, Automação ou áreas correlatas.</li><li>Registro ativo no CFT.</li><li>Conhecimento técnico em eletrônica e interpretação de processos industriais.</li><li>Conhecimento básico de inglês para consulta de manuais e equipamentos importados.</li><li>Disponibilidade para atividades em campo, trabalho ao ar livre e em altura.</li><li>Perfil comprometido, com iniciativa, interesse em desenvolvimento técnico e disposição para aprendizado contínuo.</li><li>Local de trabalho: Paulínia/SP (Refinaria);</li><li>Horário: Segunda a sexta-feira, das 7h15 às 17h03;</li></ul><br /><br /><b>Benefícios</b><br /><br /><li>VR/VA (Cartão Caju);</li><li>Refeição no local sem desconto;</li><li>Assistência médica Unimed;</li><li>Seguro de Vida;</li><li>Vale-transporte ou transporte fretado apenas para moradores de Paulínia e Cosmópolis;</li><li><b>Local de trabalho: </b>Paulínia/SP (Refinaria);</li><li><b>Horário: </b>Segunda a sexta-feira, das 7h15 às 17h03;</li><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/pensalab/146/tecnico-i-oleo-gas-instrumentacao?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[1204811]]></companyId>
+    <city><![CDATA[Paulínia]]></city>
+    <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
@@ -61465,70 +61349,6 @@ marketplaces e ferramentas de rastreamento/logística.<br /><br /><br /><b>Benef
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[462a3c3b-530d-4eaa-9686-59c44292288b]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[462a3c3b-530d-4eaa-9686-59c44292288b]]></partnerRequisitionId>
-    <company><![CDATA[Dancor Indústria Mecânica]]></company>
-    <title><![CDATA[ASSISTENTE DE TI]]></title>
-    <posterEmail><![CDATA[evelyn.andrade@dancor.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Se você é movido por tecnologia, gosta de resolver problemas e tem interesse em atuar com sistemas integrados, essa oportunidade é para você!
-Aqui na Dancor, valorizamos profissionais comprometidos, colaborativos e que buscam a excelência em cada detalhe, atuando em um ambiente dinâmico, desafiador e cheio de possibilidades.<div style="text-align:justify"><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><div style="text-align:justify"><ul><li>Prestar suporte de primeiro nível no sistema ERP implantado, orientando na sua correta utilização e identificando possíveis  oportunidades de melhoria;</li><li>Efetuar a manutenção do cadastro de usuários no sistema ERP;</li><li>Auxiliar no levantamento das necessidades de sistemas e na implementação de melhorias;</li><li>Dar suporte aos usuários, relativamente aos sistemas utilizados e integrados com o sistema ERP;</li><li>Auxiliar na manutenção dos aplicativos e providenciar modificações, quando necessário;</li><li>Realizar suporte aos usuários, via telefone e/ou remotamente via software específico;</li><li>Auxiliar no controle e mapeamento de processos internos referente ao sistema ERP;</li><li>Realizar a administração dos chamados do sistema ERP.</li></ul><br /><div style="text-align:justify"><div style="text-align:left"><br /><br /><br /><br /><br /><b>Requisitos e qualificações</b><br /><br />•Cursando ensino superior a partir do 2º período em Tecnologia da Informação, Análise e Desenvolvimento de Sistemas (ADS), Sistemas de Informação, Ciência da Computação, Engenharia de Software , Banco de Dados e Gestão da Tecnologia da Informação.<br /><br />•Experiência- De 1 a 2 anos de experiência em atividades relacionadas à área de TI, preferencialmente com suporte a usuários, sistemas ERP<br /><br />•Atuação
-presencial em Campo Grande (RJ).<br /><br /><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Plano de Saúde;</li><li>Plano Odontológico;</li><li>Refeição no local ;</li><li>Vale Alimentação;</li><li>Participação nos Lucros e Resultados (PLR);</li><li>Vale-transporte conforme legislação vigente;</li><li>Estacionamento no local;</li><li>Convênio com instituições de ensino, autoescola, academias e outros parceiros;</li><li>Seguro de Vida em grupo e assistência funeral.</li></ul><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasdancor/34/assistente-de-ti?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[1255967]]></companyId>
-    <city><![CDATA[Rio de Janeiro]]></city>
-    <state><![CDATA[Rio de Janeiro]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[b517b0a1-fcef-47d7-93a7-b01e66dab1b6]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[b517b0a1-fcef-47d7-93a7-b01e66dab1b6]]></partnerRequisitionId>
-    <company><![CDATA[Dancor Indústria Mecânica]]></company>
-    <title><![CDATA[ESTAGIÁRIO DE TI]]></title>
-    <posterEmail><![CDATA[evelyn.andrade@dancor.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Está em busca de iniciar sua carreira em Tecnologia da Informação? Temos uma oportunidade para você!
-Estamos com vaga para <strong>Estagiário de TI</strong> e buscamos pessoas comprometidas, organizadas e com vontade de aprender. Você atuará no suporte inicial aos usuários, auxílio na manutenção de equipamentos, instalação e configuração de softwares, além de apoiar no funcionamento dos sistemas e redes.
-Oferecemos um ambiente colaborativo, com foco no aprendizado e desenvolvimento profissional.
-Venha crescer com a gente! <br /><br /><b>Responsabilidades e atribuições</b><br /><br /><li>Auxiliar no suporte técnico inicial aos usuários;
-</li>
-<li>
-Apoiar na manutenção preventiva e corretiva de hardware (desktops, notebooks e periféricos);
-</li>
-<li>
-Auxiliar na instalação, configuração e atualização de sistemas operacionais (Windows e Linux) e aplicativos;
-</li>
-<li>
-Apoiar na configuração e manutenção de redes (LAN, WLAN e IP);
-</li>
-<li>
-Auxiliar nos processos de backup e recuperação de dados;
-</li>
-<li>
-Apoiar na instalação e configuração de softwares corporativos conforme as necessidades da empresa.</li><br /><br /><b>Requisitos e qualificações</b><br /><br />•Cursando
-Ensino Superior em Tecnologia da Informação.<br />
-
-•Disponibilidade
-para atuar no modelo presencial, em Campo Grande-RJ.<br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Refeição no local; </li><li>Vale-transporte conforme legislação vigente;         </li><li>Estacionamento no local;          </li><li>Convênio com instituições de ensino, autoescola, academias e outros parceiros;  </li><li>Seguro de Vida em grupo e assistência funeral.</li></ul><br /><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasdancor/33/estagiario-de-ti?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[1255967]]></companyId>
-    <city><![CDATA[Rio de Janeiro]]></city>
-    <state><![CDATA[Rio de Janeiro]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[cfdeb1c0-2817-42b0-867d-5f34aa2b627f]]></partnerJobId>
     <partnerRequisitionId><![CDATA[cfdeb1c0-2817-42b0-867d-5f34aa2b627f]]></partnerRequisitionId>
     <company><![CDATA[Dancor Indústria Mecânica]]></company>
@@ -61536,40 +61356,6 @@ para atuar no modelo presencial, em Campo Grande-RJ.<br /><br /><br /><b>Benefí
     <posterEmail><![CDATA[evelyn.andrade@dancor.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Se você possui perfil analítico, atenção aos detalhes e busca uma oportunidade para desenvolver sua carreira na área de Controladoria, essa vaga é para você!Aqui na Dancor, valorizamos profissionais comprometidos, colaborativos e orientados a resultados, que contribuam para a melhoria contínua dos processos e para a geração de informações confiáveis para a tomada de decisão.<br />Buscamos um(a) Analista de Controladoria Júnior para atuar no controle, acompanhamento e análise dos custos da empresa, apoiando a elaboração de relatórios gerenciais, indicadores de desempenho e análises financeiras. O profissional será responsável por contribuir com a apuração de custos, conciliações, inventários, fechamento mensal e suporte às áreas de negócio, garantindo a qualidade das informações e auxiliando na eficiência e rentabilidade da organização.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><li>Realizar análises e controles relacionados à contabilidade de custos e controladoria gerencial;</li><li>Garantir a correta apropriação e rateio dos custos diretos, indiretos, fixos e variáveis aos centros de custo e produtos;</li><li>Conciliar saldos de estoques físicos e contábeis, acompanhando inventários cíclicos e anuais e atuando na identificação e correção de divergências;</li><li>Apoiar as análises de variações de custos, comparando os resultados realizados com o orçamento previsto;</li><li>Identificar oportunidades de redução de desperdícios e otimização de recursos, contribuindo para a melhoria da eficiência operacional;</li><li>Prestar suporte na formação de preços de produtos e serviços, assegurando a margem de contribuição estabelecida pela companhia;</li><li>Elaborar análises de rentabilidade por produto, cliente e unidade de negócio;</li><li>Desenvolver e manter dashboards, indicadores e relatórios gerenciais voltados para custos e desempenho operacional;</li><li>Monitorar KPIs da área, como custo unitário, evolução de gastos fixos e eficiência produtiva;</li><li>Apoiar as rotinas de fechamento mensal e consolidação de informações gerenciais;</li><li>Interagir com as áreas Contábil, Financeira, Comercial e Operacional para coleta, validação e análise de dados;</li><li>Contribuir para a melhoria contínua dos processos e controles internos da área de Controladoria.</li><br /><br /><b>Requisitos e qualificações</b><br /><br /><li>Graduação completa em Ciências Contábeis, Administração;</li><li>Experiência mínima de 2 anos em atividades relacionadas à Controladoria, Custos, Contabilidade Gerencial;</li><li>Conhecimento intermediário ou avançado em Excel;</li><br /><br /><b>Benefícios</b><br /><br /><ul><li>Plano de Saúde;         </li><li>Plano Odontológico;          </li><li>Refeição no local ;</li><li>Vale Alimentação; </li><li>Participação nos Lucros e Resultados (PLR);  </li><li>Vale-transporte conforme legislação vigente;         </li><li>Estacionamento no local;          </li><li>Convênio com instituições de ensino, autoescola, academias e outros parceiros;</li><li> Seguro de Vida em grupo e assistência funeral.</li></ul>]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasdancor/30/analista-de-controladoria-junior?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[1255967]]></companyId>
-    <city><![CDATA[Rio de Janeiro]]></city>
-    <state><![CDATA[Rio de Janeiro]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[e6efe919-061f-41ee-ae93-76eaa921539d]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[e6efe919-061f-41ee-ae93-76eaa921539d]]></partnerRequisitionId>
-    <company><![CDATA[Dancor Indústria Mecânica]]></company>
-    <title><![CDATA[ANALISTA DE SISTEMAS PLENO]]></title>
-    <posterEmail><![CDATA[evelyn.andrade@dancor.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Se você é proativo, gosta de novos desafios e busca uma oportunidade para desenvolver suas habilidades em um ambiente dinâmico, essa oportunidade é para você!
-Aqui na Dancor, valorizamos profissionais comprometidos, colaborativos e que acreditam no aprendizado contínuo e no trabalho em equipe.
-Buscamos um(a) Analista de TI Pleno para atuar no desenvolvimento, implantação e sustentação dos sistemas de informação da empresa, garantindo o bom funcionamento das soluções tecnológicas e apoiando as áreas de negócio com eficiência e segurança.<br /><br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />•	Monitorar o bom funcionamento e segurança da rede e dos softwares, inclusive ERP; mapeando processos e executando procedimentos para melhoria de desempenho de sistema.<br />•	Implantar e administrar sistemas e bancos de dados e rotinas de segurança;<br />•	Preparar informações para a operação de sistemas, participando ativamente dos processos planejados no calendário anual da empresa, como o inventário; <br />•	Efetuar a manutenção do cadastro de usuários no sistema ERP;<br />•	Coletar informações e estudar a viabilidade dos serviços de processamento de dados requisitados pelas diversas áreas, estruturando e extraindo relatórios do ERP conforme demanda;<br />•	Analisar a utilização dos softwares nas diversas áreas da Dancor, identificando as necessidades de aprimoramento e customização a fim de atender às necessidades do negócio;<br />•	Acompanhar a confecção e controle dos manuais e de toda a documentação de sistemas e programas, conforme os padrões e metodologias usuais na área de TI, visando a segurança e eficiência na utilização dos sistemas implantados;<br />•	Realizar a administração dos chamados do Sistema ERP e prestar suporte técnico, orientando os usuários de sistemas;<br />•	Treinar usuários em novos sistemas implantados, acompanhando todo o processo e avaliando os resultados do treinamento e a adequada utilização dos sistemas pelos usuários;<br />•	Elaborar e analisar relatórios de gestão de indicadores da área;<br />•	Manter-se atualizado com as tendências e desenvolvimentos tecnológicos, auxiliando na pesquisa novas soluções de informática no mercado, adequando-as às necessidades da Dancor.<br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino superior completo em cursos da área de Tecnologia da Informação, como: Análise e Desenvolvimento de Sistemas, Sistemas de Informação, Ciência da Computação, Engenharia de Software, Banco de Dados ou Gestão da Tecnologia da Informação;
-</li><li>
-Experiência profissional entre 3 e 4 anos na área;
-</li><li>
-Experiência comprovada com implantação, manutenção e suporte do ERP Protheus;
-</li></ul>
-
-
-<ul><li>
-Sólido conhecimento e domínio do ERP Protheus, incluindo atividades de manutenção, parametrização, treinamento e suporte aos usuários.</li><li>Disponibilidade para atuar presencialmente em Campo Grande/RJ.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Plano de Saúde;         </li><li>Plano Odontológico;          </li><li>Refeição no local ;</li><li>Vale
-Alimentação; </li><li>Participação nos Lucros e Resultados (PLR);  </li><li>Vale-transporte conforme legislação vigente;         </li><li>Estacionamento no local;          </li><li>Convênio com instituições de ensino,
-autoescola, academias e outros parceiros;</li><li> Seguro de Vida em grupo e assistência
-funeral.</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasdancor/21/analista-de-sistemas-pleno?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[1255967]]></companyId>
     <city><![CDATA[Rio de Janeiro]]></city>
     <state><![CDATA[Rio de Janeiro]]></state>
@@ -61605,33 +61391,6 @@ Realizar outras tarefas de apoio pertinentes ao setor.</li></ul><br /><br /><b>R
 </li><li>
 Ensino Médio em curso ou concluído;</li><li>Disponibilidade para atuar presencialmente em Campo Grande/RJ.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Plano de Saúde;</li><li>Plano Odontológico;</li><li>Refeição no local e Vale Alimentação;</li><li>Estacionamento;</li><li>Convênios com insitutuições de ensino, autoescola, academias e outros;</li><li>Seguro de Vida em grupo e assistência funeral.</li></ul>]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasdancor/16/jovem-aprendiz?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[1255967]]></companyId>
-    <city><![CDATA[Rio de Janeiro]]></city>
-    <state><![CDATA[Rio de Janeiro]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[3c309468-a93b-46c2-818d-96867bf824d5]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[3c309468-a93b-46c2-818d-96867bf824d5]]></partnerRequisitionId>
-    <company><![CDATA[Dancor Indústria Mecânica]]></company>
-    <title><![CDATA[ESTAGIÁRIO DE PROCESSOS]]></title>
-    <posterEmail><![CDATA[gisele.souza@dancor.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Se você é organizado, analítico e tem interesse em aprender sobre processos industriais, essa oportunidade é para você! A Dancor busca um Estagiário de Processos proativo, com vontade de se desenvolver em um ambiente dinâmico, apoiando na análise, melhoria e monitoramento das rotinas de manufatura.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><li>Apoiar no mapeamento e análise de processos industriais para identificação de melhorias e redução de custos.</li><li>Realizar estudos de tempos
-     (cronoanálise) e métodos em atividades produtivas.</li><li>Auxiliar no desenvolvimento de
-     relatórios técnicos e indicadores de desempenho (KPIs).</li><li>Acompanhar testes e
-     implementações de novas soluções ou tecnologias no chão de fábrica.</li><li>Colaborar na atualização e
-     criação de documentação técnica, como manuais de operação e instruções de
-     trabalho.</li><li>Auxiliar nas rotinas administrativas.</li><li>Ser uma facilitadora do programa 5S’s;</li><li>Contribuir para a identificação de problemas e
-proposição de soluções técnicas criativas.</li><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Cursando Engenharia de Produção, Engenharia Mecânica, Engenharia Elétrica, Engenharia de Automação e Controle (a partir do 5º período)</li><li>
-Conhecimento intermediário em Pacote Office (Excel, Word, PowerPoint).</li><li>Disponibilidade para atuar presencialmente em Campo Grande/RJ.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Refeição no local;</li><li>Vale transporte e Estacionamento;</li><li>Convênio com instutuições de ensino, autoescola, academias e outros;</li><li>Seguro de Vida em grupo e assistência funeral.</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasdancor/10/estagiario-de-processos?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[1255967]]></companyId>
     <city><![CDATA[Rio de Janeiro]]></city>
     <state><![CDATA[Rio de Janeiro]]></state>
@@ -73723,6 +73482,26 @@ P6 (nível consulta). </li></ul><br /><br /><br /><b>Benefícios</b><br /><br />
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[443e6b68-5192-4fba-8b42-333362a4e3c2]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[443e6b68-5192-4fba-8b42-333362a4e3c2]]></partnerRequisitionId>
+    <company><![CDATA[CTA Engenharia Ambiental Ltda]]></company>
+    <title><![CDATA[TÉCNICO DE PLANEJAMENTO DE OBRAS]]></title>
+    <posterEmail><![CDATA[milena.barbosa@ctaengenharia.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Análise e assessoria técnica de intervenções em campo na unidade de tratatamento de gás, localizado em Linhares/ES.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><div style="text-align:center">• Participar, sob demanda, da elaboração em análises de risco de intervenções;<br /><div style="text-align:center">• Identificar e dirimir eventuais impedimentos para a programação de intervenções importantes e para execução dos serviços programados;<br /><div style="text-align:center">• Propor alternativas de execução de serviços; <br /><div style="text-align:center">• Assessorar na análise de montagem de andaimes tipo especiais;<br /><div style="text-align:center">• Verificar implementação de listas de tarefas em manutenção de equipamentos diversos<br /><div style="text-align:center">• Verificar e comparar os tempos de execução reais com os tempos padrão <br /><div style="text-align:center">• Consolidar atualização do avanço físico dos serviços;<br /><div style="text-align:center">• Elaborar croquis preliminares para ajustes de campo;<br /><div style="text-align:center">• Apoiar na otimização do planejamento de serviços em campo;<br /><div style="text-align:center">• Assessorar tecnicamente na contratação de pequenos serviços;<br /><div style="text-align:center">• Avaliar otimização do cronograma dos serviços;<br /><div style="text-align:center">• Triar os projetos recebidos e encaminhar às empresas prestadoras de serviço.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li><b>Formação: </b>Nível técnico em Eletrotécnica, Eletrônica, Automação, Mecânica, Edificações e Mecatrônica, com registro no respectivo Conselho de Classe.<br /></li></ul><br /><b>Requisitos:</b><br /><ul><li>Experiência com setor de óleo e gás;<br /></li><li>Conhecimentos básicos em sistemas integrados de gestão empresarial (SAP ERP e/ou SAP/4 HANA);</li></ul><br /><br /><br /><b>Benefícios</b><br /><br />Plano de Saúde e Odontológico | Seguro de Vida em Grupo | Vale Refeição ou alimentação | Vale transporte | Parceria com instituição de ensino e idioma<br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasctaengenharia/440/tecnico-de-planejamento-de-obras?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[14023532]]></companyId>
+    <city><![CDATA[Linhares]]></city>
+    <state><![CDATA[Espírito Santo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[9bfc1de7-d11f-4088-a7e3-f6caf3b7931b]]></partnerJobId>
     <partnerRequisitionId><![CDATA[9bfc1de7-d11f-4088-a7e3-f6caf3b7931b]]></partnerRequisitionId>
     <company><![CDATA[CTA Engenharia Ambiental Ltda]]></company>
@@ -79098,6 +78877,26 @@ Organização e atenção aos detalhes.</li></ul><br /><br /><b>Benefícios</b><
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[b5fa2265-1ff9-488b-a73d-b4b2c8b17ebb]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[b5fa2265-1ff9-488b-a73d-b4b2c8b17ebb]]></partnerRequisitionId>
+    <company><![CDATA[Universo E-commerce]]></company>
+    <title><![CDATA[Analista de CRM Júnior]]></title>
+    <posterEmail><![CDATA[greyce.pinheiro@universoecommerce.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de uma pessoa <b>Analista de CRM Júnior</b> para atuar na gestão e operação de estratégias de relacionamento para clientes de e-commerce. Essa pessoa será responsável por acompanhar uma carteira de 4 a 6 clientes, atuando desde o planejamento dos calendários de campanhas até a execução, análise de resultados e apresentação dos indicadores. Buscamos alguém com interesse em CRM, e-commerce, retenção e performance, que tenha perfil organizado e analítico, boa comunicação e vontade de entender o negócio dos clientes para transformar dados e comportamentos em estratégias de relacionamento que contribuam para retenção, recompra e geração de receita.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />Gerenciar uma carteira de 4 a 6 clientes de e-commerce, sendo responsável pela operação e rotina de CRM;<br />Construir e manter calendários de disparos alinhados ao calendário comercial, às campanhas promocionais e aos objetivos de negócio dos clientes;<br />Planejar e executar campanhas de CRM nos canais de e-mail, WhatsApp, SMS e push, conforme planejamento aprovado;<br />Criar e acompanhar segmentações, fluxos automatizados e jornadas de relacionamento;<br />Desenvolver estratégias de comunicação com foco em retenção, recompra, fidelização e geração de receita;<br />Acompanhar indicadores e resultados das campanhas, identificando oportunidades de melhoria;<br />Elaborar e apresentar relatórios de desempenho e resultados de CRM para os clientes em reuniões recorrentes;<br />Fazer a interface direta com os clientes no dia a dia, garantindo alinhamento de demandas, prazos e expectativas;<br />Organizar e priorizar múltiplas demandas, garantindo a execução das entregas dentro dos prazos estabelecidos;<br />Trabalhar em conjunto com o time para identificar oportunidades e propor melhorias nas estratégias de CRM.<br /><br /><b>Requisitos e qualificações</b><br /><br />Conhecimento básico/intermediário em CRM, automação de marketing e estratégias de retenção para e-commerce;<br />Familiaridade com ferramentas como RD Station, Flowbiz, Dito, Dinamize ou plataformas similares;<br />Capacidade de estruturar calendários promocionais e estratégias de disparos para e-commerce;<br />Conhecimento básico de métricas de CRM, como taxa de abertura, cliques, CTR, conversão, receita, recompra e LTV;<br />Conhecimento básico de Excel ou Google Sheets para acompanhamento e análise de performance;<br />Organização operacional para gerenciar múltiplos clientes, campanhas e demandas simultaneamente;<br />Boa capacidade de interpretação de dados e transformação de informações em insights e ações.<br /><br /><b>Competências comportamentais</b><br />Boa comunicação: clareza para se comunicar com clientes e com o time, organizando ideias e informações de forma objetiva;<br />Organização: atenção aos prazos, demandas, calendários e detalhes das campanhas;<br />Proatividade: iniciativa para buscar soluções, antecipar problemas e propor melhorias;<br />Curiosidade: interesse em compreender negócios, consumidores, ferramentas e novas estratégias;<br />Perfil analítico: facilidade ou interesse em analisar dados, identificar padrões e fazer perguntas relevantes;<br />Senso de responsabilidade: comprometimento com as entregas, resultados e prazos acordados;<br />Autonomia: capacidade de conduzir suas demandas e buscar apoio quando necessário.<br /><br /><b>Benefícios</b><br /><br />Zenklub;<br />Wellhub;<br />Day off de aniversário;<br />Englis Pass;<br />VR de R$ 33,95/dia trabalhado pago no Swile;<br />Auxílio Home Office de R$ 100,00 pago no Swile;<br />Modelo de trabalho remoto.]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/universoecommerce/41/analista-de-crm-junior?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[26195840]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[3b4a59c5-2456-42d6-9d6a-aab547b17f98]]></partnerJobId>
     <partnerRequisitionId><![CDATA[3b4a59c5-2456-42d6-9d6a-aab547b17f98]]></partnerRequisitionId>
     <company><![CDATA[Pedrita Planejamento e Construção LTDA]]></company>
@@ -79191,26 +78990,6 @@ Organização e agilidade para lidar com demandas e alterações de programaçã
     <posterEmail><![CDATA[maria.heemann@vstransportes.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um(a) <strong>Assistente</strong> para integrar nosso time e contribuir com as rotinas que garantem o bom funcionamento das nossas operações logísticas. Procuramos alguém organizado(a), com boa comunicação, senso de responsabilidade e vontade de aprender em um ambiente dinâmico e colaborativo. Se você é movido por desafios, gosta de trabalhar com pessoas e quer crescer em uma empresa sólida e em expansão, <strong>essa vaga é pra você!</strong><strong><br /></strong><br /><b>A oportunidade é para atuar no bairro Cordeiros com a Jornada de Seg. a Sex. das </b><b>11:36 às 16:00/17:00 AS 21:00 / 2 sábados das 8:00 às 12:00. </b><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar cadastro e consulta de motoristas / Veículos multicadastro;</li><li>Gerar Solicitação de Monitoramento Preventivo – SMP no sistema APSUL;</li><li>Expedir Contratos de Transporte;</li><li>Organização documental dos provedores;</li><li>Atuar na comunicação entre Motorista e Gerenciamento de Risco - GR;</li><li>Controle de Iscas;</li><li>Atuar no informativo a clientes (Follow-up);</li><li>Rotinas administrativas;  </li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Experiência em transporte / monitoramento;</li><li>Noções em gerenciamento de risco;</li><li>Conhecimento de pacote office;</li><li>Proatividade;</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Plano de Saúde;</li><li>Plano Odontológico;</li><li>Vale Alimentação/Refeição;</li><li>Incentivo Educação;</li><li>Bônus por indicação;</li><li>Seguro de Vida;</li><li>Auxilio Inglês; </li><li>Cartão Farmácia; </li><li>Estacionamento próprio; </li></ul>]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vsoperadorlogistico/54/assistente-de-transporte-gerenciamento-de-risco?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[14070563]]></companyId>
-    <city><![CDATA[Itajaí]]></city>
-    <state><![CDATA[Santa Catarina]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[2cc995ac-b6d3-4186-8212-3f5a568d9852]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[2cc995ac-b6d3-4186-8212-3f5a568d9852]]></partnerRequisitionId>
-    <company><![CDATA[VS Operador Logístico]]></company>
-    <title><![CDATA[Supervisor de Gerenciamento de Risco]]></title>
-    <posterEmail><![CDATA[maria.heemann@vstransportes.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um profissional para supervisionar a equipe e os processos de Gerenciamento de Risco, garantindo a eficiência dos controles operacionais, o cumprimento das regras do PGR e a segurança das cargas. Procuramos alguém com perfil de liderança, visão analítica, boa comunicação e foco em resultados, que goste de desenvolver pessoas e aprimorar processos. Se você busca novos desafios e quer fazer parte de uma empresa sólida e em expansão, <strong>essa vaga é pra você!</strong><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Supervisão das rotinas de Follow-up e Gerenciamento de Risco (GR);</li><li>Gestão da equipe, treinamentos e desenvolvimento dos colaboradores;</li><li>Monitoramento de rotas, rastreamento e tecnologias de segurança;</li><li>Gestão dos processos e indicadores operacionais do setor;</li><li>Garantia do cumprimento das regras e exigências do PGR;</li><li>Acompanhamento de cadastros, consultas de motoristas e finalização de MDF-e;</li><li>Gestão dos controles de envio e retorno de iscas e demais dispositivos;</li><li>Atuação na prevenção e tratativa de suspeitas e ocorrências de sinistros;</li><li>Implementação e melhoria contínua dos processos e controles internos.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Experiência em Gerenciamento de Risco no transporte de cargas;</li><li>Conhecimento em PGR, rastreamento e tecnologias de segurança;</li><li>Conhecimento em rotas, macros e gerenciadoras de risco;</li><li>Habilidade para analisar indicadores e implementar melhorias nos processos;</li><li>Boa comunicação, organização e senso de responsabilidade;</li><li>Perfil analítico, proativo e orientado a resultados.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Convênio Unimed - Mensalidade 100% pela empresa;</li><li>Plano Odontológico - Uniodonto Nacional;</li><li>Vale Alimentação/Refeição;</li><li>Incentivo Educação;</li><li>Bônus por indicação;</li><li>Seguro de Vida;</li><li>Auxilio Inglês;</li><li>Cartão Farmácia;</li><li>Estacionamento próprio;</li><li>Entre outros.</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vsoperadorlogistico/53/supervisor-de-gerenciamento-de-risco?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[14070563]]></companyId>
     <city><![CDATA[Itajaí]]></city>
     <state><![CDATA[Santa Catarina]]></state>
@@ -90612,52 +90391,6 @@ Elaborar e executar testes, garantindo a qualidade e performance dos softwares d
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[637f915d-15cf-44a6-9ab3-d23b0291fd0b]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[637f915d-15cf-44a6-9ab3-d23b0291fd0b]]></partnerRequisitionId>
-    <company><![CDATA[VMI Security]]></company>
-    <title><![CDATA[Engenheiro de Projetos II]]></title>
-    <posterEmail><![CDATA[erica.goncalves@vmis.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um(a) engenheiro(a) para atuar no desenvolvimento de novos produtos e tecnologias. A pessoa vai participar de todas as etapas: pesquisa, projeto eletrônico, programação, montagem de protótipos e testes.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Pesquisar artigos, patentes, normas e soluções do mercado para embasar novos projetos</li><li>Prospectar componentes e fornecedores</li><li>Desenvolver simulações para validar conceitos e desempenho</li><li>Projetar circuitos elétricos e eletrônicos, do esquemático ao layout de placas</li><li>Desenvolver firmware para sistemas com microcontroladores</li><li>Montar, testar e validar protótipos em laboratório</li><li>Documentar os projetos com controle de versão</li><li>Apoiar o planejamento dos projetos junto às áreas de engenharia, produção, qualidade e fornecedores</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Graduação em Engenharia Elétrica, Eletrônica ou áreas afins</li><li>Experiência em projeto de placas de circuito impresso (esquemático, layout e documentação para fabricação)</li><li>Domínio do Altium Designer</li><li>Experiência com microcontroladores e programação de firmware</li><li>Conhecimento de interfaces de comunicação (UART, SPI, I²C, USB e Ethernet)</li><li>Projeto de circuitos elétricos industriais</li><li>Uso de controle de versão (Git ou SVN)</li><li>Noções de gerenciamento de projetos</li><li>Inglês para leitura técnica</li></ul><br /><br /><b>Benefícios</b><br /><br /><br />
-
-<ul>
- <li> <b>Vale-Transporte
-     ou Ônibus Fretado</b></li>
- <li> <b>Assistência
-     Médica — Unimed</b></li>
- <li> <b>Assistência
-     Odontológica — Odontoprev</b></li>
- <li><b>Seguro de Vida
-     em Grupo</b></li>
- <li> <b>Vale-Alimentação
-     — </b></li>
- <li><b>Restaurante na empresa</b>,
-     com café da manhã, almoço e lanche</li>
- <li><b>Gympass</b>,
-     com acesso a diversas academias e atividades físicas</li>
- <li><b>Acesso a
-     aplicativos de bem-estar e qualidade de vida</b>, com conteúdos de yoga,
-     mudança de hábitos, alimentação e treinos</li>
- <li><b>Participação
-     nos Lucros e Resultados (PLR)</b> de até 2 salários</li>
- <li><b>Estacionamento
-     gratuito</b> <b>Descontos em
-     faculdades e escolas de idiomas</b></li>
-<li><b>Plataforma
-própria de cursos e desenvolvimento profissional da VMI Security</b></li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasvmis/235/engenheiro-de-projetos-ii?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[2693346]]></companyId>
-    <city><![CDATA[Lagoa Santa]]></city>
-    <state><![CDATA[Minas Gerais]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[13cafd01-a072-470a-a357-9c67ad0853de]]></partnerJobId>
     <partnerRequisitionId><![CDATA[13cafd01-a072-470a-a357-9c67ad0853de]]></partnerRequisitionId>
     <company><![CDATA[VMI Security]]></company>
@@ -97098,7 +96831,7 @@ Conhecimento das NR 20, NR 23, NR 30, NR 33 e NR 35</li></ul><br /><br /><b>Bene
     <company><![CDATA[Monfredini Transportes]]></company>
     <title><![CDATA[Assistente de Logística - Gestão de Frota: Fechamento de Viagens]]></title>
     <posterEmail><![CDATA[valeria.mendonca@monfredinitransportes.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />O cargo exige uso intendo de Excel anaçado e de ferramentas de IA (preferencialmente o  Claude) para automatizar conferências, reduzir retrabalho e acelerar o fechamento.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><b>Fechamento de Viagens</b><br />- Conferir e lançar viagens dos motoristas;<br /><b>Custos Operacionais</b><br />- Conferir e lançar despesas;<br />- Apurar custos por viagens, veículo, rota e cliente;<br />- Ratear custos fixos e variáveis da frota;<br />- Identificar desvios de consumos;<br /><b>Relatório e Indicadores<br />- </b>Montar fechamento mensal dentro do prazo;<br />- Manter indicadores como custo por km;<br />- Preparar relatórios e dashboards para gestão em Excel;<br /><b>Automação e Melhoria<br /></b>- Usar IA para conferir despesas, ler comprovantes, resumir pendências;<br />- Criar e manter planilhas automatizadas;<br />- Documentar processos de fechamento.<br /><br /><b>Requisitos e qualificações</b><br /><br />- Formação: Superior ou cursando em Administração ou áreas relacionadas;<br />- Excel avançado;<br />- Conhecimento em IA: Preferência Claude;<br />- Conhecimento em conciliação, contas a pagar, centro de custo, rateio, apuração de margem e noções de DRE, CR-e, MDF-e.<br /><br /><br /><br /><br /><br /><b>Benefícios</b><br /><br />* Vale-Refeição: R$40,00 por dia<br />* Vale-Transporte;<br />* TotalPass;<br />* Seguro de Vida;<br />* PLR;<br />* Plano Médico e Odontológico;<br />* Plano de Carreira.<br />]]></description>
+    <description><![CDATA[<b>Descrição</b><br /><br />O cargo exige uso intenso de Excel avançado e de ferramentas de IA (preferencialmente o  Claude) para automatizar conferências, reduzir retrabalho e acelerar o fechamento.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><b>Fechamento de Viagens</b><br />- Conferir e lançar viagens dos motoristas;<br /><b>Custos Operacionais</b><br />- Conferir e lançar despesas;<br />- Apurar custos por viagens, veículo, rota e cliente;<br />- Ratear custos fixos e variáveis da frota;<br />- Identificar desvios de consumos;<br /><b>Relatório e Indicadores<br />- </b>Montar fechamento mensal dentro do prazo;<br />- Manter indicadores como custo por km;<br />- Preparar relatórios e dashboards para gestão em Excel;<br /><b>Automação e Melhoria<br /></b>- Usar IA para conferir despesas, ler comprovantes, resumir pendências;<br />- Criar e manter planilhas automatizadas;<br />- Documentar processos de fechamento.<br /><br /><b>Requisitos e qualificações</b><br /><br />- Formação: Superior ou cursando em Administração ou áreas relacionadas;<br />- Excel avançado;<br />- Conhecimento em IA: Preferência Claude;<br />- Conhecimento em conciliação, contas a pagar, centro de custo, rateio, apuração de margem e noções de DRE, CR-e, MDF-e.<br /><br /><br /><br /><br /><br /><b>Benefícios</b><br /><br />* Vale-Refeição: R$40,00 por dia<br />* Vale-Transporte;<br />* TotalPass;<br />* Seguro de Vida;<br />* PLR;<br />* Plano Médico e Odontológico;<br />* Plano de Carreira.<br />]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasmonfredini/37/assistente-de-logistica-gestao-de-frota-fechamento-de-viagens?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[97839514]]></companyId>
     <city><![CDATA[São José dos Campos]]></city>
@@ -111753,7 +111486,7 @@ Facilidade para trabalhar com sistemas jurídicos e ferramentas digitais.</li><b
     <company><![CDATA[De Vivo, Castro, Cunha e Whitaker Advogados]]></company>
     <title><![CDATA[Advogado(a) Pleno - Contratual e Empresarial]]></title>
     <posterEmail><![CDATA[jsantana@devivocastro.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de <strong>Advogado(a) Pleno </strong>para atuar em regime de <strong>secondment</strong>, alocado(a) junto à área jurídica de uma das maiores empresas de energia do Brasil.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li></li><li>Atuar
+    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de <strong>Advogado(a) Pleno </strong>para atuar em regime de <strong>secondment</strong>, alocado(a) junto à área jurídica de uma das maiores empresas de energia do Brasil.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Atuar
      como parceiro estratégico de uma das diretorias regionais do Varejo,
      oferecendo suporte jurídico próximo e orientado ao time de vendas e demais
      áreas internas;</li><li>Elaborar,
@@ -111766,7 +111499,7 @@ Facilidade para trabalhar com sistemas jurídicos e ferramentas digitais.</li><b
      operacionais e reputacionais; </li><li>Atuar
      de forma integrada com a área de Contencioso, contribuindo para a
      definição de estratégias judiciais, negociação de acordos e construção de
-     soluções coordenadas e eficientes para o negócio;</li><li></li><li>Conduzir
+     soluções coordenadas e eficientes para o negócio;</li><li>Conduzir
      e participar de discussões complexas e fora do padrão, propondo caminhos
      jurídicos inovadores e adequados ao contexto de mercado;</li><li>Exercitar
      postura crítica e questionadora em relação a modelos existentes, processos
@@ -111777,7 +111510,7 @@ Facilidade para trabalhar com sistemas jurídicos e ferramentas digitais.</li><b
      a evolução do modelo de atuação do jurídico junto ao negócio, incentivando
      maior integração, agilidade e geração de valor.</li><ul>
 </ul></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Graduação
-     em Direito com OAB ativa;</li><li></li><li>Experiência
+     em Direito com OAB ativa;</li><li>Experiência
      sólida em contratos, garantias e temas corporativos;</li><li>Vivência
      com temas de Direito Civil, Contratual, Imobiliário e atuação próxima ao
      Contencioso;</li><li>Capacidade
@@ -115353,6 +115086,46 @@ Transporte fretado.</li></ul>]]></description>
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[adf2e99f-d628-43e5-b90c-79131af92798]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[adf2e99f-d628-43e5-b90c-79131af92798]]></partnerRequisitionId>
+    <company><![CDATA[Vix Paula Hermanny]]></company>
+    <title><![CDATA[Caixa - Extra Natal - Flamboyant Shopping]]></title>
+    <posterEmail><![CDATA[adriano.filho@vixbrasil.com]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><b>A VIX está em busca de novos talentos para fazer parte do nosso Extra Natal!</b><strong><br /></strong>Estamos em busca de uma <b>Caixa </b>para integrar nossa equipe durante o período de <b>Extra Natal</b>. Nessa posição, você será responsável por realizar as operações de caixa com agilidade e atenção aos detalhes, garantindo segurança e precisão nos processos de pagamento e contribuindo para uma experiência de atendimento acolhedora e alinhada ao posicionamento e ao DNA da ViX.<br /><br /><b>Nossas Lojas:</b><br /><br /><br /><br /><br /><b>Se você procura um lugar onde a criatividade encontra propósito, onde o cuidado com os detalhes é tão importante quanto o cuidado com as pessoas e onde crescer também significa evoluir com consciência, a ViX pode ser o seu próximo mergulho.</b><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar o atendimento no caixa, garantindo agilidade, cordialidade e atenção durante a finalização das compras;</li><li>Efetuar recebimentos, pagamentos e demais operações de caixa, seguindo os procedimentos estabelecidos pela empresa;</li><li>Realizar abertura e fechamento de caixa, conferindo valores e documentos conforme os processos da loja;</li><li>Efetuar trocas, cancelamentos e demais procedimentos relacionados às vendas, quando aplicável;</li><li>Conferir produtos, valores e condições de pagamento, garantindo precisão nas operações;</li><li>Apoiar a organização do caixa e do ambiente de loja, mantendo o espaço adequado para o atendimento;</li><li>Contribuir para uma experiência de compra fluida e alinhada aos padrões de atendimento da ViX;</li><li>Apoiar a equipe nas demandas da operação, especialmente em momentos de maior fluxo de clientes.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo; </li><li>Experiência anterior como Caixa, preferencialmente no varejo; </li><li>Conhecimento em operações de caixa, meios de pagamento e processos de troca; </li><li>Organização, atenção aos detalhes e agilidade; </li><li>Boa comunicação e relacionamento interpessoal; </li><li>Disponibilidade para atuar em escala de varejo;</li><li>Disponibilidade para atuar durante o período de Extra Natal.</li></ul><br /><br /><b>Benefícios</b><br /><br />Fazer parte do nosso time também é ter acesso a uma experiência pensada para acompanhar você em cada etapa dessa jornada.<br /><br /><br />VR;<br />Vale-Transporte;<br />TotalPass;<br />Descontos em instituições de ensino parceiras;<br />Desconto exclusivo nos produtos VIX.<br /><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vixbrasilvagas/68/caixa-extra-natal-flamboyant-shopping?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[11362165]]></companyId>
+    <city><![CDATA[Goiânia]]></city>
+    <state><![CDATA[Goiás]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[97ae6f09-9ba3-4910-bb4f-0808395a494d]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[97ae6f09-9ba3-4910-bb4f-0808395a494d]]></partnerRequisitionId>
+    <company><![CDATA[Vix Paula Hermanny]]></company>
+    <title><![CDATA[Vendedora - Extra Natal - Flamboyant Shopping]]></title>
+    <posterEmail><![CDATA[adriano.filho@vixbrasil.com]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><b>A VIX está em busca de novos talentos para fazer parte do nosso Extra Natal!</b><strong><br /></strong>Estamos em busca de uma <b>Vendedora </b>para integrar nossa equipe durante o período de <b>Extra Natal</b>. Nessa posição, você será responsável por oferecer um atendimento personalizado, construir e fortalecer o relacionamento com as clientes e contribuir para os resultados da loja, traduzindo o posicionamento e o DNA da VIX em cada experiência.<br />Buscamos pessoas que tenham identificação com a marca, interesse por moda e facilidade para atuar em uma rotina dinâmica de loja, especialmente durante o período de maior movimento do ano.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Atender às clientes de acordo com os padrões de atendimento da VIX, proporcionando uma experiência acolhedora, personalizada e excepcional;</li><li>Demonstrar conhecimento sobre os produtos, suas características e diferenciais, apoiando as clientes em suas escolhas;</li><li>Construir e fortalecer o relacionamento com as clientes, promovendo fidelização e conexão com a marca;</li><li>Demonstrar paixão por moda, acompanhando tendências e traduzindo esse conhecimento para a experiência de atendimento;</li><li>Realizar vendas nos canais físico e digital, explorando diferentes oportunidades de relacionamento e conversão;</li><li>Atingir as metas individuais estabelecidas, acompanhando seus resultados e buscando oportunidades para potencializar as vendas;</li><li>Manter uma comunicação aberta, colaborativa e construtiva com os demais integrantes da equipe;</li><li>Contribuir para a organização e manutenção funcional da loja;</li><li>Contribuir para a apresentação dos produtos de acordo com os padrões de Visual Merchandising da VIX;</li><li>Acompanhar e realizar a reposição dos produtos em loja, garantindo disponibilidade e organização da exposição.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Interesse e repertório em moda, tendências e comportamento;</li><li>Conhecimento de produtos e de informação de moda;</li><li>Facilidade e familiaridade com o universo digital e as mídias sociais;</li><li>Boa comunicação e habilidade no relacionamento com clientes;</li><li>Perfil comercial, com foco em resultados e relacionamento.</li></ul><br /><br /><b>Benefícios</b><br /><br />Fazer parte do nosso time também é ter acesso a uma experiência pensada para acompanhar você em cada etapa dessa jornada.<br /><br /><br />VR/VA:<br />Vale-Transporte;<br />TotalPass;<br />Descontos em instituições de ensino parceiras;<br />Desconto exclusivo nos produtos VIX.<br /><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vixbrasilvagas/67/vendedora-extra-natal-flamboyant-shopping?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[11362165]]></companyId>
+    <city><![CDATA[Goiânia]]></city>
+    <state><![CDATA[Goiás]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[808ae7d3-ddb0-47d1-8647-6869448f431e]]></partnerJobId>
     <partnerRequisitionId><![CDATA[808ae7d3-ddb0-47d1-8647-6869448f431e]]></partnerRequisitionId>
     <company><![CDATA[Vix Paula Hermanny]]></company>
@@ -115814,26 +115587,6 @@ estratégia, execução e mensuração sob a mesma responsabilidade..<br /><br /
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[4eab860e-db53-4ccd-9053-212db1a97398]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[4eab860e-db53-4ccd-9053-212db1a97398]]></partnerRequisitionId>
-    <company><![CDATA[Vix Paula Hermanny]]></company>
-    <title><![CDATA[Extra Natal - Santa Catarina]]></title>
-    <posterEmail><![CDATA[adriano.filho@vixbrasil.com]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br /><strong>A ViX está em busca de novos talentos para fazer parte do nosso Extra Natal!</strong><strong><br /></strong>Estamos em busca de profissionais para atuar em nossas lojas durante o período de Extra Natal, apoiando a operação em um momento de maior movimento e fluxo de clientes.<br /><br />As oportunidades contemplam diferentes frentes da operação, como <strong>Vendas, Caixa e Estoque</strong>. A posição será definida de acordo com a experiência, perfil e aderência de cada profissional às necessidades da operação.<br /><br /><b>Nossas Lojas:</b><ul><li>Balneário Shopping</li><li>Santa Catarina Outlet</li><li>Florianópolis</li></ul><br /><br /><strong>Se você procura um lugar onde a criatividade encontra propósito, onde o cuidado com os detalhes é tão importante quanto o cuidado com as pessoas e onde crescer também significa evoluir com consciência, a ViX pode ser o seu próximo mergulho.</strong><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><strong>Vendedora</strong><br /><ul><li>Atender clientes de forma consultiva, identificando necessidades e apresentando produtos de acordo com cada perfil;</li><li>Apoiar a organização e apresentação da loja;</li><li>Conhecer produtos, coleções e características da marca;</li><li>Contribuir para o alcance das metas e resultados da loja.</li></ul><strong>Caixa</strong><ul><li>Realizar operações de caixa, pagamentos, trocas e demais processos relacionados à função;</li><li>Conferir e registrar corretamente as vendas;</li><li>Apoiar a organização da loja e o fluxo da operação;</li><li>Contribuir para uma experiência de atendimento alinhada aos padrões da marca.</li></ul><strong>Estoque</strong><ul><li>Receber, conferir, organizar e armazenar produtos;</li><li>Apoiar o abastecimento da loja;</li><li>Realizar movimentações e controles de estoque;</li><li>Manter o estoque organizado e adequado à rotina da operação.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo;</li><li>Experiência anterior em varejo, atendimento, vendas, caixa ou estoque, de acordo com a posição de interesse;</li><li>Disponibilidade para atuar em escala de varejo, incluindo finais de semana e feriados;</li><li>Disponibilidade para trabalhar durante o período de Extra Natal;</li><li>Boa comunicação e relacionamento interpessoal;</li><li>Organização e atenção aos detalhes;</li><li>Facilidade para trabalhar em equipe.</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Fazer parte do nosso time também é ter acesso a uma experiência pensada para acompanhar você em cada etapa dessa jornada.<br /></b><br /><br />VR:<br />Vale-Transporte;<br />TotalPass;<br />Descontos em instituições de ensino parceiras;<br />Desconto exclusivo nos produtos VIX.<br /><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vixbrasilvagas/27/extra-natal-santa-catarina?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[11362165]]></companyId>
-    <city><![CDATA[Rio de Janeiro]]></city>
-    <state><![CDATA[Rio de Janeiro]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[c699557e-a18b-477e-a65a-1c2bd6176cd8]]></partnerJobId>
     <partnerRequisitionId><![CDATA[c699557e-a18b-477e-a65a-1c2bd6176cd8]]></partnerRequisitionId>
     <company><![CDATA[Vix Paula Hermanny]]></company>
@@ -115914,6 +115667,26 @@ estratégia, execução e mensuração sob a mesma responsabilidade..<br /><br /
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[d2eb48a7-ee3e-401e-8824-886947c166e0]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[d2eb48a7-ee3e-401e-8824-886947c166e0]]></partnerRequisitionId>
+    <company><![CDATA[Vix Paula Hermanny]]></company>
+    <title><![CDATA[Vendedora - Extra Natal - I Fashion Outlet Novo Hamburgo]]></title>
+    <posterEmail><![CDATA[adriano.filho@vixbrasil.com]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><b>A VIX está em busca de novos talentos para fazer parte do nosso Extra Natal!</b><strong><br /></strong>Estamos em busca de uma <b>Vendedora </b>para integrar nossa equipe durante o período de <b>Extra Natal</b>. Nessa posição, você será responsável por oferecer um atendimento personalizado, construir e fortalecer o relacionamento com as clientes e contribuir para os resultados da loja, traduzindo o posicionamento e o DNA da VIX em cada experiência.<br />Buscamos pessoas que tenham identificação com a marca, interesse por moda e facilidade para atuar em uma rotina dinâmica de loja, especialmente durante o período de maior movimento do ano.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Atender às clientes de acordo com os padrões de atendimento da VIX, proporcionando uma experiência acolhedora, personalizada e excepcional;</li><li>Demonstrar conhecimento sobre os produtos, suas características e diferenciais, apoiando as clientes em suas escolhas;</li><li>Construir e fortalecer o relacionamento com as clientes, promovendo fidelização e conexão com a marca;</li><li>Demonstrar paixão por moda, acompanhando tendências e traduzindo esse conhecimento para a experiência de atendimento;</li><li>Realizar vendas nos canais físico e digital, explorando diferentes oportunidades de relacionamento e conversão;</li><li>Atingir as metas individuais estabelecidas, acompanhando seus resultados e buscando oportunidades para potencializar as vendas;</li><li>Manter uma comunicação aberta, colaborativa e construtiva com os demais integrantes da equipe;</li><li>Contribuir para a organização e manutenção funcional da loja;</li><li>Contribuir para a apresentação dos produtos de acordo com os padrões de Visual Merchandising da VIX;</li><li>Acompanhar e realizar a reposição dos produtos em loja, garantindo disponibilidade e organização da exposição.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Interesse e repertório em moda, tendências e comportamento;</li><li>Conhecimento de produtos e de informação de moda;</li><li>Facilidade e familiaridade com o universo digital e as mídias sociais;</li><li>Boa comunicação e habilidade no relacionamento com clientes;</li><li>Perfil comercial, com foco em resultados e relacionamento.</li></ul><br /><br /><b>Benefícios</b><br /><br />Fazer parte do nosso time também é ter acesso a uma experiência pensada para acompanhar você em cada etapa dessa jornada.<br /><br /><br />VR/VA:<br />Vale-Transporte;<br />TotalPass;<br />Descontos em instituições de ensino parceiras;<br />Desconto exclusivo nos produtos VIX.<br /><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vixbrasilvagas/69/vendedora-extra-natal-i-fashion-outlet-novo-hamburgo?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[11362165]]></companyId>
+    <city><![CDATA[Novo Hamburgo]]></city>
+    <state><![CDATA[Rio Grande do Sul]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[92ffac54-6647-458f-9b76-8d8b465daa43]]></partnerJobId>
     <partnerRequisitionId><![CDATA[92ffac54-6647-458f-9b76-8d8b465daa43]]></partnerRequisitionId>
     <company><![CDATA[Vix Paula Hermanny]]></company>
@@ -115974,6 +115747,46 @@ estratégia, execução e mensuração sob a mesma responsabilidade..<br /><br /
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[b0822a4b-c65a-4e33-91f4-285d6f25de9b]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[b0822a4b-c65a-4e33-91f4-285d6f25de9b]]></partnerRequisitionId>
+    <company><![CDATA[Vix Paula Hermanny]]></company>
+    <title><![CDATA[Caixa - Extra Natal - I Fashion Outlet Santa Catarina]]></title>
+    <posterEmail><![CDATA[adriano.filho@vixbrasil.com]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><b>A VIX está em busca de novos talentos para fazer parte do nosso Extra Natal!</b><strong><br /></strong>Estamos em busca de uma <b>Caixa </b>para integrar nossa equipe durante o período de <b>Extra Natal</b>. Nessa posição, você será responsável por realizar as operações de caixa com agilidade e atenção aos detalhes, garantindo segurança e precisão nos processos de pagamento e contribuindo para uma experiência de atendimento acolhedora e alinhada ao posicionamento e ao DNA da ViX.<br /><br /><b>Nossas Lojas:</b><br /><br /><br /><br /><br /><b>Se você procura um lugar onde a criatividade encontra propósito, onde o cuidado com os detalhes é tão importante quanto o cuidado com as pessoas e onde crescer também significa evoluir com consciência, a ViX pode ser o seu próximo mergulho.</b><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar o atendimento no caixa, garantindo agilidade, cordialidade e atenção durante a finalização das compras;</li><li>Efetuar recebimentos, pagamentos e demais operações de caixa, seguindo os procedimentos estabelecidos pela empresa;</li><li>Realizar abertura e fechamento de caixa, conferindo valores e documentos conforme os processos da loja;</li><li>Efetuar trocas, cancelamentos e demais procedimentos relacionados às vendas, quando aplicável;</li><li>Conferir produtos, valores e condições de pagamento, garantindo precisão nas operações;</li><li>Apoiar a organização do caixa e do ambiente de loja, mantendo o espaço adequado para o atendimento;</li><li>Contribuir para uma experiência de compra fluida e alinhada aos padrões de atendimento da ViX;</li><li>Apoiar a equipe nas demandas da operação, especialmente em momentos de maior fluxo de clientes.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo; </li><li>Experiência anterior como Caixa, preferencialmente no varejo; </li><li>Conhecimento em operações de caixa, meios de pagamento e processos de troca; </li><li>Organização, atenção aos detalhes e agilidade; </li><li>Boa comunicação e relacionamento interpessoal; </li><li>Disponibilidade para atuar em escala de varejo;</li><li>Disponibilidade para atuar durante o período de Extra Natal.</li></ul><br /><br /><b>Benefícios</b><br /><br />Fazer parte do nosso time também é ter acesso a uma experiência pensada para acompanhar você em cada etapa dessa jornada.<br /><br /><br />VR;<br />Vale-Transporte;<br />TotalPass;<br />Descontos em instituições de ensino parceiras;<br />Desconto exclusivo nos produtos VIX.<br /><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vixbrasilvagas/65/caixa-extra-natal-i-fashion-outlet-santa-catarina?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[11362165]]></companyId>
+    <city><![CDATA[Tijucas]]></city>
+    <state><![CDATA[Santa Catarina]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[7122d651-a219-4c9a-9a61-2bc6c386ab70]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[7122d651-a219-4c9a-9a61-2bc6c386ab70]]></partnerRequisitionId>
+    <company><![CDATA[Vix Paula Hermanny]]></company>
+    <title><![CDATA[Vendedora - Extra Natal - I Fashion Outlet Santa Catarina]]></title>
+    <posterEmail><![CDATA[adriano.filho@vixbrasil.com]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><b>A VIX está em busca de novos talentos para fazer parte do nosso Extra Natal!</b><strong><br /></strong>Estamos em busca de uma <b>Vendedora </b>para integrar nossa equipe durante o período de <b>Extra Natal</b>. Nessa posição, você será responsável por oferecer um atendimento personalizado, construir e fortalecer o relacionamento com as clientes e contribuir para os resultados da loja, traduzindo o posicionamento e o DNA da VIX em cada experiência.<br />Buscamos pessoas que tenham identificação com a marca, interesse por moda e facilidade para atuar em uma rotina dinâmica de loja, especialmente durante o período de maior movimento do ano.<br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Atender às clientes de acordo com os padrões de atendimento da VIX, proporcionando uma experiência acolhedora, personalizada e excepcional;</li><li>Demonstrar conhecimento sobre os produtos, suas características e diferenciais, apoiando as clientes em suas escolhas;</li><li>Construir e fortalecer o relacionamento com as clientes, promovendo fidelização e conexão com a marca;</li><li>Demonstrar paixão por moda, acompanhando tendências e traduzindo esse conhecimento para a experiência de atendimento;</li><li>Realizar vendas nos canais físico e digital, explorando diferentes oportunidades de relacionamento e conversão;</li><li>Atingir as metas individuais estabelecidas, acompanhando seus resultados e buscando oportunidades para potencializar as vendas;</li><li>Manter uma comunicação aberta, colaborativa e construtiva com os demais integrantes da equipe;</li><li>Contribuir para a organização e manutenção funcional da loja;</li><li>Contribuir para a apresentação dos produtos de acordo com os padrões de Visual Merchandising da VIX;</li><li>Acompanhar e realizar a reposição dos produtos em loja, garantindo disponibilidade e organização da exposição.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Interesse e repertório em moda, tendências e comportamento;</li><li>Conhecimento de produtos e de informação de moda;</li><li>Facilidade e familiaridade com o universo digital e as mídias sociais;</li><li>Boa comunicação e habilidade no relacionamento com clientes;</li><li>Perfil comercial, com foco em resultados e relacionamento.</li></ul><br /><br /><b>Benefícios</b><br /><br />Fazer parte do nosso time também é ter acesso a uma experiência pensada para acompanhar você em cada etapa dessa jornada.<br /><br /><br />VR/VA:<br />Vale-Transporte;<br />TotalPass;<br />Descontos em instituições de ensino parceiras;<br />Desconto exclusivo nos produtos VIX.<br /><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vixbrasilvagas/64/vendedora-extra-natal-i-fashion-outlet-santa-catarina?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[11362165]]></companyId>
+    <city><![CDATA[Tijucas]]></city>
+    <state><![CDATA[Santa Catarina]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[38295301-123f-470a-b772-480f0e49b912]]></partnerJobId>
     <partnerRequisitionId><![CDATA[38295301-123f-470a-b772-480f0e49b912]]></partnerRequisitionId>
     <company><![CDATA[Vix Paula Hermanny]]></company>
@@ -115984,6 +115797,26 @@ estratégia, execução e mensuração sob a mesma responsabilidade..<br /><br /
     <companyId><![CDATA[11362165]]></companyId>
     <city><![CDATA[Tijucas]]></city>
     <state><![CDATA[Santa Catarina]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[0a78c585-6dfd-4f4e-877f-de70d3542030]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[0a78c585-6dfd-4f4e-877f-de70d3542030]]></partnerRequisitionId>
+    <company><![CDATA[Vix Paula Hermanny]]></company>
+    <title><![CDATA[Caixa - Extra Natal - Iguatemi Campinas]]></title>
+    <posterEmail><![CDATA[adriano.filho@vixbrasil.com]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><b>A VIX está em busca de novos talentos para fazer parte do nosso Extra Natal!</b><strong><br /></strong>Estamos em busca de uma <b>Caixa </b>para integrar nossa equipe durante o período de <b>Extra Natal</b>. Nessa posição, você será responsável por realizar as operações de caixa com agilidade e atenção aos detalhes, garantindo segurança e precisão nos processos de pagamento e contribuindo para uma experiência de atendimento acolhedora e alinhada ao posicionamento e ao DNA da ViX.<br /><br /><b>Nossas Lojas:</b><br /><br /><br /><br /><br /><b>Se você procura um lugar onde a criatividade encontra propósito, onde o cuidado com os detalhes é tão importante quanto o cuidado com as pessoas e onde crescer também significa evoluir com consciência, a ViX pode ser o seu próximo mergulho.</b><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar o atendimento no caixa, garantindo agilidade, cordialidade e atenção durante a finalização das compras;</li><li>Efetuar recebimentos, pagamentos e demais operações de caixa, seguindo os procedimentos estabelecidos pela empresa;</li><li>Realizar abertura e fechamento de caixa, conferindo valores e documentos conforme os processos da loja;</li><li>Efetuar trocas, cancelamentos e demais procedimentos relacionados às vendas, quando aplicável;</li><li>Conferir produtos, valores e condições de pagamento, garantindo precisão nas operações;</li><li>Apoiar a organização do caixa e do ambiente de loja, mantendo o espaço adequado para o atendimento;</li><li>Contribuir para uma experiência de compra fluida e alinhada aos padrões de atendimento da ViX;</li><li>Apoiar a equipe nas demandas da operação, especialmente em momentos de maior fluxo de clientes.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo; </li><li>Experiência anterior como Caixa, preferencialmente no varejo; </li><li>Conhecimento em operações de caixa, meios de pagamento e processos de troca; </li><li>Organização, atenção aos detalhes e agilidade; </li><li>Boa comunicação e relacionamento interpessoal; </li><li>Disponibilidade para atuar em escala de varejo;</li><li>Disponibilidade para atuar durante o período de Extra Natal.</li></ul><br /><br /><b>Benefícios</b><br /><br />Fazer parte do nosso time também é ter acesso a uma experiência pensada para acompanhar você em cada etapa dessa jornada.<br /><br /><br />VR;<br />Vale-Transporte;<br />TotalPass;<br />Descontos em instituições de ensino parceiras;<br />Desconto exclusivo nos produtos VIX.<br /><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vixbrasilvagas/66/caixa-extra-natal-iguatemi-campinas?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[11362165]]></companyId>
+    <city><![CDATA[Campinas]]></city>
+    <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
@@ -116034,6 +115867,46 @@ estratégia, execução e mensuração sob a mesma responsabilidade..<br /><br /
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[6ac4bb25-c182-4f82-953e-0b6abfbcdda2]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[6ac4bb25-c182-4f82-953e-0b6abfbcdda2]]></partnerRequisitionId>
+    <company><![CDATA[Vix Paula Hermanny]]></company>
+    <title><![CDATA[Vendedora - Extra Natal - Boa Vista Village]]></title>
+    <posterEmail><![CDATA[adriano.filho@vixbrasil.com]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><b>A VIX está em busca de novos talentos para fazer parte do nosso Extra Natal!</b><strong><br /></strong>Estamos em busca de uma <b>Vendedora </b>para integrar nossa equipe durante o período de <b>Extra Natal</b>. Nessa posição, você será responsável por oferecer um atendimento personalizado, construir e fortalecer o relacionamento com as clientes e contribuir para os resultados da loja, traduzindo o posicionamento e o DNA da VIX em cada experiência.<br />Buscamos pessoas que tenham identificação com a marca, interesse por moda e facilidade para atuar em uma rotina dinâmica de loja, especialmente durante o período de maior movimento do ano.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Atender às clientes de acordo com os padrões de atendimento da VIX, proporcionando uma experiência acolhedora, personalizada e excepcional;</li><li>Demonstrar conhecimento sobre os produtos, suas características e diferenciais, apoiando as clientes em suas escolhas;</li><li>Construir e fortalecer o relacionamento com as clientes, promovendo fidelização e conexão com a marca;</li><li>Demonstrar paixão por moda, acompanhando tendências e traduzindo esse conhecimento para a experiência de atendimento;</li><li>Realizar vendas nos canais físico e digital, explorando diferentes oportunidades de relacionamento e conversão;</li><li>Atingir as metas individuais estabelecidas, acompanhando seus resultados e buscando oportunidades para potencializar as vendas;</li><li>Manter uma comunicação aberta, colaborativa e construtiva com os demais integrantes da equipe;</li><li>Contribuir para a organização e manutenção funcional da loja;</li><li>Contribuir para a apresentação dos produtos de acordo com os padrões de Visual Merchandising da VIX;</li><li>Acompanhar e realizar a reposição dos produtos em loja, garantindo disponibilidade e organização da exposição.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Interesse e repertório em moda, tendências e comportamento;</li><li>Conhecimento de produtos e de informação de moda;</li><li>Facilidade e familiaridade com o universo digital e as mídias sociais;</li><li>Boa comunicação e habilidade no relacionamento com clientes;</li><li>Perfil comercial, com foco em resultados e relacionamento.</li></ul><br /><br /><b>Benefícios</b><br /><br />Fazer parte do nosso time também é ter acesso a uma experiência pensada para acompanhar você em cada etapa dessa jornada.<br /><br /><br />VR/VA:<br />Vale-Transporte;<br />TotalPass;<br />Descontos em instituições de ensino parceiras;<br />Desconto exclusivo nos produtos VIX.<br /><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vixbrasilvagas/63/vendedora-extra-natal-boa-vista-village?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[11362165]]></companyId>
+    <city><![CDATA[Porto Feliz]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[74033a50-1a6d-4f9f-b3f7-1d9f29dad48a]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[74033a50-1a6d-4f9f-b3f7-1d9f29dad48a]]></partnerRequisitionId>
+    <company><![CDATA[Vix Paula Hermanny]]></company>
+    <title><![CDATA[Estoquista - Extra Natal - Boa Vista Village]]></title>
+    <posterEmail><![CDATA[adriano.filho@vixbrasil.com]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><b>A VIX está em busca de novos talentos para fazer parte do nosso Extra Natal!</b><b><br /></b>Estamos em busca de <b>Estoquista </b>para atuar em nossas lojas durante o período de Extra Natal, apoiando a operação em um momento de maior movimento e fluxo de clientes.<br /><br />A posição será responsável pela <b>organização do estoque, recebimento e movimentação de mercadorias, reposição de produtos e suporte à equipe de Vendas,</b> contribuindo para a agilidade da operação e para a disponibilidade dos produtos em loja.Buscamos pessoas organizadas, ágeis, colaborativas e que tenham facilidade para atuar em uma rotina dinâmica.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Manter a loja e o estoque limpos, organizados e adequados à operação;</li><li>Atender às solicitações das equipes, prestando apoio às demandas necessárias para o bom funcionamento da loja;</li><li>Realizar o recebimento, a conferência e a separação de mercadorias;</li><li>Apoiar a equipe de Vendas no encaminhamento e abastecimento de produtos do estoque para a loja;</li><li>Zelar pela conservação e apresentação dos produtos, garantindo que estejam em condições adequadas para exposição em vitrine e área de vendas;</li><li>Apoiar a equipe nas demais atividades relacionadas à organização e à rotina da loja.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo;</li><li>Organização; </li><li>Proatividade;</li><li>Senso de urgência:</li><li>Trabalho em equipe;</li><li>Escuta ativa. </li></ul><br /><br /><br /><b>Benefícios</b><br /><br />Fazer parte do nosso time também é ter acesso a uma experiência pensada para acompanhar você em cada etapa dessa jornada.<br /><br /><br />VR/VA:<br />Vale-Transporte;<br />TotalPass;<br />Descontos em instituições de ensino parceiras;<br />Desconto exclusivo nos produtos VIX.<br /><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vixbrasilvagas/62/estoquista-extra-natal-boa-vista-village?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[11362165]]></companyId>
+    <city><![CDATA[Porto Feliz]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[7b78b3a1-e9f1-49df-9dec-95f9b1e4cc30]]></partnerJobId>
     <partnerRequisitionId><![CDATA[7b78b3a1-e9f1-49df-9dec-95f9b1e4cc30]]></partnerRequisitionId>
     <company><![CDATA[Vix Paula Hermanny]]></company>
@@ -116043,6 +115916,26 @@ estratégia, execução e mensuração sob a mesma responsabilidade..<br /><br /
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vixbrasilvagas/11/estoquista-iguatemi-ribeirao-preto?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[11362165]]></companyId>
     <city><![CDATA[Ribeirão Preto]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[b9053455-22e1-43a5-a4b7-d81bd6b0f7c1]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[b9053455-22e1-43a5-a4b7-d81bd6b0f7c1]]></partnerRequisitionId>
+    <company><![CDATA[Vix Paula Hermanny]]></company>
+    <title><![CDATA[Estoquista - Extra Natal - Shopping JK Iguatemi]]></title>
+    <posterEmail><![CDATA[adriano.filho@vixbrasil.com]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><b>A VIX está em busca de novos talentos para fazer parte do nosso Extra Natal!</b><b><br /></b>Estamos em busca de <b>Estoquista </b>para atuar em nossas lojas durante o período de Extra Natal, apoiando a operação em um momento de maior movimento e fluxo de clientes.<br />A posição será responsável pela <b>organização do estoque, recebimento e movimentação de mercadorias, reposição de produtos e suporte à equipe de Vendas,</b> contribuindo para a agilidade da operação e para a disponibilidade dos produtos em loja.Buscamos pessoas organizadas, ágeis, colaborativas e que tenham facilidade para atuar em uma rotina dinâmica.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Manter a loja e o estoque limpos, organizados e adequados à operação;</li><li>Atender às solicitações das equipes, prestando apoio às demandas necessárias para o bom funcionamento da loja;</li><li>Realizar o recebimento, a conferência e a separação de mercadorias;</li><li>Apoiar a equipe de Vendas no encaminhamento e abastecimento de produtos do estoque para a loja;</li><li>Zelar pela conservação e apresentação dos produtos, garantindo que estejam em condições adequadas para exposição em vitrine e área de vendas;</li><li>Apoiar a equipe nas demais atividades relacionadas à organização e à rotina da loja.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo;</li><li>Organização; </li><li>Proatividade;</li><li>Senso de urgência:</li><li>Trabalho em equipe;</li><li>Escuta ativa. </li></ul><br /><br /><br /><b>Benefícios</b><br /><br />Fazer parte do nosso time também é ter acesso a uma experiência pensada para acompanhar você em cada etapa dessa jornada.<br /><br /><br />VR/VA:<br />Vale-Transporte;<br />TotalPass;<br />Descontos em instituições de ensino parceiras;<br />Desconto exclusivo nos produtos VIX.<br /><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vixbrasilvagas/70/estoquista-extra-natal-shopping-jk-iguatemi?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[11362165]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
     <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
