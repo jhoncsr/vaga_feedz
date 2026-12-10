@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <source>
-  <lastBuildDate>Thu, 10 Dec 2026 17:19:02 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 18:18:58 GMT</lastBuildDate>
   <publisherUrl>https://www.totvs.com/</publisherUrl>
   <publisher>TOTVS</publisher>
   <expectedJobCount><![CDATA[4249]]></expectedJobCount>
@@ -1018,6 +1018,26 @@ Salário + Produtividade;</li></ul>]]></description>
     <companyId><![CDATA[228296]]></companyId>
     <city><![CDATA[Joinville]]></city>
     <state><![CDATA[Santa Catarina]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[70c464e8-efa7-43a6-91d9-043d24f88629]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[70c464e8-efa7-43a6-91d9-043d24f88629]]></partnerRequisitionId>
+    <company><![CDATA[TOTVS]]></company>
+    <title><![CDATA[[SegInfo] vAnalista de Segurança da Informação Sênior T- Cloud]]></title>
+    <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um profissional com perfil técnico, hands-on, generalista, elevada capacidade analítica e sólida experiência em infraestrutura e operações de Segurança da Informação.O profissional será responsável pela sustentação, administração, otimização e evolução operacional das soluções de segurança que protegem os ambientes computacionais da TOTVS Cloud.Deverá possuir autonomia para investigar problemas complexos, compreender as interdependências entre os diferentes componentes da infraestrutura, avaliar riscos e impactos, propor soluções e conduzir sua implementação de ponta a ponta.Esperamos um profissional com forte senso de ownership, capacidade de antecipar problemas, questionar processos existentes e transformar atividades operacionais em soluções padronizadas, automatizadas e escaláveis.Deverá atuar como referência técnica para os demais integrantes da equipe, apoiando decisões, disseminando conhecimento, revisando entregas e contribuindo para o desenvolvimento dos profissionais de menor senioridade.Trabalhará de forma integrada com as equipes de Arquitetura de Segurança, SOC, DevSecOps, Redes, Sistemas Operacionais, Virtualização, Hardware, Storage, Backup, Banco de Dados, SRE, Desenvolvimento e Nuvens Públicas.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Referência técnica: Atuar como referência técnica do time de SecOps Servidores, conduzindo demandas de alta complexidade, apoiando decisões técnicas e orientando profissionais de menor senioridade.</li><li>Sustentação e evolução de soluções de segurança: Garantir a disponibilidade, eficiência, escalabilidade, resiliência e efetividade das ferramentas de Segurança da Informação.</li><li>Administração avançada de EDR: Gerenciar e evoluir políticas, estratégias de atualização, cobertura, integridade e performance dos agentes de segurança, considerando a criticidade dos ambientes produtivos.</li><li>Administração avançada de Application Allowlisting: Avaliar e otimizar políticas de controle de execução, investigar bloqueios complexos e propor melhorias que equilibrem segurança e disponibilidade.</li><li>Administração e evolução de SIEM: Garantir a confiabilidade das integrações, fontes de logs, mecanismos de coleta, processamento e disponibilidade dos eventos de segurança, propondo melhorias na qualidade e cobertura das informações.</li><li>Administração de PAM e cofre de senhas: Sustentar e aprimorar os controles de gerenciamento de acessos privilegiados, credenciais e integrações.</li><li>Gestão estratégica de agentes de segurança: Definir estratégias operacionais de implantação, atualização, monitoramento e recuperação de agentes em ambientes de larga escala.</li><li>Troubleshooting avançado: Conduzir investigações de alta complexidade envolvendo sistemas operacionais, aplicações, redes, storage, virtualização e soluções de segurança.</li><li>Análise de causa raiz: Conduzir análises de problemas recorrentes e incidentes operacionais, identificando causas, fatores contribuintes e ações preventivas.</li><li>Apoio técnico à resposta a incidentes: Atuar em conjunto com o SOC na investigação e resolução de incidentes complexos, fornecendo suporte especializado e conduzindo ações técnicas de contenção e recuperação.</li><li>Gestão de mudanças críticas: Planejar, avaliar e conduzir mudanças de alta complexidade, considerando riscos, impactos, dependências, capacidade da infraestrutura, estratégias de implantação gradual e rollback.</li><li>Qualidade das entregas: Estabelecer critérios técnicos de validação, revisar entregas, identificar inconsistências e promover boas práticas para redução de falhas operacionais e retrabalho.</li><li>Automação e engenharia de segurança: Desenvolver soluções, scripts e workflows escaláveis para automatizar processos, reduzir atividades manuais e aumentar a capacidade operacional da equipe.</li><li>Inteligência artificial aplicada: Propor e implementar soluções baseadas em IA para análise de informações, troubleshooting, geração e revisão de scripts, documentação, automação e apoio às operações de segurança.</li><li>Integrações e orquestração: Desenvolver integrações entre plataformas de segurança, APIs REST, ferramentas de ITSM e plataformas de automação, como n8n ou equivalentes.</li><li>Segurança das automações: Garantir boas práticas de desenvolvimento, versionamento, tratamento de erros, proteção de credenciais, controle de acesso, rastreabilidade e validação das automações.</li><li>Melhoria contínua: Avaliar a efetividade dos controles de segurança, identificar riscos e oportunidades de evolução e propor planos de ação em conjunto com as áreas responsáveis.</li><li>Indicadores e métricas: Desenvolver e aprimorar indicadores relacionados à cobertura, disponibilidade, conformidade, performance e efetividade das soluções de segurança.</li><li>Gestão técnica de fornecedores: Conduzir escalonamentos críticos, discussões técnicas, análise de problemas e acompanhamento de planos de ação junto aos fabricantes.</li><li>Documentação e padronização: Desenvolver e revisar procedimentos operacionais, runbooks, padrões técnicos e bases de conhecimento.</li><li>Mentoria técnica: Compartilhar conhecimento, orientar profissionais de menor senioridade e contribuir para o desenvolvimento técnico e a autonomia da equipe.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><br /><ul><li>Experiência consolidada em Security Operations, Security Engineering, Segurança da Informação ou áreas correlatas.</li><li>Experiência avançada na administração e sustentação de soluções EDR/XDR/Allowlisting em ambientes produtivos (CrowdStrike Falcon, ThreatLocker).</li><li>CyberArk e soluções de Privileged Access Management.</li><li>Conhecimento dos princípios de Zero Trust, Defense in Depth, Least Privilege e redução da superfície de ataque.</li><li>Conhecimento de ameaças cibernéticas, técnicas de ataque e mecanismos de defesa.</li><li>Elastic Stack, agentes e infraestrutura de coleta de logs.</li><li>Public Cloud Provider - OCI, AWS, Azure ou GCP.</li></ul>Sistemas operacionais e infraestrutura<ul><li>Conhecimento avançado de administração, arquitetura e troubleshooting de sistemas operacionais Windows Server e Linux.</li><li>Conhecimento de processos, serviços, permissões, logs, políticas de segurança, gerenciamento de recursos e mecanismos de autenticação.</li><li>Conhecimento de redes e protocolos, incluindo TCP/IP, DNS, HTTP/HTTPS e TLS.</li><li>Conhecimento de virtualização, storage, alta disponibilidade, backup e recuperação de ambientes.</li><li>Experiência com ambientes Cloud, modelos IaaS e PaaS e conceitos de responsabilidade compartilhada.</li><li>Capacidade de diagnosticar problemas complexos de infraestrutura, conectividade, performance e disponibilidade.</li><li>Administração de soluções de segurança em ambientes com milhares de servidores.</li></ul><ul><li>Conhecimento de Active Directory, LDAP, AAA, MFA, RBAC e gerenciamento de identidades e acessos.</li><li>Conhecimento de certificados digitais, PKI, criptografia e mecanismos de autenticação.</li><li>Familiaridade com protocolos de autenticação e federação de identidades.</li></ul><ul><li>Experiência prática no desenvolvimento de scripts e automações utilizando PowerShell, Python ou Bash.</li><li>Experiência com APIs REST, JSON e integração entre sistemas.</li><li>Conhecimento de Git, versionamento de código e boas práticas de desenvolvimento de automações.</li><li>Experiência com ferramentas de monitoramento e observabilidade, como Grafana, Zabbix ou equivalentes.</li><li>Uso do n8n e desenvolvimento de agentes de inteligência artificial.</li><li>Capacidade de analisar logs, métricas e eventos para diagnóstico de problemas e identificação de anomalias.</li><li>Familiaridade com inteligência artificial generativa aplicada a atividades técnicas, considerando seus riscos e limitações.</li></ul>Governança e operações<ul><li>Experiência em gestão de incidentes, problemas, mudanças e análise de causa raiz.</li><li>Experiência no planejamento de implantações, atualizações e mudanças críticas em ambientes produtivos.</li><li>Conhecimento de metodologias de testes, validação, contingência e rollback.</li><li>Conhecimento de frameworks e boas práticas de segurança, como CIS Controls, CIS Benchmarks, NIST, ISO 27001 e MITRE ATT&amp;CK.</li><li>Inglês avançado para leitura de documentação, escrita e condução de discussões técnicas com fabricantes internacionais.</li></ul>COMPETÊNCIAS COMPORTAMENTAIS<ul><li>Elevada capacidade analítica e pensamento crítico.</li><li>Autonomia técnica e capacidade de tomada de decisão.</li><li>Senso de responsabilidade e comprometimento com os resultados.</li><li>Perfil investigativo, proativo e orientado à resolução definitiva de problemas.</li><li>Capacidade de antecipar riscos e avaliar impactos técnicos e operacionais.</li><li>Visão sistêmica da infraestrutura e das necessidades do negócio.</li><li>Liderança técnica e capacidade de influenciar decisões.</li><li>Capacidade de conduzir problemas complexos de forma estruturada.</li><li>Planejamento, organização e capacidade de priorização.</li><li>Comunicação clara, objetiva e adequada a diferentes públicos.</li><li>Capacidade de atuar sob pressão em situações críticas.</li><li>Habilidade para compartilhar conhecimento e desenvolver tecnicamente outros profissionais.</li><li>Trabalho colaborativo com equipes multidisciplinares.</li><li>Perfil autodidata, inovador e orientado à melhoria contínua.</li><li>Capacidade de adaptação a mudanças de cenário e prioridades.</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13391/seginfo-vanalista-de-seguranca-da-informacao-senior-t-cloud?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[228296]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
+    <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
@@ -40212,6 +40232,26 @@ Abono de final de ano]]></description>
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[06eef7f8-59ab-4440-9544-0c4911dead24]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[06eef7f8-59ab-4440-9544-0c4911dead24]]></partnerRequisitionId>
+    <company><![CDATA[Bianchini]]></company>
+    <title><![CDATA[Técnico de Manutenção PL]]></title>
+    <posterEmail><![CDATA[recrutamento.rg@bianchinisa.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Profissional responsável por executar atividades técnicas na sua área de atuação, realizando manutenções preventivas e corretivas em máquinas, equipamentos e veículos. Atua no controle, calibração e conservação de ferramentas e materiais, além de preparar e registrar documentos necessários ao funcionamento da área. Deve seguir rigorosamente as normas de segurança, utilizar os equipamentos de proteção, manter o ambiente de trabalho limpo e organizado e garantir que todas as atividades estejam em conformidade com as Boas Práticas de Fabricação (BPF).<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Executar atividades técnicas de acordo com sua área de atuação- Identificar necessidades e realizar manutenção preventiva e corretiva de máquinas, equipamentos e veículos<br />- Controlar, regular, calibrar e conservar ferramentas, equipamentos e materiais<br />- Preparar, conferir e registrar dados e documentos necessários ao funcionamento da área<br />- Especificar e solicitar materiais<br />- Seguir normas de segurança do trabalho e usar os equipamentos de proteção<br />- Zelar pela limpeza e conservação do ambiente de trabalho<br />- Atuar conforme as Boas Práticas de Fabricação<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />- Ensino Médio/Técnico completo, preferencialmente em Mecânica<br />- Desejável experiencia de 1 ano na função<br />- Foco, atenção a detalhes e organização- Disponibilidade para trabalhar em turno 4x2 <br /><br /><br /><b>Benefícios</b><br /><br />• Assistência médica<br />• Vale-alimentação<br />• Refeitório no local<br />• Transporte fretado]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bianchinivagas/305/tecnico-de-manutencao-pl?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[1352906]]></companyId>
+    <city><![CDATA[Rio Grande]]></city>
+    <state><![CDATA[Rio Grande do Sul]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[5dd72826-540d-4126-8580-9177cab5ffaf]]></partnerJobId>
     <partnerRequisitionId><![CDATA[5dd72826-540d-4126-8580-9177cab5ffaf]]></partnerRequisitionId>
     <company><![CDATA[Bianchini]]></company>
@@ -40391,26 +40431,6 @@ eficiência operacional e o cumprimento das normas e procedimentos da empresa.<b
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[5e63718f-4e38-463e-a0e2-33a98bfd17e8]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[5e63718f-4e38-463e-a0e2-33a98bfd17e8]]></partnerRequisitionId>
-    <company><![CDATA[Bianchini]]></company>
-    <title><![CDATA[Técnico de Manutenção PL]]></title>
-    <posterEmail><![CDATA[recrutamento.rg@bianchinisa.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Profissional responsável por executar atividades técnicas na sua área de atuação, realizando manutenções preventivas e corretivas em máquinas, equipamentos e veículos. Atua no controle, calibração e conservação de ferramentas e materiais, além de preparar e registrar documentos necessários ao funcionamento da área. Deve seguir rigorosamente as normas de segurança, utilizar os equipamentos de proteção, manter o ambiente de trabalho limpo e organizado e garantir que todas as atividades estejam em conformidade com as Boas Práticas de Fabricação (BPF).<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Executar atividades técnicas de acordo com sua área de atuação- Identificar necessidades e realizar manutenção preventiva e corretiva de máquinas, equipamentos e veículos<br />- Controlar, regular, calibrar e conservar ferramentas, equipamentos e materiais<br />- Preparar, conferir e registrar dados e documentos necessários ao funcionamento da área<br />- Especificar e solicitar materiais<br />- Seguir normas de segurança do trabalho e usar os equipamentos de proteção<br />- Zelar pela limpeza e conservação do ambiente de trabalho<br />- Atuar conforme as Boas Práticas de Fabricação<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />- Ensino Médio/Técnico completo, preferencialmente em Mecânica<br />- Desejavel experiencia de 1 ano na função<br />- Foco, atenção a detalhes e organização<br /><br /><b>Benefícios</b><br /><br />• Assistência médica<br />• Vale-alimentação<br />• Refeitório no local<br />• Transporte fretado]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bianchinivagas/286/tecnico-de-manutencao-pl?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[1352906]]></companyId>
-    <city><![CDATA[Rio Grande]]></city>
-    <state><![CDATA[Rio Grande do Sul]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[4a33aa9e-ed26-4712-bd49-f780f9a9b393]]></partnerJobId>
     <partnerRequisitionId><![CDATA[4a33aa9e-ed26-4712-bd49-f780f9a9b393]]></partnerRequisitionId>
     <company><![CDATA[Bianchini]]></company>
@@ -40438,26 +40458,6 @@ eficiência operacional e o cumprimento das normas e procedimentos da empresa.<b
     <posterEmail><![CDATA[recrutamento.rg@bianchinisa.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />A Bianchini está com oportunidade aberta para <strong>Auxiliar Operacional</strong>, com atuação na área de <strong>Movimentação de Cargas</strong>. Buscamos profissionais comprometidos, proativos e atentos às normas de segurança, que desejem fazer parte de um ambiente produtivo e colaborativo.<br />É necessário ter <strong>disponibilidade para atuar em turno com escala 6x2</strong>, caso seja necessário<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar atividades de apoio ao processo produtivo, executando e controlando tarefas operacionais relacionadas à movimentação de cargas, visando garantir a qualidade das operações e dos produtos;</li><li>Contribuir para a fluidez do processo produtivo, respeitando as normas de segurança e qualidade;</li><li>Executar atividades operacionais e de suporte em áreas internas e externas;</li><li>Preservar, limpar, manter e operar máquinas, equipamentos e materiais sob sua responsabilidade;</li><li>Efetuar carga e descarga de materiais, conferindo lacres e documentos pertinentes;</li><li> Vistoriar veículos automotores e/ou embarcações conforme procedimentos;</li><li>Registrar corretamente as atividades realizadas em sistemas ou formulários apropriados;</li><li>Utilizar e zelar pelos Equipamentos de Proteção Individual (EPIs) e coletivos, incentivando colegas quanto ao uso adequado;</li><li>Manter o ambiente de trabalho limpo e organizado, zelando pela conservação de máquinas e equipamentos;</li><li>Atuar de acordo com as normas de Segurança do Trabalho e as Boas Práticas de Fabricação (BPF).</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Médio completo</li><li>Boa disposição física e atenção às normas de segurança</li><li>Facilidade para trabalhar em equipe e seguir instruções</li><li>Apto para trabalho em altura e espaço confinado</li><li><strong>Disponibilidade para atuar em turnos com escala 6x2, se necessário</strong></li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Vale-alimentação</li><li>Restaurante na empresa</li><li>Vale-transporte</li><li>Plano de saúde</li><li>Assistência odontológica</li></ul>]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bianchinivagas/272/auxiliar-operacional?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[1352906]]></companyId>
-    <city><![CDATA[Rio Grande]]></city>
-    <state><![CDATA[Rio Grande do Sul]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[a8071e77-2e79-48d0-b90e-d6fc641e1da6]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[a8071e77-2e79-48d0-b90e-d6fc641e1da6]]></partnerRequisitionId>
-    <company><![CDATA[Bianchini]]></company>
-    <title><![CDATA[Auxiliar de Produção]]></title>
-    <posterEmail><![CDATA[recrutamento.rg@bianchinisa.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de profissionais motivados e comprometidos para se juntarem à nossa equipe.Se você é uma pessoa que gosta de desafios e busca crescer profissionalmente, essa pode ser a oportunidade perfeita para você. Neste cargo, você terá a chance de desenvolver suas habilidades, aprender com profissionais experientes e contribuir para projetos empolgantes. <br />Se você é proativo, possui espírito de equipe e está em busca de novos desafios, venha fazer parte do nosso time. <br />Aplique agora e Faça parte dessa jornada de crescimento e sucesso!<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />Executar atividades operacionais em áreas produtivas internas e externas da Bianchini; Realizar a limpeza, conservação e manutenção da área de secagem; Coletar amostras; Efetuar o registro de suas atividades e dos parâmetros operacionais exigidos/rotinas; Controlar, preservar, limpar, manter, vistoriar e operar máquinas, equipamentos, materiais e veículos sua responsabilidade; Realizar suas atividades de acordo com as normas de segurança do trabalho; Utilizar os equipamentos de proteção individual e coletivos recomendados na sua área de atuação; Realizar suas atividades em consonância com as normas e procedimentos de Boas Práticas de Fabricação. Procedimentos operacionais e administrativos da sua área de atuação.<br /><br /><b>Requisitos e qualificações</b><br /><br />Ensino médio completoDisponibilidade para trabalhar em turno<br /><br /><br /><b>Benefícios</b><br /><br />• Assistência médica<br />• Vale-alimentação<br />• Refeitório no local<br />• Transporte fretado]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bianchinivagas/264/auxiliar-de-producao?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[1352906]]></companyId>
     <city><![CDATA[Rio Grande]]></city>
     <state><![CDATA[Rio Grande do Sul]]></state>
@@ -41215,6 +41215,26 @@ Disponibilidade de horário.</li><br /><br /><b>Benefícios</b><br /><br /><br /
     <companyId><![CDATA[2189233]]></companyId>
     <city><![CDATA[Vitória da Conquista]]></city>
     <state><![CDATA[Bahia]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[4ed6446a-50e5-4eff-9065-20767aea26c4]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[4ed6446a-50e5-4eff-9065-20767aea26c4]]></partnerRequisitionId>
+    <company><![CDATA[Grupo Ginseng]]></company>
+    <title><![CDATA[Consultor de Vendas - O Boticário - Lagarto]]></title>
+    <posterEmail><![CDATA[fabiola.buccolini@grupoginseng.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Você é uma pessoa apaixonada por vendas e por se relacionar com clientes? Se sim, essa oportunidade pode ser para você! Buscamos por profissionais motivados e proativos para se juntarem à nossa equipe de Consultores. Aqui, você terá a chance de trabalhar em um ambiente dinâmico, com grandes possibilidades de crescimento e desenvolvimento profissional.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />Realizar a demonstração, experimentação e venda de produtos e serviços (make e skin). Foco na satisfação e fidelização de clientes.<br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo;</li><li>Conhecimento em vendas e atendimento ao público;</li><li>Habilidade em informática básica;</li><li>Disponibilidade de horário;</li><li>Habilidade com maquiagem; ser maquiador(a) será um diferencial;</li><li>Experiência em trabalhar com metas;</li><li>Experiência com vendas na área de Perfurmaria e Cosméticos será um diferencial.</li></ul><br /><br /><b>Benefícios</b><br /><br />Salário base, comissão, vale-alimentação, vale-transporte, plano de saúde, plano odontológico, produto do mês, day-off, entre outros benefícios.]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/grupoginsengvagas/112/consultor-de-vendas-o-boticario-lagarto?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[2189233]]></companyId>
+    <city><![CDATA[Lagarto]]></city>
+    <state><![CDATA[Sergipe]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
@@ -51953,27 +51973,6 @@ função, a critério do seu superior imediato.</li></ul><br /><br /><br /><br /
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[cde8418c-666f-40fe-97a4-6043d469c0f4]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[cde8418c-666f-40fe-97a4-6043d469c0f4]]></partnerRequisitionId>
-    <company><![CDATA[OSS Hospital do Tricentenário]]></company>
-    <title><![CDATA[ASSISTENTE ADMINISTRATIVO - HOSPITAL MESTRE VITALINO - CARUARU]]></title>
-    <posterEmail><![CDATA[rh.hmv@hospitalmestrevitalino.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br /><ul><li><b>Período de inscrição: 12/11 a 17/11/2026 - 16h</b></li></ul><b><br /></b><br />Tipo de Contrato: <b>Por prazo indeterminado</b><br />Regime/Jornada de Trabalho: <b>Ferista</b> -  Plantão diurno, noturno e diarista - <b>(Horário de acordo com a necessidade do hospital) - 44h semanais </b><br />Salário: Compatível praticado na instituição.<br /><br /><b><br /></b><br /><b>01 vaga imediata + Cadastro reserva (validade de 6 meses)</b><br /><b><br /></b><br />Vaga extensiva a Pessoas com Deficiência (PCD).<br />Para participação como PCD, é necessário anexar o laudo médico no campo do currículo.<br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Executar atividades de apoio administrativo e operacional, prestando suporte às coordenações, gerências e equipes dos diversos setores da instituição.</li><li>Receber, conferir, organizar, protocolar, digitalizar, distribuir e arquivar documentos físicos e digitais, assegurando a organização, rastreabilidade e integridade das informações.</li><li>Elaborar, preencher e atualizar planilhas, formulários, relatórios, fichas, cadastros e controles administrativos, garantindo a confiabilidade dos registros.</li><li>Inserir, consultar e atualizar informações em sistemas institucionais e hospitalares, conforme os procedimentos e permissões estabelecidos.</li><li>Realizar atendimento presencial, telefônico e por canais institucionais, fornecendo informações, esclarecendo dúvidas e direcionando solicitações aos setores responsáveis.</li><li>Apoiar o controle de agendas, reuniões, escalas, cronogramas, materiais e demais recursos necessários ao funcionamento dos setores.</li><li>Receber, registrar, acompanhar e encaminhar demandas administrativas e operacionais, monitorando prazos e contribuindo para a continuidade dos processos internos.</li><li>Apoiar a gestão de documentos e informações relacionados aos processos de RH, assistenciais, ambulatoriais, cirúrgicos e administrativos, conforme os fluxos institucionais.</li><li>Consolidar dados, elaborar controles e encaminhar relatórios e indicadores às áreas responsáveis, contribuindo para o acompanhamento das atividades e suporte à gestão.</li><li>Zelar pela organização, conservação e utilização adequada dos recursos institucionais, cumprindo normas, procedimentos e diretrizes de confidencialidade.</li><li>Executar outras tarefas correlatas ao cargo ou função, a critério do seu superior imediato.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo, em Instituição de Ensino reconhecido
-     pelo Ministério da Educação;</li><li>Conhecimento do pacote office ou Libre Office.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Vale Transporte (opcional);</li><li>Refeitório;</li><li>Plano de saúde UNIMED e Hapvida (opcionais);</li><li>Assistência Odontológica (opcional);</li><li>Seguro de vida;</li><li>Credenciamento com o SESC.</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagashtri/322/assistente-administrativo-hospital-mestre-vitalino-caruaru?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[75944743]]></companyId>
-    <city><![CDATA[Caruaru]]></city>
-    <state><![CDATA[Pernambuco]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[e04963aa-fd0f-4b69-a4b4-d567cfb2fc73]]></partnerJobId>
     <partnerRequisitionId><![CDATA[e04963aa-fd0f-4b69-a4b4-d567cfb2fc73]]></partnerRequisitionId>
     <company><![CDATA[OSS Hospital do Tricentenário]]></company>
@@ -55934,26 +55933,6 @@ em Fonoaudiologia.<br /><br /><b>Benefícios</b><br /><br /><ul><li>Totalpass </
     <posterEmail><![CDATA[jaqueline.bispo@labcmi.org.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Estamos com uma oportunidade aberta para integrar a equipe de <strong>Fonoaudiologia</strong>, do Hospital Martagão Gesteira.<b> </b>Buscamos um profissional comprometido, responsável e proativo, que tenha empatia, sensibilidade e dedicação ao cuidado, contribuindo para uma assistência humanizada, segura e de qualidade.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Exercer assistência fonoaudiológica na enfermaria, UTI neonatal e pediátrica, Unidade de Treinamento para Desospitalização (UTD), Programa de Assistência Ventilatória Domiciliar (PAVD) e ambulatório de reabilitação.</li><li>Realizar avaliação e diagnóstico fonoaudiológico em pacientes neonatais e pediátricos.</li><li>Atuar na prevenção, habilitação e reabilitação dos distúrbios da comunicação e deglutição. </li><li>Manejar disfagia orofaríngea e distúrbios de sucção e deglutição. </li><li>Realizar terapias de linguagem, fala, voz e motricidade orofacial.     </li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br />Ensino superior completo em Fonoaudiologia; Registro ativo no conselho no CREFONO.<br /><br /><b>Benefícios</b><br /><br />Plano de saúde e odontológico, Total Pass, Auxílio Creche; Auxilio transporte; Alimentação no refeitório, Day Off.]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/labcmicarreira/4818/fonoaudiologo-hmg?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[24910672]]></companyId>
-    <city><![CDATA[Salvador]]></city>
-    <state><![CDATA[Bahia]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[24bc3c64-3a4a-4066-8dc5-213f1c5ec377]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[24bc3c64-3a4a-4066-8dc5-213f1c5ec377]]></partnerRequisitionId>
-    <company><![CDATA[Liga Álvaro Bahia Contra a Mortalidade Infantil - LABCMI]]></company>
-    <title><![CDATA[ESTÁGIO EM NUTRIÇÃO | HMG]]></title>
-    <posterEmail><![CDATA[jaqueline.bispo@labcmi.org.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Oportunidade para atuar como Estagiário(a) em <b>Nutrição </b>no Hospital Martagão Gesteira, contribuindo com dedicação, comprometimento, responsabilidade e interesse em aprendizado contínuo. Buscamos uma pessoa proativa, organizada, ética e com boa comunicação, que tenha disposição para desenvolver seus conhecimentos.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar a admissão dos pacientes, coletando dados diretamente com o paciente e/ou acompanhante com a supervisão do nutricionista;</li><li>Verificar censo no sistema hospitalar quanto a admissões, transferências e altas de pacientes para atualização de mapa nutricional;</li><li>Elaborar cálculos dietoterápicos para atender às necessidades nutricionais com a supervisão do nutricionista; </li><li>Avaliar risco nutricional de pacientes internados por meio da aplicação da triagem nutricional com a supervisão do nutricionista; </li><li>Acompanhar diariamente a evolução nutricional dos pacientes, monitorando curvas antropométricas, gráficos ponderais, registros de peso e novas avaliações, lançando dados em sistema com a supervisão do nutricionista; </li><li>Realizar orientação nutricional individualizada para pacientes de alta hospitalar, de forma verbal e escrita com a supervisão do nutricionista; </li><li>Apresentar para equipe de nutrição clínica estudo de caso clínico de um paciente em cada enfermaria visitada, após finalização de rodízio; </li><li>Desenvolver minimamente 01 ação educativa (folders, aulas demonstrativas, vídeos) para conscientização sobre alimentação saudável, recuperação da saúde e prevenção de doenças, durante o período de estágio.</li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br />Superior Incompleto em Nutrição. Necessário estar cursando a partir do 4º semestre.<br /><br /><b>Benefícios</b><br /><br />* Plano odontológico; <br />* Total Pass; <br />* Day Off no aniversário; <br />* Desconto em redes de farmácias;<br />* Desconto em cursos de graduação e pós-graduação.<br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/labcmicarreira/4817/estagio-em-nutricao-hmg?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[24910672]]></companyId>
     <city><![CDATA[Salvador]]></city>
     <state><![CDATA[Bahia]]></state>
@@ -60318,6 +60297,48 @@ Comprometimento, responsabilidade e atenção no trânsito.</li><br /><br /><b>B
     <companyId><![CDATA[5048086]]></companyId>
     <city><![CDATA[Campo Grande]]></city>
     <state><![CDATA[Mato Grosso do Sul]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[e11aa401-0da6-4994-a14f-d50ea30e4a1c]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[e11aa401-0da6-4994-a14f-d50ea30e4a1c]]></partnerRequisitionId>
+    <company><![CDATA[Xmobots]]></company>
+    <title><![CDATA[Estágio P&D - Aeronáutica]]></title>
+    <posterEmail><![CDATA[barbara.souza@xmobots.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Na XMobots, buscamos pessoas que queiram transformar o mundo com tecnologia de ponta.<br />Se você é movido por inovação, ama ambientes dinâmicos, valoriza o aprendizado contínuo e quer crescer profissionalmente em um time apaixonado pelo que faz, essa vaga pode ser sua!Estamos em busca de talentos que queiram pilotar novas missões conosco e construir o presente e futuro da robótica. Explore nossas oportunidades e venha fazer parte de algo grande. <br />Venha para a Xmobots, juntos vamos voar mais alto!<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Modelagem matemática e simulação de sistemas dinâmicos das aeronaves (estabilidade, controle e trajetória);</li><li>Cálculos de desempenho: envelope de voo, alcance, autonomia, razão de subida e consumo;</li><li>Dimensionamento do sistema propulsivo, incluindo seleção e casamento motor–hélice;</li><li>Preparação e execução de ensaios de tração, torque e potência de motores e hélices;</li><li>Tratamento de dados de ensaio e calibração/validação dos modelos com base nos resultados experimentais;</li><li>Apoio ao dimensionamento de linhas de combustível e sistemas de arrefecimento;</li><li>Interface técnica com fornecedores de motores e hélices (especificações, dados de desempenho e cotações);</li><li>Documentação técnica: relatórios de ensaio, memoriais de cálculo e ferramentas internas em Python/MATLAB.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Cursando Engenharia Aeronáutica, Aeroespacial, Mecânica, Mecatrônica ou áreas correlatas;</li><li>Lógica de programação e conhecimento prático em Python e/ou MATLAB;</li><li>Conhecimento em Excel para tratamento e análise de dados;</li></ul><br /><ul><li>Residir em São Carlos/SP.</li></ul><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Vale Refeição</li><li>Vale Alimentação</li><li>Auxílio Combustível</li><li>Auxílio Creche</li><li>Plano de Saúde - Unimed</li><li>Plano Odontológico</li><li>Convênio Farmácia</li><li>Day Off de Aniversário</li><li>Seguro de Vida</li><li>Wellhub (Gympass)</li><li>Zenklub</li><li>Parcerias com SESI</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/xmobotscarreiras/146/estagio-p-d-aeronautica?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[5048086]]></companyId>
+    <city><![CDATA[São Carlos]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[744f09cc-7f5a-4f66-a03f-1e36d51dcca0]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[744f09cc-7f5a-4f66-a03f-1e36d51dcca0]]></partnerRequisitionId>
+    <company><![CDATA[Xmobots]]></company>
+    <title><![CDATA[Gestor(a) de Projetos de Software I]]></title>
+    <posterEmail><![CDATA[tamires.silva@xmobots.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Na XMobots, buscamos pessoas que queiram transformar o mundo com tecnologia de ponta.<br />Se você é movido por inovação, ama ambientes dinâmicos, valoriza o aprendizado contínuo e quer crescer profissionalmente em um time apaixonado pelo que faz, essa vaga pode ser sua!Estamos em busca de talentos que queiram pilotar novas missões conosco e construir o presente e futuro da robótica. Explore nossas oportunidades e venha fazer parte de algo grande. <br />Venha para a Xmobots, juntos vamos voar mais alto!<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Gerenciar projetos de desenvolvimento de software, desde o planejamento até a implantação e acompanhamento das entregas;</li><li>Coordenar e integrar múltiplas áreas funcionais envolvidas no projeto, como Aeronáutica, Mecânica, Eletrônica, Software, entre outras;</li><li>Atuar como ponto focal de comunicação do projeto, assegurando o alinhamento e a transparência com os stakeholders;</li><li>Rastrear problemas/riscos e realizar mitigação;</li><li>Report de status do projeto. </li></ul><br /><br /><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Graduação completa em Engenharia da Computação ou áreas correlatas;</li>
+<li>Experiência em gestão de projetos de software, acompanhando ciclos de desenvolvimento, planejamento, execução e entregas;</li><li>Vivência com metodologias ágeis, como Scrum e Kanban;</li><li>Experiência na atuação como Scrum Master (SM), Product Owner (PO) ou em posições de gestão e coordenação de projetos de desenvolvimento de software;</li><li>Conhecimento em ferramentas de gestão e acompanhamento de projetos, como Jira, Azure DevOps, Trello ou similares;</li>
+<li>Disponibilidade para atuar presencialmente em São Carlos - SP.</li></ul><br /><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Vale Refeição</li><li>Vale Alimentação</li><li>Auxílio Combustível</li><li>Auxílio Creche</li><li>Plano de Saúde - Unimed</li><li>Plano Odontológico</li><li>Convênio Farmácia</li><li>Day Off de Aniversário</li><li>Seguro de Vida</li><li>Wellhub (Gympass)</li><li>Zenklub</li><li>Parcerias com SESI</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/xmobotscarreiras/147/gestor-a-de-projetos-de-software-i?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[5048086]]></companyId>
+    <city><![CDATA[São Carlos]]></city>
+    <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
@@ -74254,6 +74275,26 @@ Pacote Office (nível básico) e/ou sistemas de gestão.</li></ul><br /><br /><b
       </salary>
     </salaries>
     <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[023329b4-6912-4338-8e62-8f0aa168f570]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[023329b4-6912-4338-8e62-8f0aa168f570]]></partnerRequisitionId>
+    <company><![CDATA[Grupo Onix]]></company>
+    <title><![CDATA[Ajudante de Manutenção]]></title>
+    <posterEmail><![CDATA[rodrigo.rossoni@onixminerals.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de um profissional proativo, comprometido e responsável para integrar nossa equipe de Manutenção, atuando no apoio às atividades de desmontagem, limpeza, reparo e montagem de máquinas e equipamentos industriais.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><li>Realizar o acabamento de peças utilizando esmerilhadeira e outras ferramentas, conforme orientação do mecânico.</li><li>Executar a limpeza de máquinas e subconjuntos, utilizando produtos adequados.</li><li>Auxiliar na desmontagem de máquinas e subconjuntos.</li><li>Apoiar o mecânico na movimentação, manutenção, reparo e montagem de peças e componentes.</li><li>Prestar suporte às atividades da equipe de manutenção, conforme demanda e orientação.</li><li>Operar ponte rolante, conforme capacitação e autorização.</li><li>Manter ferramentas e equipamentos da área de manutenção limpos e organizados.</li><li>Cumprir rigorosamente os procedimentos e normas de segurança do trabalho.</li><li>Manter a área de trabalho limpa, organizada e livre de riscos.</li><br /><br /><b>Requisitos e qualificações</b><br /><br /><li>Ensino Médio Completo;</li><li>Habilidade no manuseio de ferramentas de acabamento.</li><br /><br /><b>Benefícios</b><br /><br />Plano de saúde; <br />Plano odontológico;<br />Seguro de vida;<br />Alimentação na empresa;<br />Auxilio combustível ou vale transporte;<br />Premiação por assiduídade;<br />Wellhub;<br />Convênio com instituições de ensino;<br />Convenio com farmácia;<br />Horário de trabalho: 16:20 as 01:15 (Escala rotativa 5x2)<br /><br /><br /><br /><br /><br /><br /><br /><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/grupoonixvagas/109/ajudante-de-manutencao?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[66782858]]></companyId>
+    <city><![CDATA[Igarapé]]></city>
+    <state><![CDATA[Minas Gerais]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
     <partnerJobId><![CDATA[b2097af2-54d1-473a-a145-fe2e0c80345a]]></partnerJobId>
@@ -88468,26 +88509,6 @@ Pacote Office.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Refeit
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[fdee29a0-4574-49e0-a7c5-191822b56cc9]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[fdee29a0-4574-49e0-a7c5-191822b56cc9]]></partnerRequisitionId>
-    <company><![CDATA[Santa Casa Ruy Barbosa]]></company>
-    <title><![CDATA[Técnico em Segurança do Trabalho | Hospital Estadual do Litoral Norte]]></title>
-    <posterEmail><![CDATA[psiorg.rhcsc2@scrb.org.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Estamos com oportunidade aberta para <strong>Técnico em Segurança do Trabalho</strong> e buscamos profissionais interessados em fazer parte do nosso time, contribuindo para a promoção da saúde, segurança e prevenção de riscos no ambiente de trabalho.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Realizar inspeções periódicas nas instalações e ambientes de trabalho, identificando riscos e propondo melhorias.<br />- Elaborar e implementar programas de prevenção e controle de acidentes e doenças ocupacionais.<br />- Ministrar treinamentos sobre segurança do trabalho e procedimentos de emergência para os colaboradores.<br />- Investigar acidentes de trabalho, registrando as causas e propondo ações corretivas e preventivas.<br />- Colaborar na elaboração de documentos técnicos, como PPRA, PCMSO e laudos de condições ambientais.<br />- Acompanhar a implementação de medidas de segurança e promover a conscientização sobre práticas seguras.<br />- Garantir o cumprimento das normas regulamentadoras e da legislação pertinente à segurança do trabalho.<br />- Manter atualizados os registros e documentações relacionadas à segurança no trabalho.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Curso Técnico em Segurança do Trabalho reconhecido pelo MEC; </li><li>Registro Profissional no Ministério do Trabalho e Previdência;</li><li>Experiência como Técnico em Segurança do Trabalho;</li><li>Conhecimento de normas de segurança, legislação e saúde ocupacional.</li></ul><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Refeitório na unidade; </li><li>Vale transporte;</li><li>Plano Odontológico; </li><li>Plano de Saúde; </li><li>Seguro de vida. </li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/trabalheconoscosantacasa/84/tecnico-em-seguranca-do-trabalho-hospital-estadual-do-litoral-norte?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[97350692]]></companyId>
-    <city><![CDATA[Alagoinhas]]></city>
-    <state><![CDATA[Bahia]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[e0fad832-2970-4ee6-ad50-ad548b639c05]]></partnerJobId>
     <partnerRequisitionId><![CDATA[e0fad832-2970-4ee6-ad50-ad548b639c05]]></partnerRequisitionId>
     <company><![CDATA[Santa Casa Ruy Barbosa]]></company>
@@ -93371,30 +93392,6 @@ Mínimo de 1 ano de experiência<br /><br /><b>Benefícios</b><br /><br />Vale T
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/totvscuritiba/30/executivo-de-solucoes-e-negocios-hunter?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[80562010]]></companyId>
     <city><![CDATA[Curitiba]]></city>
-    <state><![CDATA[Paraná]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[18fc22da-28db-41d1-98e4-e10db527205f]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[18fc22da-28db-41d1-98e4-e10db527205f]]></partnerRequisitionId>
-    <company><![CDATA[TOTVS Curitiba]]></company>
-    <title><![CDATA[Analista Suporte Protheus - Backoffice]]></title>
-    <posterEmail><![CDATA[dayanne.barbosa@totvs.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de profissionais para integrar o time de Suporte Consultivo aos clientes da TOTVS Curitiba. Sua missão será atuar como o elo técnico e estratégico entre a tecnologia e o negócio do cliente, respeitando as particularidades da sua área de especialidade e otimizando os processos organizacionais através das nossas soluções.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Prestar suporte técnico aos usuários dos módulos de Backoffice (Compras, estoque, financeiro e faturamento). Conduzir tecnicamente os serviços de sustentação. Este suporte pode ser presencial ou remoto, de acordo com a necessidade dos clientes;</li><li>Garantir a viabilidade técnica da solução e identificar os riscos durante a execução do serviço;</li><li>Configurar e parametrizar os módulos previstos no escopo contratado pelo cliente para o projeto, suporte ou sustentação;</li><li>Analisar e identificar problemas (tickets, projeto, produto, processo, capacitação etc.) de maior complexidade e direcionar plano de ação para as áreas responsáveis e/ou para sua gestão quando necessário;</li><li>Realizar o atendimento aos clientes por meio dos canais TOTVS, esclarecendo dúvidas e sanando problemas sobre assuntos de alta complexidade referentes ao sistema. </li><li>Registrar solicitações e incidentes;</li><li>Diagnosticar as necessidades da área para identificar e sugerir melhorias e/ou inovações nos processos/metodologias;</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Experiência em implantação/ suporte de ERP TOTVS e conhecimento do sistema PROTHEUS nos módulos de: Compras, estoque, financeiro e faturamento (Backoffice).</li><li>Graduação completa ou cursando na área de Administração, gestão financeira, tecnologia e afins.</li><li>Domínio das regras de negócio de acordo com a área de
-atuação;</li><li>
-
-Mapear processos de negócio e propor melhorias tecnológicas
-para redução de chamados e automação de tarefas.</li></ul><br /><br /><b>Benefícios</b><br /><br />•	Convênio Médico (Bradesco) com coparticipação;<br />•	Convênio Odontológico (Dental Uni) sem coparticipação;<br />•	Benefício Flexível no Cartão Swile;<br />•	TotalPass;<br />•	Cartão Farmácia (ECX);<br />•	Day off no seu aniversário;<br />•	Parceria com Instituições de Ensino para cursos de graduação/pós-graduação/idiomas;<br />•	Parceria com sistema FIEP;<br />•	Carteirinha do SESC que concede descontos em programas do SESC;<br /><br /><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/totvscuritiba/37/analista-suporte-protheus-backoffice?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[80562010]]></companyId>
-    <city><![CDATA[Pinhais]]></city>
     <state><![CDATA[Paraná]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
@@ -102575,6 +102572,28 @@ operacionais e de segurança durante as entregas.<br /><br /><b>Responsabilidade
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagastransporteguaianazes/33/motorista-de-caminhao?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[96029372]]></companyId>
     <city><![CDATA[Mogi Guaçu]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[ebbd6f04-46c8-4072-ad4e-897b029b54b4]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[ebbd6f04-46c8-4072-ad4e-897b029b54b4]]></partnerRequisitionId>
+    <company><![CDATA[Guaianazes Transportes]]></company>
+    <title><![CDATA[Ajudante de Motorista - Piracicaba]]></title>
+    <posterEmail><![CDATA[washington.souza@guaianazestransportes.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Realizar entrega de bebidas em comércios de PIRACICABA e região, carga e
+descarga em clientes, frota fracionada.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />Carga e
+descarga em clientes, frota fracionada.<br /><br /><b>Requisitos e qualificações</b><br /><br />experiência com entrega !]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagastransporteguaianazes/41/ajudante-de-motorista-piracicaba?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[96029372]]></companyId>
+    <city><![CDATA[Piracicaba]]></city>
     <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
@@ -113991,54 +114010,6 @@ Conhecimento em documentação de motoristas e veículos;</li><li>Familiaridade 
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[b7cc8598-3d0a-497e-ae0b-890156db8a78]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[b7cc8598-3d0a-497e-ae0b-890156db8a78]]></partnerRequisitionId>
-    <company><![CDATA[ALMAI - Instituto de Neurodesenvolvimento Infantil]]></company>
-    <title><![CDATA[Estágio de Administração]]></title>
-    <posterEmail><![CDATA[vitoria.silva@institutoalmai.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br /><b>Horário:</b> Segunda a sexta-feira das 13h45 às 20h00.<br /><b>Local:</b> Avenida Nove de Abril, n°3300 - Vila Nova, Cubatão, São Paulo<br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />Estamos buscando um <b>Estagiário de Administração</b> para se juntar ao nosso time. Ele irá auxiliar a gestão da unidade nas atividades administrativas, com foco no acompanhamento e organização das agendas, atualização de informações e suporte às demandas operacionais da unidade, sob supervisão dos profissionais responsáveis.<br /><br /><br /><ul><li>Auxiliar no acompanhamento, organização e atualização das agendas de pacientes, conforme as orientações da gestão e as necessidades da unidade.</li></ul><br /><br /><ul><li> Auxiliar na inserção, atualização e conferência de informações de pacientes e familiares nos sistemas, contribuindo para a organização dos dados.</li></ul><br /><ul><li>Auxiliar no atendimento telefônico, por e-mail e presencialmente, prestando orientações relacionadas às agendas e aos atendimentos dos pacientes, conforme as orientações da equipe responsável.</li></ul><br /><ul><li>Auxiliar no acompanhamento de alterações nas agendas e no suporte à recepção e às equipes da unidade, comunicando as informações necessárias aos profissionais envolvidos.</li></ul><br /><ul><li>Auxiliar no controle e organização de documentos e informações administrativas da unidade, contribuindo para o acompanhamento das demandas relacionadas às agendas e aos atendimentos.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Cursando Ensino Superior em Administração, Processos Gerenciais, Gestão Empresarial ou áreas correlatas.</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Vale-Transporte:</b> Benefício concedido conforme a
-legislação vigente, destinado à cobertura das despesas com deslocamento do estagiário
-entre sua residência e o local de trabalho.
-
-<br /><b> </b>
-
-<b><br />Wellhub:</b> Acesso a academias e atividades físicas por
-meio de plataforma conveniada.
-
- 
-
-<br /><b><br />Convênio com o SESC:</b> Possibilita o acesso aos
-programas, atividades e serviços oferecidos pelo Serviço Social do Comércio
-(SESC), abrangendo ações voltadas ao lazer, cultura, educação, esporte,
-turismo, saúde e qualidade de vida.
-
- 
-
-<br /><b><br />Day Off no Aniversário:</b> Concessão de um dia de folga
-remunerada, a ser usufruído durante a semana de aniversário, conforme critérios
-e regras estabelecidos pela instituição.]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/almaivagas/48/estagio-de-administracao?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[71528920]]></companyId>
-    <city><![CDATA[Cubatão]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <highEnd>
-          <amount><![CDATA[1200.00]]></amount>
-          <currencyCode>BRL</currencyCode>
-        </highEnd>
-        <lowEnd>
-          <amount><![CDATA[1200.00]]></amount>
-          <currencyCode>BRL</currencyCode>
-        </lowEnd>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[17d3f55b-4369-4201-87aa-23c0bee46702]]></partnerJobId>
     <partnerRequisitionId><![CDATA[17d3f55b-4369-4201-87aa-23c0bee46702]]></partnerRequisitionId>
     <company><![CDATA[ALMAI - Instituto de Neurodesenvolvimento Infantil]]></company>
@@ -119191,6 +119162,26 @@ crescimento profissional e pessoal de cada colaborador.</b>]]></description>
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[4c29a65a-4612-4c5a-8169-2586e2892e1a]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[4c29a65a-4612-4c5a-8169-2586e2892e1a]]></partnerRequisitionId>
+    <company><![CDATA[Maquinas Furlan - Carreiras]]></company>
+    <title><![CDATA[Especialista em Soluções Técnico - Comerciais]]></title>
+    <posterEmail><![CDATA[rafaela.patrocinio@furlan.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Atuar no desenvolvimento de soluções técnico-comerciais para equipamentos e processos dos segmentos de mineração, agregados e processamento mineral, realizando análises de aplicação, simulações de processos, dimensionamento e seleção de equipamentos. Será responsável por transformar as necessidades dos clientes em soluções tecnicamente viáveis e comercialmente competitivas, oferecendo suporte especializado à equipe de Vendas e atuando como interface entre as áreas internas para garantir a consistência técnica das propostas comerciais.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Analisar solicitações técnicas, especificações e requisitos de clientes, avaliando as condições de processo e aplicação dos equipamentos.</li><li>Desenvolver e simular circuitos de britagem, peneiramento, classificação e moagem por meio do software AggFlow.</li><li>Realizar dimensionamento preliminar e seleção de equipamentos, considerando aspectos técnicos e econômicos.</li><li>Liderar análises críticas multidisciplinares, alinhando escopo, premissas, interfaces e riscos das soluções propostas.</li><li>Prestar suporte técnico à equipe Comercial em negociações, reuniões e visitas a clientes.</li><li>Desenvolver soluções técnicas para aplicações especiais e projetos customizados, em conjunto com a Engenharia de Produto.</li><li>Elaborar propostas técnicas, memoriais descritivos, relatórios de simulação e documentação de suporte comercial.</li><li>Identificar e registrar riscos, limitações operacionais e premissas técnicas das aplicações.</li><li>Realizar e acompanhar testes laboratoriais de amostras de minérios e agregados para validação das soluções propostas.</li><li>Atuar como referência técnica na fase de pré-venda, garantindo a adequação das soluções às necessidades dos clientes e às tecnologias disponíveis pela empresa.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Superior completo em Engenharia ou áreas correlatas, ou aprovação do superior imediato.</li><li>Experiência superior a 5 anos em cargo ou função similar.</li><li>Conhecimento em processos de cominuição, britagem, peneiramento, classificação, moagem e processamento mineral.</li><li>Conhecimento em processamento de agregados, balanço de massa e curvas granulométricas.</li><li>Conhecimento em Pacote Office, AutoCAD ou softwares equivalentes.</li><li>Conhecimento em sistemas CRM e ERP corporativos.</li></ul><br /><br /><br /><b>Benefícios</b><br /><br /><li>Assistência médica (Hapvida ou Frei Galvão);</li><li>Assistência odontológica (Uniodonto);</li><li>Refeição no local;</li><li>Vale-alimentação (Ticket);</li><li>Prêmio frequência em vale-alimentação;</li><li>Participação nos Resultados (PPR);</li><li>Programa de bem-estar (TotalPass);</li><li>Convênio farmácia (AFAL e Droga Raia);</li><li>Convênio com ótica;</li><li>Convênio com papelaria;</li><li>Seguro de vida em grupo;</li><li>Transporte fretado para moradores de Limeira (zona urbana);</li><li>Oportunidade de bolsa de estudos;</li><li>Convênio SESI, com acesso a atividades de lazer, cultura e estrutura esportiva.</li>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/furlancarreiras/7/especialista-em-solucoes-tecnico-comerciais?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[2109050]]></companyId>
+    <city><![CDATA[Limeira]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[65425212-99d6-444d-8ae7-426962634d1b]]></partnerJobId>
     <partnerRequisitionId><![CDATA[65425212-99d6-444d-8ae7-426962634d1b]]></partnerRequisitionId>
     <company><![CDATA[Maquinas Furlan - Carreiras]]></company>
@@ -119238,26 +119229,6 @@ crescimento profissional e pessoal de cada colaborador.</b>]]></description>
     <posterEmail><![CDATA[rafaela.patrocinio@furlan.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Atuar no processo de preparação e montagem de moldes para fundição, auxiliando nas atividades de moldagem, movimentação de peças e materiais, abastecimento de máquinas e execução das operações, garantindo o cumprimento das especificações técnicas, padrões de qualidade e normas de segurança.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Transportar peças, moldes e materiais.</li><li>Auxiliar na preparação e montagem de moldes conforme especificações técnicas, utilizando areia, resinas e outros materiais.</li><li>Alocar caixas para a moldagem.</li><li>Executar o socamento dos moldes.</li><li>Realizar o transporte e a pintura de machos.</li><li>Abastecer as máquinas de moldagem com matérias-primas, como areia e ligantes, garantindo o fornecimento contínuo.</li><li>Monitorar o processo de moldagem, verificando a qualidade dos moldes e identificando a necessidade de ajustes.</li><li>Realizar inspeções visuais nas peças fundidas, identificando defeitos, rebarbas ou irregularidades e comunicando à supervisão.</li><li>Realizar a limpeza da área de trabalho e das máquinas, contribuindo para a conservação dos equipamentos.</li><li>Seguir as normas de segurança, utilizando adequadamente os equipamentos de proteção individual (EPIs).</li><li>Atuar conforme as boas práticas ambientais, promovendo o descarte correto de resíduos e o uso consciente dos recursos.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br />Ensino Fundamental Completo<br /><br /><b>Benefícios</b><br /><br /><li>Assistência médica (Hapvida ou Frei Galvão);</li><li>Assistência odontológica (Uniodonto);</li><li>Refeição no local;</li><li>Vale-alimentação (Ticket);</li><li>Prêmio frequência em vale-alimentação;</li><li>Participação nos Resultados (PPR);</li><li>Programa de bem-estar (TotalPass);</li><li>Convênio farmácia (AFAL e Droga Raia);</li><li>Convênio com ótica;</li><li>Convênio com papelaria;</li><li>Seguro de vida em grupo;</li><li>Transporte fretado para moradores de Limeira (zona urbana);</li><li>Oportunidade de bolsa de estudos;</li><li>Convênio SESI, com acesso a atividades de lazer, cultura e estrutura esportiva.</li>]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/furlancarreiras/4/operador-moldagem-jr?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[2109050]]></companyId>
-    <city><![CDATA[Limeira]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[9a6df9cb-ed04-4e83-ab31-c5394f2cac1e]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[9a6df9cb-ed04-4e83-ab31-c5394f2cac1e]]></partnerRequisitionId>
-    <company><![CDATA[Maquinas Furlan - Carreiras]]></company>
-    <title><![CDATA[Eletricista de Manutenção JR]]></title>
-    <posterEmail><![CDATA[rafaela.patrocinio@furlan.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Atuar na manutenção elétrica industrial, realizando reparos, instalações e manutenções preventivas e corretivas em máquinas, equipamentos e instalações elétricas da empresa, garantindo seu bom funcionamento e segurança operacional.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Efetuar reparos em painéis elétricos.</li><li>Realizar manutenção preventiva e corretiva em pontes rolantes, fornos de tratamento térmico e indução, máquinas operatrizes, misturadores de areia e equipamentos de solda.</li><li>Executar manutenção e instalação de linhas telefônicas.</li><li>Realizar manutenção em motores e máquinas elétricas.</li><li>Auxiliar nas atividades de manutenção de equipamentos hidráulicos e pneumáticos.</li><li>Registrar e realizar apontamentos das informações de manutenção.</li><li>Seguir as boas práticas ambientais, garantindo o descarte correto de resíduos e o uso consciente dos recursos.</li><li>Aplicar os princípios do programa 5S e manter a organização da área de trabalho.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>NR 10 – Instalações Elétricas</li><li>NR 10 – SEP </li><li>NR 11 – Ponte Rolante;</li><li>NR 33 – Espaço Confinado;</li><li>NR 35 – Trabalho em altura;</li></ul><br /><br /><b>Benefícios</b><br /><br /><li>Assistência médica (Hapvida ou Frei Galvão);</li><li>Assistência odontológica (Uniodonto);</li><li>Refeição no local;</li><li>Vale-alimentação (Ticket);</li><li>Prêmio frequência em vale-alimentação;</li><li>Participação nos Resultados (PPR);</li><li>Programa de bem-estar (TotalPass);</li><li>Convênio farmácia (AFAL e Droga Raia);</li><li>Convênio com ótica;</li><li>Convênio com papelaria;</li><li>Seguro de vida em grupo;</li><li>Transporte fretado para moradores de Limeira (zona urbana);</li><li>Oportunidade de bolsa de estudos;</li><li>Convênio SESI, com acesso a atividades de lazer, cultura e estrutura esportiva.</li>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/furlancarreiras/3/eletricista-de-manutencao-jr?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[2109050]]></companyId>
     <city><![CDATA[Limeira]]></city>
     <state><![CDATA[São Paulo]]></state>
