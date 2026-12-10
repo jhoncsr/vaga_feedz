@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <source>
-  <lastBuildDate>Thu, 10 Dec 2026 19:18:47 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 20:19:24 GMT</lastBuildDate>
   <publisherUrl>https://www.totvs.com/</publisherUrl>
   <publisher>TOTVS</publisher>
-  <expectedJobCount><![CDATA[4257]]></expectedJobCount>
+  <expectedJobCount><![CDATA[4262]]></expectedJobCount>
   <job>
     <partnerJobId><![CDATA[f65e9225-da86-4ef9-b0f0-0fb387125d35]]></partnerJobId>
     <partnerRequisitionId><![CDATA[f65e9225-da86-4ef9-b0f0-0fb387125d35]]></partnerRequisitionId>
@@ -1028,12 +1028,32 @@ Salário + Produtividade;</li></ul>]]></description>
     <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[8abe2ce1-63d6-478d-8afa-9ac2ef1cc89a]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[8abe2ce1-63d6-478d-8afa-9ac2ef1cc89a]]></partnerRequisitionId>
+    <company><![CDATA[TOTVS]]></company>
+    <title><![CDATA[[Cyber]  Especialista de Segurança da Informação | WAF]]></title>
+    <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um profissional hands-on, com sólida experiência em engenharia, administração e operação de soluções de Web Application Firewall (WAF), para atuar como referência técnica em SecOps NetSec.O profissional deverá possuir capacidade analítica para compreender o comportamento das aplicações, antecipar padrões de ataque e conduzir investigações de alta complexidade, contribuindo diretamente para a proteção dos ambientes e serviços.Será responsável pela sustentação e evolução dos controles de segurança, com autonomia para propor soluções, definir padrões operacionais e desenvolver automações.Atuará em colaboração com os times de SOC, Arquitetura de Segurança, Redes, Infraestrutura, DevOps, Desenvolvimento, fornecedores e clientes internos.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><br /><ul><li>Implementar, administrar e evoluir políticas de WAF, regras customizadas e configurações de proteção, assegurando disponibilidade, performance e resiliência das plataformas.</li><li>Conduzir o onboarding de aplicações, incluindo validação, análise de tráfego e tuning das políticas.</li><li>Avaliar solicitações de exceção, equilibrando riscos de segurança e impactos operacionais.</li><li>Gerenciar controles de Bot Management, proteção DDoS, rate limiting e segurança de APIs.</li><li>Conduzir PoCs (Proof of Concept) de novas tecnologias.</li><li>Investigar falsos positivos e falsos negativos, promovendo o refinamento contínuo das políticas de proteção.</li></ul><ul><li>Liderar investigações, contenção e mitigação de incidentes na camada de aplicação, correlacionando alertas de WAF com logs de aplicações, balanceadores, proxies e gateways.</li><li>Analisar tráfego HTTP/HTTPS para identificar anomalias, ataques automatizados e indicadores de comprometimento (IoCs).</li><li>Apoiar o SOC na triagem e priorização de eventos de segurança.</li><li>Elaborar relatórios técnicos contendo causa raiz, evidências e recomendações de melhoria.</li></ul><ul><li>Automatizar o provisionamento de políticas WAF, gestão de exceções, coleta de evidências e resposta a incidentes.</li><li>Integrar soluções WAF com plataformas SIEM, SOAR e ITSM.</li><li>Criar padrões técnicos, procedimentos operacionais e documentação de arquitetura.</li><li>Desenvolver dashboards e KPIs para monitoramento da eficácia dos controles.</li><li>Atuar em conjunto com os times de Arquitetura, Desenvolvimento, Infraestrutura e Cloud para mitigar falhas estruturais e acompanhar ameaças emergentes.</li><li>Executar planos de ação (RDMs), inclusive fora do horário comercial.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Experiência sólida em Segurança da Informação, com atuação prática na implementação, administração e sustentação de soluções WAF em ambientes de produção.</li><li>Conhecimento aprofundado de HTTP/HTTPS, incluindo métodos, headers, status codes, cookies, sessões, redirects e estrutura de requisições e respostas.</li><li>Domínio de segurança de aplicações Web e APIs, incluindo:<ul><li>OWASP Top 10;</li><li>OWASP API Security Top 10;</li><li>OWASP Core Rule Set;</li><li>SQL Injection (SQLi);</li><li>Cross-Site Scripting (XSS);</li><li>Cross-Site Request Forgery (CSRF);</li><li>Remote Code Execution (RCE);</li><li>Server-Side Request Forgery (SSRF);</li><li>Path Traversal;</li><li>Command Injection;</li><li>Session Hijacking.</li></ul></li><li>Conhecimento avançado de TCP/IP, DNS, TLS, certificados X.509, cifras, proxies reversos, balanceadores de carga, gateways de aplicação e SDN.</li><li>Experiência em análise de tráfego e troubleshooting utilizando tcpdump, Wireshark, MTR, ping, tcping, httping ou ferramentas equivalentes.</li><li>Experiência em investigação de incidentes, modelagem de ameaças, análise de vulnerabilidades de infraestrutura e aplicações, interpretação de logs e correlação de eventos em SIEM.</li><li>Conhecimento de arquitetura de sistemas operacionais Windows e Linux.</li><li>Conhecimento de ambientes Cloud multi-tenant, modelos SaaS, PaaS e IaaS e conceito de responsabilidade compartilhada.</li><li>Experiência com scripting utilizando Python, PowerShell ou Bash.</li><li>Conhecimento de APIs REST e integração de ferramentas de segurança.</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13394/cyber-especialista-de-seguranca-da-informacao-waf?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[228296]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[b56af51c-5afa-4100-89ae-a83521e2c8d9]]></partnerJobId>
     <partnerRequisitionId><![CDATA[b56af51c-5afa-4100-89ae-a83521e2c8d9]]></partnerRequisitionId>
     <company><![CDATA[TOTVS]]></company>
     <title><![CDATA[[Cyber] Coordenação Cloud - (MSS) – IaaS]]></title>
     <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um profissional com sólida experiência em Segurança da Informação, infraestrutura Cloud, gestão de pessoas e operações tecnológicas, capaz de conciliar conhecimento técnico, visão estratégica, capacidade de execução e orientação ao negócio.Será responsável pela gestão e evolução de SecOps Servidores e pela construção e gestão da operação MSS para clientes IaaS, incluindo formação da equipe, desenvolvimento do catálogo de serviços e definição do modelo operacional.Deverá desdobrar a estratégia da gerência em planos de ação, coordenar equipes, acompanhar indicadores e garantir previsibilidade e qualidade das entregas, com autonomia, ownership e foco em automação e melhoria contínua.Atuará de forma integrada com Arquitetura de Segurança, SOC, DevSecOps, Infraestrutura, Engenharia, Produto, Comercial, FinOps e Governança.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Gestão de pessoas e liderança: Coordenar e desenvolver equipes, conduzindo recrutamento, onboarding, reuniões de 1:1, avaliações de performance, feedbacks, planos de desenvolvimento e sucessão.</li><li>Gestão de SecOps Servidores: Garantir disponibilidade, performance, capacidade, resiliência e evolução dos controles de EDR/XDR, Application Allowlisting, PAM, SIEM, Hardening e autenticação.</li><li>Estruturação da operação MSS – IaaS: Construir e gerenciar a equipe de serviços gerenciados para clientes IaaS, definindo competências, dimensionamento, processos, responsabilidades, atendimento e indicadores.</li><li>Gestão do catálogo MSS: Estruturar, operacionalizar e evoluir o portfólio, definindo escopo, requisitos técnicos, SLAs, responsabilidades compartilhadas, onboarding, atendimento e sustentação.</li><li>Viabilidade dos serviços: Avaliar aspectos técnicos, operacionais e financeiros das ofertas, contribuindo para business cases, precificação, composição de custos, rentabilidade e expansão em conjunto com Produto, Comercial e FinOps.</li><li>Gestão operacional: Coordenar projetos, backlog, mudanças, incidentes e problemas, assegurando organização, priorização, produtividade, prazos e qualidade das entregas.</li><li>Indicadores e capacidade: Estruturar e acompanhar KPIs, SLAs, cobertura, disponibilidade, qualidade, eficiência e capacidade das soluções e serviços.</li><li>Orçamento e fornecedores: Apoiar planejamento e acompanhamento orçamentário, contratos, licenciamento, custos operacionais e relacionamento com fornecedores e fabricantes.</li><li>Incidentes críticos e continuidade: Coordenar a atuação das equipes, escalonamentos, comunicação, análise de causa raiz e acompanhamento dos planos de ação.</li><li>Automação, inovação e IA: Promover eficiência, escalabilidade e melhoria contínua por meio de automação, integração de plataformas e inteligência artificial.</li><li>Governança técnica: Garantir padronização de processos, gestão de riscos, documentação, conformidade e transição operacional de novas tecnologias com Arquitetura de Segurança.</li><li>Planejamento e comunicação executiva: Apoiar a gerência no roadmap, metas, planejamento de iniciativas, gestão de performance e apresentações executivas de resultados, riscos e oportunidades.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><br /><ul><li>Experiência consolidada na gestão de equipes técnicas de Segurança da Informação, infraestrutura ou operações Cloud.</li><li>Experiência em gestão de performance, desenvolvimento de pessoas, recrutamento e formação de equipes.</li><li>Experiência em planejamento, priorização e gestão de projetos e demandas operacionais.</li><li>Experiência em incidentes críticos, problemas, mudanças e continuidade operacional.</li><li>Experiência na construção e acompanhamento de indicadores de desempenho, produtividade, qualidade e níveis de serviço.</li><li>Conhecimento de gestão de serviços de TI, ITSM e ITIL.</li></ul><ul><li>Sólida experiência em Segurança da Informação, Security Operations ou Security Engineering.</li><li>Conhecimento de arquitetura e segurança Cloud, modelos IaaS, PaaS, SaaS, multi-tenancy e responsabilidade compartilhada.</li><li>Conhecimento de infraestrutura, Windows e Linux, redes, virtualização e alta disponibilidade.</li><li>Conhecimento de EDR/XDR, Application Allowlisting, PAM, SIEM, Hardening, gestão de vulnerabilidades e proteção de workloads.</li><li>Conhecimento de Firewall, WAF, Anti-DDoS, ZTNA e DNS Security.</li><li>Conhecimento de Zero Trust, Least Privilege, Defense in Depth, ISO 27001, NIST, CIS e MITRE ATT&amp;CK.</li><li>Capacidade de avaliar riscos técnicos e operacionais e direcionar discussões e decisões técnicas.</li></ul><strong>Gestão de serviços e negócios</strong><ul><li>Experiência na estruturação, implantação ou gestão de serviços tecnológicos ou gerenciados.</li><li>Conhecimento de catálogos de serviços, SLAs, modelos de atendimento e responsabilidades operacionais.</li><li>Conhecimento de dimensionamento de equipes, capacidade operacional e planejamento de recursos.</li><li>Conhecimento de gestão orçamentária, contratos, licenciamento e composição de custos.</li><li>Capacidade de elaborar business cases, avaliar viabilidade de iniciativas e mensurar resultados.</li><li>Capacidade de traduzir necessidades técnicas em propostas de valor para clientes e para o negócio.</li><li>Experiência no relacionamento com clientes e stakeholders de serviços tecnológicos.</li></ul><ul><li>Conhecimento de automação de processos, integração de sistemas e APIs.</li><li>Conhecimento de observabilidade, monitoramento e análise de dados.</li><li>Familiaridade com aplicações de inteligência artificial em operações de segurança.</li><li>Capacidade de identificar oportunidades de otimização, ganho de escala e redução de esforço operacional.</li><li>Inglês avançado para comunicação com fornecedores, fabricantes e equipes internacionais.</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
+    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um profissional com sólida experiência em Segurança da Informação, infraestrutura Cloud, gestão de pessoas e operações tecnológicas, capaz de conciliar conhecimento técnico, visão estratégica, capacidade de execução e orientação ao negócio.Será responsável pela gestão e evolução de SecOps Servidores e pela construção e gestão da operação MSS para clientes IaaS, incluindo formação da equipe, desenvolvimento do catálogo de serviços e definição do modelo operacional.Deverá desdobrar a estratégia da gerência em planos de ação, coordenar equipes, acompanhar indicadores e garantir previsibilidade e qualidade das entregas, com autonomia, ownership e foco em automação e melhoria contínua.Atuará de forma integrada com Arquitetura de Segurança, SOC, DevSecOps, Infraestrutura, Engenharia, Produto, Comercial, FinOps e Governança.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Gestão de pessoas e liderança: Coordenar e desenvolver equipes, conduzindo recrutamento, onboarding, reuniões de 1:1, avaliações de performance, feedbacks, planos de desenvolvimento e sucessão.</li><li>Gestão de SecOps Servidores: Garantir disponibilidade, performance, capacidade, resiliência e evolução dos controles de EDR/XDR, Application Allowlisting, PAM, SIEM, Hardening e autenticação.</li><li>Estruturação da operação MSS – IaaS: Construir e gerenciar a equipe de serviços gerenciados para clientes IaaS, definindo competências, dimensionamento, processos, responsabilidades, atendimento e indicadores.</li><li>Gestão do catálogo MSS: Estruturar, operacionalizar e evoluir o portfólio, definindo escopo, requisitos técnicos, SLAs, responsabilidades compartilhadas, onboarding, atendimento e sustentação.</li><li>Viabilidade dos serviços: Avaliar aspectos técnicos, operacionais e financeiros das ofertas, contribuindo para business cases, precificação, composição de custos, rentabilidade e expansão em conjunto com Produto, Comercial e FinOps.</li><li>Gestão operacional: Coordenar projetos, backlog, mudanças, incidentes e problemas, assegurando organização, priorização, produtividade, prazos e qualidade das entregas.</li><li>Indicadores e capacidade: Estruturar e acompanhar KPIs, SLAs, cobertura, disponibilidade, qualidade, eficiência e capacidade das soluções e serviços.</li><li>Orçamento e fornecedores: Apoiar planejamento e acompanhamento orçamentário, contratos, licenciamento, custos operacionais e relacionamento com fornecedores e fabricantes.</li><li>Incidentes críticos e continuidade: Coordenar a atuação das equipes, escalonamentos, comunicação, análise de causa raiz e acompanhamento dos planos de ação.</li><li>Automação, inovação e IA: Promover eficiência, escalabilidade e melhoria contínua por meio de automação, integração de plataformas e inteligência artificial.</li><li>Governança técnica: Garantir padronização de processos, gestão de riscos, documentação, conformidade e transição operacional de novas tecnologias com Arquitetura de Segurança.</li><li>Planejamento e comunicação executiva: Apoiar a gerência no roadmap, metas, planejamento de iniciativas, gestão de performance e apresentações executivas de resultados, riscos e oportunidades.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><br /><ul><li>Experiência consolidada na gestão de equipes técnicas de Segurança da Informação, infraestrutura ou operações Cloud.</li><li>Experiência em gestão de performance, desenvolvimento de pessoas, recrutamento e formação de equipes.</li><li>Experiência em planejamento, priorização e gestão de projetos e demandas operacionais.</li><li>Experiência em incidentes críticos, problemas, mudanças e continuidade operacional.</li><li>Experiência na construção e acompanhamento de indicadores de desempenho, produtividade, qualidade e níveis de serviço.</li><li>Conhecimento de gestão de serviços de TI, ITSM e ITIL.</li></ul><ul><li>Sólida experiência em Segurança da Informação, Security Operations ou Security Engineering.</li><li>Conhecimento de arquitetura e segurança Cloud, modelos IaaS, PaaS, SaaS, multi-tenancy e responsabilidade compartilhada.</li><li>Conhecimento de infraestrutura, Windows e Linux, redes, virtualização e alta disponibilidade.</li><li>Conhecimento de EDR/XDR, Application Allowlisting, PAM, SIEM, Hardening, gestão de vulnerabilidades e proteção de workloads.</li><li>Conhecimento de Firewall, WAF, Anti-DDoS, ZTNA e DNS Security.</li><li>Conhecimento de Zero Trust, Least Privilege, Defense in Depth, ISO 27001, NIST, CIS e MITRE ATT&amp;CK.</li><li>Capacidade de avaliar riscos técnicos e operacionais e direcionar discussões e decisões técnicas.</li></ul><ul><li>Experiência na estruturação, implantação ou gestão de serviços tecnológicos ou gerenciados.</li><li>Conhecimento de catálogos de serviços, SLAs, modelos de atendimento e responsabilidades operacionais.</li><li>Conhecimento de dimensionamento de equipes, capacidade operacional e planejamento de recursos.</li><li>Conhecimento de gestão orçamentária, contratos, licenciamento e composição de custos.</li><li>Capacidade de elaborar business cases, avaliar viabilidade de iniciativas e mensurar resultados.</li><li>Capacidade de traduzir necessidades técnicas em propostas de valor para clientes e para o negócio.</li><li>Experiência no relacionamento com clientes e stakeholders de serviços tecnológicos.</li></ul><ul><li>Conhecimento de automação de processos, integração de sistemas e APIs.</li><li>Conhecimento de observabilidade, monitoramento e análise de dados.</li><li>Familiaridade com aplicações de inteligência artificial em operações de segurança.</li><li>Capacidade de identificar oportunidades de otimização, ganho de escala e redução de esforço operacional.</li><li>Inglês avançado para comunicação com fornecedores, fabricantes e equipes internacionais.</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13392/cyber-coordenacao-cloud-mss-iaas?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[228296]]></companyId>
     <city><![CDATA[São Paulo]]></city>
@@ -1051,10 +1071,10 @@ Salário + Produtividade;</li></ul>]]></description>
     <partnerJobId><![CDATA[44b0f29a-2c42-426e-a41c-a110f1995ead]]></partnerJobId>
     <partnerRequisitionId><![CDATA[44b0f29a-2c42-426e-a41c-a110f1995ead]]></partnerRequisitionId>
     <company><![CDATA[TOTVS]]></company>
-    <title><![CDATA[[SegInfo] Analista de Segurança da Informação - SecOps Servidores]]></title>
+    <title><![CDATA[[Cyber] Analista de Segurança da Informação Senior - SecOps Servidores]]></title>
     <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um profissional com perfil técnico, hands-on, investigativo e orientado à resolução de problemas, que atuará na administração, sustentação e evolução operacional das soluções de segurança da TOTVS Cloud.O profissional deverá possuir autonomia na condução de atividades operacionais, capacidade analítica para investigação de problemas, conhecimento de infraestrutura e sistemas operacionais, além de comprometimento com a qualidade, organização e cumprimento dos prazos de suas entregas.Esperamos um profissional proativo, com senso de responsabilidade sobre as soluções administradas, capacidade de identificar oportunidades de melhoria e interesse no desenvolvimento de automações e aplicação de inteligência artificial às operações de segurança.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Sustentação de soluções de segurança: Administrar, monitorar e garantir o funcionamento adequado das ferramentas de Segurança da Informação, acompanhando sua disponibilidade, integridade, performance e efetividade.</li><li>Administração de EDR: Gerenciar agentes de proteção de endpoints e servidores, acompanhar indicadores de cobertura, realizar atualizações, aplicar políticas e solucionar problemas operacionais.</li><li>Administração de Application Allowlisting: Administrar políticas de controle de execução de aplicações, investigar bloqueios, analisar exceções e garantir a efetividade dos controles de segurança.</li><li>Administração de SIEM: Sustentar integrações, fontes de logs e mecanismos de coleta de eventos, garantindo a disponibilidade e integridade das informações utilizadas pelas operações de segurança.</li><li>Administração de PAM e cofre de senhas: Operar soluções de gerenciamento de acessos privilegiados, credenciais e controles de acesso.</li><li>Gestão de agentes de segurança: Acompanhar a cobertura, conectividade, versões, integridade e funcionamento dos agentes de segurança instalados nos ambientes Cloud.</li><li>Troubleshooting: Investigar e solucionar problemas relacionados a bloqueios, indisponibilidade, conectividade e consumo de recursos das soluções de segurança.</li><li>Apoio à resposta a incidentes: Atuar em conjunto com o SOC e demais equipes técnicas na coleta de evidências, execução de ações de contenção e recuperação dos ambientes.</li><li>Atendimento de demandas: Atender requisições, incidentes, problemas e mudanças por meio das ferramentas corporativas de ITSM, garantindo qualidade e rastreabilidade.</li><li>Gestão de mudanças: Planejar e executar mudanças operacionais, considerando riscos, dependências, testes, procedimentos de rollback e validações pós-implementação.</li><li>Automação de processos: Desenvolver scripts e workflows para reduzir atividades manuais, otimizar processos e aumentar a eficiência operacional.</li><li>Inteligência artificial aplicada: Utilizar ferramentas corporativas de IA para apoiar análises técnicas, troubleshooting, desenvolvimento de scripts, documentação e automação de atividades.</li><li>Integrações: Consumir APIs e desenvolver integrações entre ferramentas de segurança e plataformas de automação, como n8n ou equivalentes.</li><li>Melhoria contínua: Identificar deficiências e oportunidades de melhoria nos controles de segurança, propondo ações corretivas e preventivas.</li><li>Indicadores operacionais: Acompanhar indicadores de cobertura, disponibilidade, conformidade, performance e saúde das soluções de segurança.</li><li>Documentação técnica: Elaborar e manter procedimentos operacionais, runbooks, registros técnicos e bases de conhecimento.</li><li>Implantação de soluções: Apoiar o time de Arquitetura de Segurança na homologação, implantação e operacionalização de novas soluções e controles.</li><li>Relacionamento com fornecedores: Interagir com fabricantes e fornecedores para investigação de problemas e acompanhamento de chamados técnicos.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Experiência em Segurança da Informação, Security Operations, Blue Team ou áreas correlatas.</li><li>Conhecimento de administração e segurança de sistemas operacionais Windows Server e Linux.</li><li>Experiência prática na administração de soluções de segurança, especialmente EDR/XDR, Application Allowlisting, SIEM ou PAM.</li><li>Conhecimento de arquitetura de redes, protocolos TCP/IP, DNS, HTTP/HTTPS, TLS e conectividade.</li><li>Conhecimento de virtualização, infraestrutura Cloud, alta disponibilidade e modelos de serviços IaaS e PaaS.</li><li>Conhecimento dos conceitos de multi-tenancy e responsabilidade compartilhada.</li><li>Capacidade de investigar problemas de CPU, memória, disco, processos, serviços e conectividade.</li><li>Conhecimento de ferramentas de monitoramento e observabilidade, como Grafana, Zabbix ou equivalentes.</li><li>Experiência com scripting e automação utilizando PowerShell, Python ou Bash.</li><li>Conhecimento de APIs REST, JSON e integração entre sistemas.</li><li>Conhecimento de inteligência artificial generativa e sua aplicação em atividades técnicas e operacionais.</li><li>Capacidade de utilizar IA como apoio ao desenvolvimento e revisão de scripts, análises técnicas e automações, validando criticamente os resultados.</li><li>Conhecimento de práticas seguras de utilização de inteligência artificial e proteção de informações corporativas.</li><li>Conhecimento de gestão de identidades e acessos, incluindo RBAC, MFA e privilégio mínimo.</li><li>Conhecimento de análise de logs, vulnerabilidades e fundamentos da anatomia de ataques cibernéticos.</li><li>Conhecimento de processos de gestão de incidentes, problemas e mudanças.</li><li>Conhecimento de boas práticas e frameworks de segurança, como CIS Controls, NIST e MITRE ATT&amp;CK.</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13393/seginfo-analista-de-seguranca-da-informacao-secops-servidores?applicationSource=0]]></applyUrl>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13393/cyber-analista-de-seguranca-da-informacao-senior-secops-servidores?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[228296]]></companyId>
     <city><![CDATA[São Paulo]]></city>
     <state><![CDATA[São Paulo]]></state>
@@ -1071,10 +1091,10 @@ Salário + Produtividade;</li></ul>]]></description>
     <partnerJobId><![CDATA[70c464e8-efa7-43a6-91d9-043d24f88629]]></partnerJobId>
     <partnerRequisitionId><![CDATA[70c464e8-efa7-43a6-91d9-043d24f88629]]></partnerRequisitionId>
     <company><![CDATA[TOTVS]]></company>
-    <title><![CDATA[[SegInfo] vAnalista de Segurança da Informação Sênior T- Cloud]]></title>
+    <title><![CDATA[[Cyber] Analista de Segurança da Informação Sênior T- Cloud]]></title>
     <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um profissional com perfil técnico, hands-on, generalista, elevada capacidade analítica e sólida experiência em infraestrutura e operações de Segurança da Informação.O profissional será responsável pela sustentação, administração, otimização e evolução operacional das soluções de segurança que protegem os ambientes computacionais da TOTVS Cloud.Deverá possuir autonomia para investigar problemas complexos, compreender as interdependências entre os diferentes componentes da infraestrutura, avaliar riscos e impactos, propor soluções e conduzir sua implementação de ponta a ponta.Esperamos um profissional com forte senso de ownership, capacidade de antecipar problemas, questionar processos existentes e transformar atividades operacionais em soluções padronizadas, automatizadas e escaláveis.Deverá atuar como referência técnica para os demais integrantes da equipe, apoiando decisões, disseminando conhecimento, revisando entregas e contribuindo para o desenvolvimento dos profissionais de menor senioridade.Trabalhará de forma integrada com as equipes de Arquitetura de Segurança, SOC, DevSecOps, Redes, Sistemas Operacionais, Virtualização, Hardware, Storage, Backup, Banco de Dados, SRE, Desenvolvimento e Nuvens Públicas.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Referência técnica: Atuar como referência técnica do time de SecOps Servidores, conduzindo demandas de alta complexidade, apoiando decisões técnicas e orientando profissionais de menor senioridade.</li><li>Sustentação e evolução de soluções de segurança: Garantir a disponibilidade, eficiência, escalabilidade, resiliência e efetividade das ferramentas de Segurança da Informação.</li><li>Administração avançada de EDR: Gerenciar e evoluir políticas, estratégias de atualização, cobertura, integridade e performance dos agentes de segurança, considerando a criticidade dos ambientes produtivos.</li><li>Administração avançada de Application Allowlisting: Avaliar e otimizar políticas de controle de execução, investigar bloqueios complexos e propor melhorias que equilibrem segurança e disponibilidade.</li><li>Administração e evolução de SIEM: Garantir a confiabilidade das integrações, fontes de logs, mecanismos de coleta, processamento e disponibilidade dos eventos de segurança, propondo melhorias na qualidade e cobertura das informações.</li><li>Administração de PAM e cofre de senhas: Sustentar e aprimorar os controles de gerenciamento de acessos privilegiados, credenciais e integrações.</li><li>Gestão estratégica de agentes de segurança: Definir estratégias operacionais de implantação, atualização, monitoramento e recuperação de agentes em ambientes de larga escala.</li><li>Troubleshooting avançado: Conduzir investigações de alta complexidade envolvendo sistemas operacionais, aplicações, redes, storage, virtualização e soluções de segurança.</li><li>Análise de causa raiz: Conduzir análises de problemas recorrentes e incidentes operacionais, identificando causas, fatores contribuintes e ações preventivas.</li><li>Apoio técnico à resposta a incidentes: Atuar em conjunto com o SOC na investigação e resolução de incidentes complexos, fornecendo suporte especializado e conduzindo ações técnicas de contenção e recuperação.</li><li>Gestão de mudanças críticas: Planejar, avaliar e conduzir mudanças de alta complexidade, considerando riscos, impactos, dependências, capacidade da infraestrutura, estratégias de implantação gradual e rollback.</li><li>Qualidade das entregas: Estabelecer critérios técnicos de validação, revisar entregas, identificar inconsistências e promover boas práticas para redução de falhas operacionais e retrabalho.</li><li>Automação e engenharia de segurança: Desenvolver soluções, scripts e workflows escaláveis para automatizar processos, reduzir atividades manuais e aumentar a capacidade operacional da equipe.</li><li>Inteligência artificial aplicada: Propor e implementar soluções baseadas em IA para análise de informações, troubleshooting, geração e revisão de scripts, documentação, automação e apoio às operações de segurança.</li><li>Integrações e orquestração: Desenvolver integrações entre plataformas de segurança, APIs REST, ferramentas de ITSM e plataformas de automação, como n8n ou equivalentes.</li><li>Segurança das automações: Garantir boas práticas de desenvolvimento, versionamento, tratamento de erros, proteção de credenciais, controle de acesso, rastreabilidade e validação das automações.</li><li>Melhoria contínua: Avaliar a efetividade dos controles de segurança, identificar riscos e oportunidades de evolução e propor planos de ação em conjunto com as áreas responsáveis.</li><li>Indicadores e métricas: Desenvolver e aprimorar indicadores relacionados à cobertura, disponibilidade, conformidade, performance e efetividade das soluções de segurança.</li><li>Gestão técnica de fornecedores: Conduzir escalonamentos críticos, discussões técnicas, análise de problemas e acompanhamento de planos de ação junto aos fabricantes.</li><li>Documentação e padronização: Desenvolver e revisar procedimentos operacionais, runbooks, padrões técnicos e bases de conhecimento.</li><li>Mentoria técnica: Compartilhar conhecimento, orientar profissionais de menor senioridade e contribuir para o desenvolvimento técnico e a autonomia da equipe.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><br /><ul><li>Experiência consolidada em Security Operations, Security Engineering, Segurança da Informação ou áreas correlatas.</li><li>Experiência avançada na administração e sustentação de soluções EDR/XDR/Allowlisting em ambientes produtivos (CrowdStrike Falcon, ThreatLocker).</li><li>CyberArk e soluções de Privileged Access Management.</li><li>Conhecimento dos princípios de Zero Trust, Defense in Depth, Least Privilege e redução da superfície de ataque.</li><li>Conhecimento de ameaças cibernéticas, técnicas de ataque e mecanismos de defesa.</li><li>Elastic Stack, agentes e infraestrutura de coleta de logs.</li><li>Public Cloud Provider - OCI, AWS, Azure ou GCP.</li></ul>Sistemas operacionais e infraestrutura<ul><li>Conhecimento avançado de administração, arquitetura e troubleshooting de sistemas operacionais Windows Server e Linux.</li><li>Conhecimento de processos, serviços, permissões, logs, políticas de segurança, gerenciamento de recursos e mecanismos de autenticação.</li><li>Conhecimento de redes e protocolos, incluindo TCP/IP, DNS, HTTP/HTTPS e TLS.</li><li>Conhecimento de virtualização, storage, alta disponibilidade, backup e recuperação de ambientes.</li><li>Experiência com ambientes Cloud, modelos IaaS e PaaS e conceitos de responsabilidade compartilhada.</li><li>Capacidade de diagnosticar problemas complexos de infraestrutura, conectividade, performance e disponibilidade.</li><li>Administração de soluções de segurança em ambientes com milhares de servidores.</li></ul><ul><li>Conhecimento de Active Directory, LDAP, AAA, MFA, RBAC e gerenciamento de identidades e acessos.</li><li>Conhecimento de certificados digitais, PKI, criptografia e mecanismos de autenticação.</li><li>Familiaridade com protocolos de autenticação e federação de identidades.</li></ul><ul><li>Experiência prática no desenvolvimento de scripts e automações utilizando PowerShell, Python ou Bash.</li><li>Experiência com APIs REST, JSON e integração entre sistemas.</li><li>Conhecimento de Git, versionamento de código e boas práticas de desenvolvimento de automações.</li><li>Experiência com ferramentas de monitoramento e observabilidade, como Grafana, Zabbix ou equivalentes.</li><li>Uso do n8n e desenvolvimento de agentes de inteligência artificial.</li><li>Capacidade de analisar logs, métricas e eventos para diagnóstico de problemas e identificação de anomalias.</li><li>Familiaridade com inteligência artificial generativa aplicada a atividades técnicas, considerando seus riscos e limitações.</li></ul>Governança e operações<ul><li>Experiência em gestão de incidentes, problemas, mudanças e análise de causa raiz.</li><li>Experiência no planejamento de implantações, atualizações e mudanças críticas em ambientes produtivos.</li><li>Conhecimento de metodologias de testes, validação, contingência e rollback.</li><li>Conhecimento de frameworks e boas práticas de segurança, como CIS Controls, CIS Benchmarks, NIST, ISO 27001 e MITRE ATT&amp;CK.</li><li>Inglês avançado para leitura de documentação, escrita e condução de discussões técnicas com fabricantes internacionais.</li></ul>COMPETÊNCIAS COMPORTAMENTAIS<ul><li>Elevada capacidade analítica e pensamento crítico.</li><li>Autonomia técnica e capacidade de tomada de decisão.</li><li>Senso de responsabilidade e comprometimento com os resultados.</li><li>Perfil investigativo, proativo e orientado à resolução definitiva de problemas.</li><li>Capacidade de antecipar riscos e avaliar impactos técnicos e operacionais.</li><li>Visão sistêmica da infraestrutura e das necessidades do negócio.</li><li>Liderança técnica e capacidade de influenciar decisões.</li><li>Capacidade de conduzir problemas complexos de forma estruturada.</li><li>Planejamento, organização e capacidade de priorização.</li><li>Comunicação clara, objetiva e adequada a diferentes públicos.</li><li>Capacidade de atuar sob pressão em situações críticas.</li><li>Habilidade para compartilhar conhecimento e desenvolver tecnicamente outros profissionais.</li><li>Trabalho colaborativo com equipes multidisciplinares.</li><li>Perfil autodidata, inovador e orientado à melhoria contínua.</li><li>Capacidade de adaptação a mudanças de cenário e prioridades.</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13391/seginfo-vanalista-de-seguranca-da-informacao-senior-t-cloud?applicationSource=0]]></applyUrl>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13391/cyber-analista-de-seguranca-da-informacao-senior-t-cloud?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[228296]]></companyId>
     <city><![CDATA[São Paulo]]></city>
     <state><![CDATA[São Paulo]]></state>
@@ -2480,6 +2500,26 @@ eles de mercado ou internos. <br />
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/7795/servicos-analista-de-implantacao-pleno-protheus?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[228296]]></companyId>
     <city><![CDATA[Limeira]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[e0cf0576-7fb3-45bd-a2e0-d53ca2ba234f]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[e0cf0576-7fb3-45bd-a2e0-d53ca2ba234f]]></partnerRequisitionId>
+    <company><![CDATA[TOTVS]]></company>
+    <title><![CDATA[[Infra] Analista de Redes Sênior - T-Cloud]]></title>
+    <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Será responsável pela sustentação, operação e evolução do ambiente de Redes do Cloud Computing da TOTVS, atuando como referência técnica do squad e como profissional N3 na execução de demandas operacionais, incidentes, mudanças e projetos.Será responsável por conduzir atividades de maior complexidade com autonomia, apoiar o Especialista de Redes em discussões de arquitetura, Assessments e Capacity Planning, além de orientar tecnicamente os profissionais dos níveis N1 e N2.Atuará de forma colaborativa com equipes multidisciplinares de infraestrutura, fornecedores e fabricantes, contribuindo para a evolução contínua do ambiente.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Prestar suporte técnico N2/N3 aos níveis anteriores, tratando chamados e demandas de maior complexidade com autonomia.</li><li>Atuar na resolução de incidentes e problemas críticos do ambiente de Redes, apoiando o Especialista na condução das tratativas e elaborando documentações de RCA (Root Cause Analysis).</li><li>Planejar e executar mudanças (RDMs) de média e alta complexidade, contemplando plano de implementação, testes e rollback, conforme o processo de Change.</li><li>Executar e garantir a qualidade das entregas do catálogo de serviços de Redes, incluindo VPN, Firewall, Load Balancer, NSX/ACI e conectividade, respeitando os SLAs.</li><li>Abrir e acompanhar chamados junto a fornecedores e fabricantes, coletando evidências técnicas para apoiar as tratativas.</li><li>Criar e manter automações e scripts para reduzir o esforço operacional das equipes N1 e N2.</li><li>Acompanhar o monitoramento dos equipamentos de Redes, tratar alertas e propor ajustes de thresholds e novos indicadores.</li><li>Coletar e manter atualizados os dados de capacidade dos equipamentos de Redes, sinalizando riscos ao Especialista e à coordenação.</li><li>Participar de Assessments e projetos de infraestrutura, executando as atividades técnicas sob sua responsabilidade.</li><li>Criar e manter documentações técnicas, procedimentos operacionais e desenhos de topologia dos ambientes sob sua responsabilidade.</li><li>Orientar tecnicamente os analistas N1 e N2, promovendo repasses de conhecimento e treinamentos internos.</li><li>Pesquisar novas tecnologias e boas práticas, propondo melhorias para o ambiente.</li><li>Atuar na escala de plantão e sobreaviso da equipe de Redes.</li><li>Prestar atendimento de qualidade, mantendo uma postura cordial com clientes internos e externos.</li><li>Praticar continuamente o feedback horizontal e vertical, por meio de uma comunicação assertiva e empática.</li><li>Reportar ao People Lead eventuais conflitos, faltas e dificuldades relacionadas a RH, utilizando os canais oficiais de comunicação.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Conhecimento avançado em Redes e intermediário em Segurança da Informação.</li><li>Conhecimento intermediário em DevOps de Redes.</li><li>Habilidade avançada em diagnóstico, solução de problemas e análise técnica.</li><li>Conhecimento intermediário em automação, utilizando Python, Bash, Shell ou PowerShell, com aplicação prática no contexto de Redes.</li><li>Conhecimento dos processos ITIL, especialmente Incidente, Problema e Mudança.</li><li>Comunicação assertiva, boa comunicação escrita e organização.</li><li>Senso de priorização e autonomia na execução das demandas.</li><li>Capacidade de disseminar conhecimento e orientar tecnicamente profissionais dos níveis anteriores.</li><li>Experiência de atuação em equipes e projetos multidisciplinares.</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13396/infra-analista-de-redes-senior-t-cloud?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[228296]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
     <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
@@ -18028,26 +18068,6 @@ Participar de treinamentos e reuniões comerciais sempre que solicitado.</li></u
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[545756ba-cecb-4d1c-911a-9f44cb0089e5]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[545756ba-cecb-4d1c-911a-9f44cb0089e5]]></partnerRequisitionId>
-    <company><![CDATA[Grupo Guaraves]]></company>
-    <title><![CDATA[Aux. Carga e Descarga]]></title>
-    <posterEmail><![CDATA[anderson.oliveira@guaraves.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Realizar atividades de carga e descarga de mercadorias, auxiliando no carregamento, descarregamento, movimentação e organização de produtos, conforme os procedimentos estabelecidos pela empresa, garantindo a integridade das mercadorias, a organização do ambiente de trabalho e o cumprimento das normas de segurança.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar carga e descarga de mercadorias;</li><li>Organizar e separar os produtos de acordo com as especificações;</li><li>Realizar a conferência de materiais recebidos e enviados;</li><li>Auxiliar na movimentação interna de materiais;</li><li>Zelar pela limpeza e organização do local de trabalho.</li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Experiência prévia na área de carga e descarga;</li><li>Bom condicionamento físico e capacidade para trabalho em equipe.</li></ul><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>VA</li><li>Bonificação por resultado de loja;</li><li>Plano odontológico por coparticipação a baixo custo.</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasguaraves/470/aux-carga-e-descarga?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[6994713]]></companyId>
-    <city><![CDATA[Patos]]></city>
-    <state><![CDATA[Paraíba]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[199706f0-a28f-4eee-85c7-85f1ee5a4240]]></partnerJobId>
     <partnerRequisitionId><![CDATA[199706f0-a28f-4eee-85c7-85f1ee5a4240]]></partnerRequisitionId>
     <company><![CDATA[Grupo Guaraves]]></company>
@@ -23360,7 +23380,7 @@ aulas e avaliações práticas;</li><li>Controle de presença de alunos e visita
 prática;</li><li>Operar e prestar suporte no uso de equipamentos tecnológicos e
 laboratoriais utilizados nas atividades acadêmicas;</li><li>Atuar em conformidade com normas, procedimentos técnicos, diretrizes
 institucionais e de biossegurança;</li><li>Participar de treinamentos, reuniões, atividades e eventos institucionais
-relacionadas à área;</li><li>Executar as demais atividades inerentes à função.</li></ul><br /><br /><b>Horário de Trabalho:</b> Segunda a Sexta das 16h às 22h - 30 horas semanais<br />
+relacionadas à área;</li><li>Colaborar com a equipe do Polo, apoiando na aplicação de provas e demais rotinas, contribuindo para o bom funcionamento das atividades;</li><li>Executar as demais atividades inerentes à função.</li></ul><br /><br /><b>Horário de Trabalho:</b> Segunda a Sexta das 16h às 22h - 30 horas semanais<br />
 
 <b> </b><b>Local de Trabalho: </b>UNIFESO - POLO EAD SAQUAREMA<br /><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo e curso técnico em análises clinicas;</li><li>Atuação anterior na função ou em ambientes de laboratórios;</li><li>Vaga 100% presencial – Residir em Saquarema<br /></li></ul>
 
@@ -25893,6 +25913,50 @@ inconsistências e serviços sem materiais </li></ul><br /><br /><b>Benefícios<
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[56e33916-9886-4edf-8846-4aec66ae2cb9]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[56e33916-9886-4edf-8846-4aec66ae2cb9]]></partnerRequisitionId>
+    <company><![CDATA[Ceneged]]></company>
+    <title><![CDATA[FISCAL DE CAMPO]]></title>
+    <posterEmail><![CDATA[adrianakarla@ceneged.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Aqui, seu talento será valorizado e suas ideias terão espaço para crescer. Estamos comprometidos com o desenvolvimento profissional de nossos colaboradores(as) e acreditamos que a sua contribuição pode fazer a diferença no nosso sucesso coletivo. Ao se juntar a nós, você terá a chance de atuar em um ambiente que prioriza a excelência e a colaboração, onde cada dia traz novas aprendizagens e oportunidades de superação. Se você é alguém que valoriza a responsabilidade, o trabalho em equipe e procura um espaço de crescimento contínuo, venha conhecer mais sobre esta oportunidade. Junte-se a nós e faça parte de uma trajetória de conquistas e resultados significativos!<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizam inspeções em serviços realizados em campo pelos eletricistas. (Serviços de distribuição no Sistema Elétrico de Potência – SEP, nas etapas de suspensão do fornecimento de energia, ligações e religações de novas unidades consumidoras, em redes de baixa e média tensão (220V e ou 380 V, 13.800 V) residenciais e/ou comerciais.)</li><li>Realizam inspeções em equipes, conferindo procedimentos e execuções de atividades.</li><li>Apresenta DSS- Diálogo Semanal de Segurança para os eletricistas.</li><li>Apresentar resultados para supervisor.</li><li>Realizam check list de materiais EPI e EPC das equipes.</li><li>Executam Verificação de leitura de cliente de alto consumo (Grupo A) (caso seja necessário).</li><li>Auxiliar na roteirização de serviços.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Habilidade analítica, atenção aos
+  detalhes e capacidade de resolução de problemas.</li><li>Conhecimento do sistema elétrico.</li><li>Noções básicas de informática, excel,
+  word, montar apresentação powerpoint.</li><li>Saber apresentar-se em público.</li><li>Conhecimento dos procedimentos de
+  segurança.</li><li>Ter aptidão para liderar e boa
+  comunicação, proatividade e capacidade de trabalho em equipe.</li><li>(Desejável Cursar nível técnico).</li><li> NR-10;</li><li> NR10Complementar;</li><li> CNH B;</li><li> Curso Linhas e Redes;</li><li> Ensino médio completo.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Vale transporte;</li><li> Vale alimentação;</li><li>Plano de saúde e odontológico;</li><li>Bullla Saúde plataforma para cuidar da saúde física e mental (Telemedicina 24h para colaboradores e dependentes, descontos em farmácias - ePharma e mais benefícios;</li><li>Seguro de vida;</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/cenegedvagas/817/fiscal-de-campo?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[9250455]]></companyId>
+    <city><![CDATA[Salgueiro]]></city>
+    <state><![CDATA[Pernambuco]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[ed50995e-eb35-421e-a703-bedf0edff56f]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[ed50995e-eb35-421e-a703-bedf0edff56f]]></partnerRequisitionId>
+    <company><![CDATA[Ceneged]]></company>
+    <title><![CDATA[AGENTE COMERCIAL]]></title>
+    <posterEmail><![CDATA[adrianakarla@ceneged.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />A CENEGED está em busca de profissionais para atuar como Agente Comercial. O colaborador será responsável por realizar a leitura de medidores e a entrega de faturas de energia, garantindo agilidade, precisão e qualidade no atendimento.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li> Leitura de medidores de energia.</li><li>Entrega de faturas de energia.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>CNH AB;</li><li>Ensino médio completo;</li><li>Cartão do SUS;</li><li>Noções básicas de informática.</li></ul><br /><br /><b>Benefícios</b><br /><br />• Vale alimentação;<br />• Plano de saúde;<br />• Plano odontológico;<br />• Seguro de vida<br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/cenegedvagas/816/agente-comercial?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[9250455]]></companyId>
+    <city><![CDATA[Salgueiro]]></city>
+    <state><![CDATA[Pernambuco]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[77a896ad-7883-43c0-94c2-3de285779a15]]></partnerJobId>
     <partnerRequisitionId><![CDATA[77a896ad-7883-43c0-94c2-3de285779a15]]></partnerRequisitionId>
     <company><![CDATA[Ceneged]]></company>
@@ -25933,13 +25997,13 @@ inconsistências e serviços sem materiais </li></ul><br /><br /><b>Benefícios<
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[0d518c29-014b-4157-85d4-7e54867e92a3]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[0d518c29-014b-4157-85d4-7e54867e92a3]]></partnerRequisitionId>
+    <partnerJobId><![CDATA[84d8d97d-f93b-4411-9357-5db42e176d84]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[84d8d97d-f93b-4411-9357-5db42e176d84]]></partnerRequisitionId>
     <company><![CDATA[Ceneged]]></company>
-    <title><![CDATA[ELETRICISTA LINHA MORTA]]></title>
+    <title><![CDATA[AGENTE COMERCIAL]]></title>
     <posterEmail><![CDATA[adrianakarla@ceneged.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de profissionais comprometidos e proativos que desejam se desenvolver. Se você possui interesse em aprender e crescer em um ambiente dinâmico e desafiador, essa pode ser a oportunidade perfeita para você! Como Eletricista LM , você terá a chance de fazer parte de uma equipe dedicada, contribuir para processos essenciais e adquirir uma experiência valiosa para a sua carreira.<br /><div style="text-align:justify"><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />Recebimento e execução de ordens de serviço;<br />Elaborar e Preencher APR;<br />Execução de serviços de construção e manutenção de redes elétricas desenergizadas<br />Instalar Equipamentos e identificar defeitos.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo;</li><li>Curso NR 10 (Básica e Complementar);</li><li>Curso NR 35 - Trabalhos em altura;</li><li>Disponibilidade para viagens;</li><li>CNH B;</li><li>Curso de linhas e redes.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Vale transporte;</li><li>Vale alimentação;</li><li>Plano de saúde e odontológico;</li><li>Bullla Saúde plataforma para cuidar da saúde física e mental (Telemedicina 24h para colaboradores e dependentes, descontos em farmácias - ePharma e mais benefícios;</li><li>Seguro de vida.</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/cenegedvagas/811/eletricista-linha-morta?applicationSource=0]]></applyUrl>
+    <description><![CDATA[<b>Descrição</b><br /><br />A CENEGED está em busca de profissionais para atuar como Agente Comercial. O colaborador será responsável por realizar a leitura de medidores e a entrega de faturas de energia, garantindo agilidade, precisão e qualidade no atendimento.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li> Leitura de medidores de energia.</li><li>Entrega de faturas de energia.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>CNH B;</li><li>Ensino médio completo;</li><li>Cartão do SUS;</li><li>Noções básicas de informática.</li></ul><br /><br /><b>Benefícios</b><br /><br />• Vale alimentação;<br />• Plano de saúde;<br />• Plano odontológico;<br />• Seguro de vida<br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/cenegedvagas/815/agente-comercial?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[9250455]]></companyId>
     <city><![CDATA[Serra Talhada]]></city>
     <state><![CDATA[Pernambuco]]></state>
@@ -25953,13 +26017,13 @@ inconsistências e serviços sem materiais </li></ul><br /><br /><b>Benefícios<
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[a0feb8da-3ca8-416a-a904-537c9a17a6d3]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[a0feb8da-3ca8-416a-a904-537c9a17a6d3]]></partnerRequisitionId>
+    <partnerJobId><![CDATA[0d518c29-014b-4157-85d4-7e54867e92a3]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[0d518c29-014b-4157-85d4-7e54867e92a3]]></partnerRequisitionId>
     <company><![CDATA[Ceneged]]></company>
-    <title><![CDATA[MOTORISTA OPERADOR DE GUINDAUTO]]></title>
+    <title><![CDATA[ELETRICISTA LINHA MORTA]]></title>
     <posterEmail><![CDATA[adrianakarla@ceneged.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Se você é apaixonado(a) pela área elétrica e deseja se integrar a uma equipe que prioriza a inovação e a segurança, esta é a chance ideal para você.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />Conduz veículos equipados com guindauto, realizando o transporte e movimentação de cargas com içamento e descarga, conforme ordens de serviço. Atua com foco em segurança, seguindo normas técnicas, de trânsito e operacionais da empresa.<br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo;</li><li>Curso NR 10 (Básica e Complementar);</li><li>Disponibilidade para viagens;</li><li>CNH D;</li><li>Direção defensiva.</li><li>Operador de guindauto (Munck).</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Vale transporte;</li><li> Vale alimentação;</li><li>Plano de saúde e odontológico;</li><li>Bullla Saúde plataforma para cuidar da saúde física e mental (Telemedicina 24h para colaboradores e dependentes, descontos em farmácias - ePharma e mais benefícios;</li><li>Seguro de vida;</li></ul><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/cenegedvagas/770/motorista-operador-de-guindauto?applicationSource=0]]></applyUrl>
+    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de profissionais comprometidos e proativos que desejam se desenvolver. Se você possui interesse em aprender e crescer em um ambiente dinâmico e desafiador, essa pode ser a oportunidade perfeita para você! Como Eletricista LM , você terá a chance de fazer parte de uma equipe dedicada, contribuir para processos essenciais e adquirir uma experiência valiosa para a sua carreira.<br /><div style="text-align:justify"><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />Recebimento e execução de ordens de serviço;<br />Elaborar e Preencher APR;<br />Execução de serviços de construção e manutenção de redes elétricas desenergizadas<br />Instalar Equipamentos e identificar defeitos.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo;</li><li>Curso NR 10 (Básica e Complementar);</li><li>Curso NR 35 - Trabalhos em altura;</li><li>Disponibilidade para viagens;</li><li>CNH B;</li><li>Curso de linhas e redes.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Vale transporte;</li><li>Vale alimentação;</li><li>Plano de saúde e odontológico;</li><li>Bullla Saúde plataforma para cuidar da saúde física e mental (Telemedicina 24h para colaboradores e dependentes, descontos em farmácias - ePharma e mais benefícios;</li><li>Seguro de vida.</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/cenegedvagas/811/eletricista-linha-morta?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[9250455]]></companyId>
     <city><![CDATA[Serra Talhada]]></city>
     <state><![CDATA[Pernambuco]]></state>
@@ -25993,66 +26057,6 @@ inconsistências e serviços sem materiais </li></ul><br /><br /><b>Benefícios<
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[8d0e9b66-6d5a-41fb-b52c-e1c379025eef]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[8d0e9b66-6d5a-41fb-b52c-e1c379025eef]]></partnerRequisitionId>
-    <company><![CDATA[Ceneged]]></company>
-    <title><![CDATA[ENCARREGADO(A) DE LINHA VIVA]]></title>
-    <posterEmail><![CDATA[adrianakarla@ceneged.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de profissionais comprometidos e proativos que desejam se desenvolver. Se você possui interesse em aprender e crescer em um ambiente dinâmico e desafiador, essa pode ser a oportunidade perfeita para você! Como <b>Encarregado(a) de Linha Viva</b>, você terá a chance de fazer parte de uma equipe dedicada, contribuir para processos essenciais e adquirir uma experiência valiosa para a sua carreira.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul>
- <li>Distribuir e supervisionar as ordens de serviço específicas para rede energizada;</li><li>Acompanhar APRs e garantir aplicação dos métodos de linha viva (ao toque, potencial, distância);</li><li>Validar checklist de ferramentas e EPIs antes da execução das atividades;</li><li>Zelar pela correta utilização de bastões, mantas isolantes, cestas aéreas e demais equipamentos;</li><li>Controlar insumos e alimentar sistema GPM com dados de MA/MO;</li><li>Supervisionar a equipe em campo garantindo a execução conforme normas da ANEEL e da contratante;</li><li>Intervir tecnicamente em situações de risco ou divergência operacional.</li>
-</ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>•Ensino Médio completo;<br />
-
-•NR10;<br />
-
-•NR10 Complementar (SEP;<br />
-
-•NR35;<br />
-
-•NR12 (cesto aéreo);<br />
-
-•Linhas e Redes (Redes elétricas de
-distribuição desenergizadas);<br />
-
-•Redes elétricas energizadas<br />
-
-•Residir na cidade sinalizada;<br />
-
-•CNH D.<br />
-
-•Experiência
-mínima de dois anos como eletricista LV;<br />
-
-•Habilidade
-com
-equipamentos eletrônicos;<br />
-
-•Experiência em liderar equipes.<br /></li></ul><br /><br /><b>Benefícios</b><br /><br /><ul>
- <li>•Vale alimentação;<br />
-
-•Plano de Saúde;<br />
-
-•Plano Odontológico;<br />
-
-•Seguro de vida;<br />
-
-•Bulla Benefícios;<br />
-
-•Wellhub.<br /></li>
-</ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/cenegedvagas/754/encarregado-a-de-linha-viva?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[9250455]]></companyId>
-    <city><![CDATA[Serra Talhada]]></city>
-    <state><![CDATA[Pernambuco]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[aee5913d-40cc-489b-9738-2c46dffaa9a3]]></partnerJobId>
     <partnerRequisitionId><![CDATA[aee5913d-40cc-489b-9738-2c46dffaa9a3]]></partnerRequisitionId>
     <company><![CDATA[Ceneged]]></company>
@@ -26060,93 +26064,6 @@ equipamentos eletrônicos;<br />
     <posterEmail><![CDATA[ggcaruaru@ceneged.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Você está em busca da sua primeira oportunidade na área administrativa? Temos uma excelente chance para você!<br /><br />Estamos selecionando candidatos dedicados, proativos e com vontade de aprender para a vaga de <strong>Jovem Aprendiz</strong>. Se você deseja crescer profissionalmente, adquirir novos conhecimentos e desenvolver habilidades essenciais para o mercado de trabalho, essa vaga é ideal. Venha fazer parte de uma equipe que valoriza o seu potencial e oferece um ambiente dinâmico, acolhedor e cheio de desafios.<br /><br />Não perca essa oportunidade, candidate-se agora mesmo! Estamos ansiosos para conhecer você e contribuir com o início da sua trajetória profissional.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Auxiliar em rotinas administrativas.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Médio Completo ou em andamento;</li><li>Conhecimento em informática;</li><li>Não possuir nenhum vínculo trabalhista anterior;</li><li>Disponibilidade para atuar no período da manhã ou tarde.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Parceria com instituições de ensino;</li><li>Seguro de Vida;</li><li>Vale transporte;</li><li>Plano Odontológico.</li></ul>]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/cenegedvagas/749/jovem-aprendiz?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[9250455]]></companyId>
-    <city><![CDATA[Serra Talhada]]></city>
-    <state><![CDATA[Pernambuco]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[130c2b94-7816-433f-8577-4a34afe00a74]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[130c2b94-7816-433f-8577-4a34afe00a74]]></partnerRequisitionId>
-    <company><![CDATA[Ceneged]]></company>
-    <title><![CDATA[MOTORISTA OPERADOR DE GUINDAUTO]]></title>
-    <posterEmail><![CDATA[ggcaruaru@ceneged.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Se você é apaixonado(a) pela área elétrica e deseja se integrar a uma equipe que prioriza a inovação e a segurança, esta é a chance ideal para você.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />Conduz veículos equipados com guindauto, realizando o transporte e movimentação de cargas com içamento e descarga, conforme ordens de serviço. Atua com foco em segurança, seguindo normas técnicas, de trânsito e operacionais da empresa.<br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo;</li><li>Curso NR 10 (Básica e Complementar);</li><li>Disponibilidade para viagens;</li><li>CNH D;</li><li>Direção defensiva.</li><li>Operador de guindauto (Munck).</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Vale transporte;</li><li> Vale alimentação;</li><li>Plano de saúde e odontológico;</li><li>Bullla Saúde plataforma para cuidar da saúde física e mental (Telemedicina 24h para colaboradores e dependentes, descontos em farmácias - ePharma e mais benefícios;</li><li>Seguro de vida;</li></ul><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/cenegedvagas/534/motorista-operador-de-guindauto?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[9250455]]></companyId>
-    <city><![CDATA[Serra Talhada]]></city>
-    <state><![CDATA[Pernambuco]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[b87334b8-a046-45c3-89f2-8abcf323fd25]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[b87334b8-a046-45c3-89f2-8abcf323fd25]]></partnerRequisitionId>
-    <company><![CDATA[Ceneged]]></company>
-    <title><![CDATA[ELETRICISTA LM]]></title>
-    <posterEmail><![CDATA[danielleteixeira@ceneged.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de profissionais comprometidos e proativos que desejam se desenvolver. Se você possui interesse em aprender e crescer em um ambiente dinâmico e desafiador, essa pode ser a oportunidade perfeita para você! Como Eletricista LM , você terá a chance de fazer parte de uma equipe dedicada, contribuir para processos essenciais e adquirir uma experiência valiosa para a sua carreira.<br /><div style="text-align:justify"><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />•Receber, interpretar e executar ordens de
-serviço para obras e manutenções em redes de distribuição desenergizadas;<br />
-
-•Construir, ampliar e substituir trechos
-de rede com base em croquis e projetos;<br />
-
-•Instalar postes, cruzetas, cabos,
-isoladores e equipamentos de linha;<br />
-
-•Operar ferramentas manuais e
-motomecanizadas conforme a atividade;<br />
-
-•Elaborar e preencher Análise Preliminar
-de Risco (APR);<br />
-
-•Realizar checklists operacionais e de
-segurança dos serviços;<br />
-
-•Zelar pela organização dos materiais,
-ferramentas e ambiente de trabalho.<br />
-
-•Outros.<br /><br /><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>•Ensino Médio completo;<br />
-
-•NR10;<br />
-
-•NR10 Complementar (SEP;<br />
-
-•NR35;<br />
-
-•Linhas e Redes (Redes elétricas de
-distribuição desenergizadas);<br />
-
-•Residir na
-cidade sinalizada;<br />
-
-•CNH D.<br /></li></ul><br /><br /><b>Benefícios</b><br /><br /><ul>
- <li>•Vale alimentação;<br />
-
-•Plano de Saúde;<br />
-
-•Plano Odontológico;<br />
-
-•Seguro de vida;<br />
-
-•Bulla Benefícios;<br />
-
-•Wellhub.<br /></li>
-</ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/cenegedvagas/504/eletricista-lm?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[9250455]]></companyId>
     <city><![CDATA[Serra Talhada]]></city>
     <state><![CDATA[Pernambuco]]></state>
@@ -29194,34 +29111,6 @@ instituição (De acordo com a faixa salarial).
         </highEnd>
         <lowEnd>
           <amount><![CDATA[1885.61]]></amount>
-          <currencyCode>BRL</currencyCode>
-        </lowEnd>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[f69534b5-81ad-4da6-9ca2-849f2e4c8b95]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[f69534b5-81ad-4da6-9ca2-849f2e4c8b95]]></partnerRequisitionId>
-    <company><![CDATA[GRUPO CEUMA]]></company>
-    <title><![CDATA[Tutor(a) - Arquitetura e Urbanismo]]></title>
-    <posterEmail><![CDATA[analistaunidadeceuma1@ceuma.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />O profissional Tutor(a) EAD atuará no setor de Educação a Distância da Universidade CEUMA, sendo responsável pela mediação pedagógica, orientação dos alunos, correção de atividades e acompanhamento das disciplinas, garantindo o suporte necessário para a aprendizagem e o cumprimento do cronograma do curso.<br /><br /><b>CH: 22h/semanais</b><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Mediar atividades nas salas virtuais, orientar os alunos e estimular a participação;</li><li>Acompanhar a aprendizagem e esclarecer dúvidas;</li><li>Corrigir atividades, dar feedback descritivo, lançar notas no AVA e realizar o fechamento da disciplina;</li><li>Organizar, editar e configurar fóruns, chats e demais atividades no AVA;</li><li>Elaborar roteiro de estudos, apresentações, resumos e revisar materiais quando solicitado;</li><li>Sugerir leituras, indicar pesquisas adicionais e apontar alternativas de aprendizagem;</li><li>Dominar o conteúdo da disciplina e comunicar-se de forma clara, objetiva e dialógica; </li><li>Conhecer e seguir o cronograma do curso, apoiando os alunos no cumprimento das atividades;</li><li>Participar de eventos de formação continuada promovidos pela instituição.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Graduação em Arquitetura e Urbanismo</li><li>Pós-graduação em áreas relacionadas;</li><li>Desejável experiência com tutoria em EAD ou docência no ensino superior;</li><li>Domínio de ferramentas de ambiente virtual de aprendizagem (AVA).</li></ul><br /><br /><b>Benefícios</b><br /><br />Na Universidade CEUMA, acreditamos que o cuidado com nossa equipe é o alicerce para uma educação de excelência. Por isso, criamos um ecossistema de benefícios que vai muito além do padrão, focado na sua saúde integral, bem-estar e desenvolvimento contínuo.<br /><br /><br /> <b>Educação Continuada:</b> O Grupo Ceuma investe no seu futuro com descontos em nossos cursos de graduação e pós! Comece com até 45% de bolsa e veja seu benefício aumentar +10% a cada ano de casa.<br /> <b>Plano de Saúde: </b>Oferecemos um plano de saúde completo com a mensalidade de 100% ou 50% custeada pela instituição (De acordo com a faixa salarial).<br /> <b>Saúde Mental em Foco: </b>Oferecemos acompanhamento psicológico e psiquiátrico 100% gratuito para os nossos colaboradores.<br />⚕️<b> Saúde e Bem-Estar à Disposição: </b>Aproveite a nossa completa estrutura de saúde no campus! Oferecemos acesso ao nosso ambulatório médico (+20 especialidades gratuitas) e às Clínicas-Escola (Odonto, Fisio, Estética e mais) com valores acessíveis para a sua conveniência.<br /> <b>Clube de Vantagens:</b> Descontos especiais em nossa rede de empresas parceiras.<br /> <b>Vale-Transporte:</b> Auxílio para o seu deslocamento diário.<br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/ceumatrabalheconosco/221/tutor-a-arquitetura-e-urbanismo?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[1220822]]></companyId>
-    <city><![CDATA[São Luís]]></city>
-    <state><![CDATA[Maranhão]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <highEnd>
-          <amount><![CDATA[1665.66]]></amount>
-          <currencyCode>BRL</currencyCode>
-        </highEnd>
-        <lowEnd>
-          <amount><![CDATA[1665.66]]></amount>
           <currencyCode>BRL</currencyCode>
         </lowEnd>
         <period><![CDATA[MONTHLY]]></period>
@@ -36775,26 +36664,6 @@ de projetos de inovação, automação e otimização dos processos agrícolas</
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[4bfbd3aa-1ccc-45f3-bb13-5f4b898d963e]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[4bfbd3aa-1ccc-45f3-bb13-5f4b898d963e]]></partnerRequisitionId>
-    <company><![CDATA[Agroconsult]]></company>
-    <title><![CDATA[Estágio em Geoprocessamento]]></title>
-    <posterEmail><![CDATA[dp@agroconsult.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Atue no suporte a projetos de sensoriamento remoto e geoprocessamento, contribuindo para o tratamento e interpretação de imagens de satélite, organização de dados geoespaciais e elaboração de mapas e relatórios técnicos. O profissional também apoiará as atividades de monitoramento de safra, participando do desenvolvimento de novas análises, metodologias e produtos voltados ao agronegócio.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Apoio técnico em projetos de sensoriamento remoto, manipulação, tratamento e interpretação de imagens de satélite;​</li><li>Coletar e organizar dados vetoriais e arquivos do tipo raster;​</li><li>Elaboração de projetos de geolocalização por geoprocessamento, e suporte no atendimento da demanda da equipe de levantamento de safra;​</li><li>Elaboração de mapas temáticos e relatórios técnicos com tecnologia GIS;​</li><li>Aprimoramento metodológico e desenvolvimento de novos relatórios e análises do monitoramento de safra</li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><li><li>Ensino superior cursando em Geografia, Engenharia Cartográfica, Engenharia Agronômica, Agronomia, Geoprocessamento, Geociências, Sistemas de Informação ou áreas correlatas.</li><li>Conhecimento intermediário em QGIS.</li><li>Conhecimento intermediário em Sensoriamento Remoto.</li><li>Conhecimento do Pacote Office, especialmente Excel.</li><li>Conhecimento em manipulação e análise de dados geoespaciais.</li><li>Boa capacidade analítica e organização de informações.</li><br /></li><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Bolsa de estágio atrativa;</li><li>Auxílio Transporte;</li><li>Seguro de vida;</li><li>Oportunidade de efetivação;</li><li>Plano de Estágio.</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/agroconsult/31/estagio-em-geoprocessamento?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[1831920]]></companyId>
-    <city><![CDATA[Florianópolis]]></city>
-    <state><![CDATA[Santa Catarina]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[9b2d5e76-b8f1-4023-b8b5-4d3317d6ea0a]]></partnerJobId>
     <partnerRequisitionId><![CDATA[9b2d5e76-b8f1-4023-b8b5-4d3317d6ea0a]]></partnerRequisitionId>
     <company><![CDATA[Maplink Cloud]]></company>
@@ -40571,6 +40440,46 @@ eficiência operacional e o cumprimento das normas e procedimentos da empresa.<b
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[604d8845-5f34-46f1-b7d6-ad5ffdf17890]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[604d8845-5f34-46f1-b7d6-ad5ffdf17890]]></partnerRequisitionId>
+    <company><![CDATA[Grupo Ginseng]]></company>
+    <title><![CDATA[Analista de Marketing]]></title>
+    <posterEmail><![CDATA[ananda.stuart@grupoginseng.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Profissional com foco no planejamento e execução de estratégias de Marketing e Trade Marketing, atuando no desenvolvimento e acompanhamento de campanhas promocionais, ações comerciais, lançamentos de produtos e ativações de marca. Será responsável por acompanhar a comunicação nos pontos de venda, gerenciar demandas junto a fornecedores, monitorar cronogramas e entregas, além de analisar indicadores de Marketing e vendas, identificando oportunidades de melhoria e contribuindo para o fortalecimento das marcas, o engajamento dos consumidores e a potencialização dos resultados comerciais do Grupo Ginseng.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Apoiar o planejamento, desenvolvimento e execução de campanhas de Marketing e Trade Marketing.</li><li>Acompanhar o calendário comercial, ações promocionais e lançamentos de produtos.</li><li>Apoiar a organização e execução de eventos, ativações e ações de fortalecimento das marcas.</li><li>Elaborar briefings e acompanhar a produção de materiais gráficos, digitais e audiovisuais.</li><li>Acompanhar a execução das campanhas nos pontos de venda, assegurando a padronização da comunicação visual.</li><li>Realizar o acompanhamento de fornecedores, orçamentos, cronogramas e entregas.</li><li>Monitorar indicadores de Marketing e vendas, elaborar relatórios e identificar oportunidades de melhoria.</li><li>Prestar suporte às demandas de Marketing dos diferentes canais de atuação do Grupo Ginseng.</li></ul><br /> <br /><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino superior cursando em Marketing, Publicidade e Propaganda, Comunicação Social ou Administração.</li><li>Desejável experiência nas áreas de Marketing, Trade Marketing, campanhas promocionais, comunicação digital e eventos.</li><li>Conhecimento em Excel e PowerPoint.</li><li>Conhecimento em análise de indicadores e elaboração de relatórios.</li><li>Perfil criativo, organizado, proativo e analítico.</li><li>Boa comunicação, planejamento e capacidade de acompanhamento de demandas simultâneas.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Salário compatível com o mercado;</li><li>Programa de Incentivo financeiro;</li><li>Vale alimentação/refeição no Ifood Benefícios;</li><li>Auxílio transporte;</li><li>Wellhub</li><li>Plano de Saúde (70% custeado pela empresa);</li><li>Plano odontológico;</li><li>Produto do mês;</li><li>Day-off no aniversário;</li><li>Parceria com instituição de ensino;</li><li>entre outros benefícios</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/grupoginsengvagas/115/analista-de-marketing?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[2189233]]></companyId>
+    <city><![CDATA[Maceió]]></city>
+    <state><![CDATA[Alagoas]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[f7354b8f-94b6-4dcf-b177-24afe0f36621]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[f7354b8f-94b6-4dcf-b177-24afe0f36621]]></partnerRequisitionId>
+    <company><![CDATA[Grupo Ginseng]]></company>
+    <title><![CDATA[Analista Financeiro - Contas a Receber]]></title>
+    <posterEmail><![CDATA[ananda.stuart@grupoginseng.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Profissional com foco na gestão de Contas a Receber, atuando no acompanhamento e controle das entradas financeiras, na administração da carteira de recebíveis e no monitoramento da inadimplência. Será responsável por conduzir os processos de cobrança, realizar conciliações bancárias, acompanhar títulos em aberto e garantir a precisão das informações financeiras, contribuindo para a redução de atrasos nos pagamentos, a otimização do fluxo de recebimentos e a eficiência dos processos financeiros da empresa.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar baixas, conciliação bancária e emissão de boletos e notas fiscais.</li><li>Executar a cobrança ativa de títulos vencidos por e-mail, telefone e WhatsApp.</li><li>Acompanhar o <i>aging</i> e atualizar a posição de inadimplência.</li><li>Atender clientes e o time comercial para esclarecimento de dúvidas sobre títulos e pagamentos.</li><li>Apoiar o fechamento mensal, realizando lançamentos e conferências.</li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino superior cursando ou completo em Ciências Contábeis, Administração, Economia ou áreas afins.</li><li>Experiência em contas a receber.</li><li>Vivência com ERP.</li><li>Excel intermediário/avançado (PROCV e tabela dinâmica).</li><li>Noções em Power BI. </li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Salário compatível com o mercado;</li><li>Programa de Incentivo financeiro;</li><li>Vale alimentação/refeição no Ifood Benefícios;</li><li>Auxílio transporte;</li><li>Wellhub</li><li>Plano de Saúde (70% custeado pela empresa);</li><li>Plano odontológico;</li><li>Produto do mês;</li><li>Day-off no aniversário;</li><li>Parceria com instituição de ensino;</li><li>entre outros benefícios</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/grupoginsengvagas/114/analista-financeiro-contas-a-receber?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[2189233]]></companyId>
+    <city><![CDATA[Maceió]]></city>
+    <state><![CDATA[Alagoas]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[8f9c0d01-8c60-444a-8c12-0a3102b69d12]]></partnerJobId>
     <partnerRequisitionId><![CDATA[8f9c0d01-8c60-444a-8c12-0a3102b69d12]]></partnerRequisitionId>
     <company><![CDATA[Grupo Ginseng]]></company>
@@ -43566,34 +43475,6 @@ Inglês em nível intermediário.</li><br /><br /><b>Benefícios</b><br /><br />
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[f215655c-2f53-4e24-a33e-007d8806949d]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[f215655c-2f53-4e24-a33e-007d8806949d]]></partnerRequisitionId>
-    <company><![CDATA[TRIUNFO LOGISTICA]]></company>
-    <title><![CDATA[Especialista Ambiental]]></title>
-    <posterEmail><![CDATA[alessandra.cea@triunfologistica.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Se você é apaixonado por fazer a diferença e acredita no impacto da preservação ambiental, temos uma oportunidade incrível para você!<br />Estamos em busca de um profissional com sólida experiência na área ambiental que queira contribuir ativamente para a construção de um futuro mais sustentável.<br />Principais desafios da posição:<br /><ul><li>Estabelecer e implementar padrões e diretrizes de Meio Ambiente alinhados às normas vigentes e exigências contratuais.<br /><br /></li><li>Acompanhar e auditar o cumprimento rigoroso dos padrões ambientais estabelecidos nas operações.</li><li>Promover a melhoria contínua das práticas de sustentabilidade da empresa.</li></ul>Venha construir esse legado conosco!<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><br /><br /><ul><li>Estabelecer e implementar padrões de Meio Ambiente de acordo com as normas vigentes e exigências contratuais, acompanhando seu cumprimento contínuo.</li><li>Realizar inspeções técnicas nas áreas operacionais para analisar as condições de conformidade ambiental da empresa.</li><li>Atuar efetivamente na implementação, manutenção e acompanhamento da certificação ISO 14001.</li><li>Analisar e monitorar o atendimento às condicionantes ambientais estabelecidas na Licença Operacional.</li><li>Acompanhar e validar o cumprimento dos requisitos legais aplicáveis à área de Meio Ambiente.</li><li>Auxiliar os setores da empresa no tratamento e na resolução das não conformidades ambientais identificadas.</li><li>Elaborar e ministrar treinamentos de educação e boas práticas ambientais para a força de trabalho.</li><li>Gerenciar o processo de gestão de resíduos, conduzindo todo o trâmite documental de tratamento e destinação final, além de cotações e análise documental das empresas transportadoras.</li><li>Analisar e monitorar os resultados da área por meio da gestão de indicadores, direcionando a equipe para a melhoria contínua dos processos.</li><li>Acompanhar auditorias realizadas por órgãos ambientais e entidades certificadoras da ISO 14001.</li></ul><br /><br /><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><br /><br /><ul><li>Formação: Ensino superior completo em Engenharia Ambiental, Engenharia Sanitária, Gestão Ambiental, Biologia ou áreas correlatas.</li><li>Experiência Técnica: Vivência sólida em gestão ambiental, licenciamento, monitoramento de condicionantes, gestão de resíduos e controle de indicadores.</li><li>Normas e Auditorias: Domínio da legislação ambiental, norma ISO 14001 e vivência em auditorias (internas e externas) e fiscalizações de órgãos reguladores.</li><li>Documentação: Experiência na elaboração de relatórios técnicos, pareceres e documentação legal da área.</li><li>Ferramentas: Domínio do Pacote Office, com foco em Excel e PowerPoint.</li><li>Perfil Comportamental: Capacidade analítica, organização, visão sistêmica e boa comunicação interpessoal.</li><li>Dinâmica de Trabalho: Habilidade para gerenciar prioridades, cumprir prazos e atuar sob pressão.</li></ul><br /><br /><br /><br /><br /><b>Benefícios</b><br /><br />• Plano de Saúde;<br />• Plano Odontológico;<br />• Auxílio Mobilidade;<br />• Ticket Alimentação.]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/triunfologistica114719/688/especialista-ambiental?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[3089272]]></companyId>
-    <city><![CDATA[Rio de Janeiro]]></city>
-    <state><![CDATA[Rio de Janeiro]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <highEnd>
-          <amount><![CDATA[7000.00]]></amount>
-          <currencyCode>BRL</currencyCode>
-        </highEnd>
-        <lowEnd>
-          <amount><![CDATA[7000.00]]></amount>
-          <currencyCode>BRL</currencyCode>
-        </lowEnd>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[831c5a4e-c5ee-4236-8acb-d19576019279]]></partnerJobId>
     <partnerRequisitionId><![CDATA[831c5a4e-c5ee-4236-8acb-d19576019279]]></partnerRequisitionId>
     <company><![CDATA[TRIUNFO LOGISTICA]]></company>
@@ -43657,38 +43538,6 @@ Disponibilidade para jornada de trabalho e curso de aprendizagem.</li><br /><br 
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[794940d2-6529-4e1a-b6d8-2ae6251f2db7]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[794940d2-6529-4e1a-b6d8-2ae6251f2db7]]></partnerRequisitionId>
-    <company><![CDATA[TRIUNFO LOGISTICA]]></company>
-    <title><![CDATA[Supervisor de Operações]]></title>
-    <posterEmail><![CDATA[marcia.pinheiro@triunfologistica.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de profissionais visionários e estratégicos para se juntarem à nossa equipe em uma oportunidade única na área de compras e suprimentos. Se você possui uma mentalidade voltada para a inovação, adora desafios e tem sede de crescimento, sua chance de brilhar é agora. Nossa organização valoriza a capacidade de tomar decisões informadas, construir relacionamentos sólidos e otimizar processos, tudo isso em um ambiente dinâmico e colaborativo. Aqui, você encontrará um espaço propício para a troca de ideias e o desenvolvimento contínuo, onde sua expertise poderá ser aplicada de maneira impactante. Se você deseja fazer parte de uma equipe que não apenas busca a excelência, mas também a transforma em resultados tangíveis, estamos ansiosos para conhecer sua trajetória e juntos trilharmos o caminho do sucesso. Venha fazer parte da nossa história!<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Gerenciar equipes operacionais, garantindo conformidade com normas
-de segurança e meio ambiente.</li><li>Controlar escala de trabalho, absenteísmo e horas extras.</li><li>Controlar estoques, indicadores e custos operacionais.</li><li>Realizar vistorias, inspeções e treinamentos com foco em melhoria
-contínua.</li><li>Acompanhar prestadores de serviço, contratos e documentação.</li><li>Elaborar e apresentar relatórios gerenciais e de desempenho.</li><li>Garantir o cumprimento das metas de produção, qualidade e prazos.</li><li>Acompanhar indicadores e implantar melhorias de produtividade e
-eficiência.</li><li>Promover a segurança do trabalho e o uso correto de EPIs.</li><li>Treinar, orientar e avaliar os colaboradores.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino técnico ou superior completo em Gestão Ambiental, Gestão de Operações, Engenharia Ambiental, Engenharia Química, Saneamento Ambiental, Logística ou áreas correlatas.</li><li>Experiência comprovada em supervisão de equipes operacionais;</li><li>Atuação com liderança de equipes operacionais;</li><li>Experiência com rotinas administrativas e de campo, conciliando gestão de pessoas e resultados;</li><li>Vivência com planejamento e controle operacional, metas de
-produtividade, gestão de indicadores (KPIs) e melhoria de processos.</li><li>Conhecimento em normas de segurança do trabalho e saúde ocupacional (NRs aplicáveis- 11, 20, 33 e 35).</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Para sua saúde e de sua família:</b><ul><li> Assistência Médica e Odontológica (extensivo aos dependente diretos).</li><li> Alimentação no local</li><li> Vale transporte</li><li> Convênio Farmácia: desconto em medicamentos e produtos diversos para higiene pessoal</li></ul><br /><br /><b>Para sua saúde e bem-estar:</b><br /><ul><li>GymPass / Seguro de Vida.</li></ul><br /><b>Para seu desenvolvimento acadêmico:</b><br /><ul><li>Descontos em instituições de ensino parceiras.</li></ul><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/triunfologistica114719/202/supervisor-de-operacoes?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[3089272]]></companyId>
-    <city><![CDATA[Rio de Janeiro]]></city>
-    <state><![CDATA[Rio de Janeiro]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <highEnd>
-          <amount><![CDATA[4037.07]]></amount>
-          <currencyCode>BRL</currencyCode>
-        </highEnd>
-        <lowEnd>
-          <amount><![CDATA[4037.07]]></amount>
-          <currencyCode>BRL</currencyCode>
-        </lowEnd>
         <period><![CDATA[MONTHLY]]></period>
         <type><![CDATA[BASE_SALARY]]></type>
       </salary>
@@ -52125,62 +51974,6 @@ a critério do seu superior imediato.</li></ul><br /><br /><b>Requisitos e quali
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[087cd7bb-56b1-4c94-a247-e6ec78690e49]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[087cd7bb-56b1-4c94-a247-e6ec78690e49]]></partnerRequisitionId>
-    <company><![CDATA[OSS Hospital do Tricentenário]]></company>
-    <title><![CDATA[RECEPCIONISTA - HOSPITAL BRITES DE ALBUQUERQUE - OLINDA]]></title>
-    <posterEmail><![CDATA[wilmarosa@live.com]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br /><ul><li><b>Período de inscrição: 07 a 10/12/2026 até às 16h.</b></li></ul><b><br /></b><br /><ul><li><b>Tipo de Contrato</b>: Por prazo indeterminado.</li></ul><ul><li><b>Regime/Jornada de Trabalho:</b> Plantonista, 42 horas semanais.</li><li><b>Salário</b>: Compatível praticado na instituição.</li></ul><br /><br /><b>01 vaga + cadastro de reserva (validade de 6 meses)</b><br /><br /><br />Vaga extensiva a Pessoas com Deficiência (PCD)<br />Para participação como PCD, é necessário anexar o laudo médico no campo do currículo.<br /><br /><br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Recepcionar e orientar visitantes, pacientes, acompanhantes, fornecedores e prestadores de serviços, prestando informações e direcionando-os aos setores responsáveis;</li><li>Manter a organização da área da recepção, acompanhando as condições do ambiente e comunicando necessidades de limpeza, manutenção ou reposição;</li><li>Receber, conferir e distribuir correspondências, documentos e materiais destinados aos setores da instituição, seguindo os fluxos internos estabelecidos;</li><li>Apoiar as rotinas administrativas da recepção, realizando preenchimento de formulários, registros e controle de entrada e saída de pacientes;</li><li>Controlar a entrada e saída de visitantes, fornecedores e prestadores de serviços, realizando os registros e seguindo as normas institucionais;</li><li>Compartilhar informações com os setores e equipes envolvidos no atendimento, utilizando os canais institucionais de comunicação;</li><li>Zelar pelos equipamentos, materiais e recursos disponibilizados para a recepção, utilizando-os adequadamente e comunicando eventuais necessidades de manutenção ou reposição;</li><li>Executar outras tarefas correlatas ao cargo ou função, a critério do seu superior imediato.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo;</li><li>Experiência mínima comprovada de 6 meses na função ou em áreas administrativas.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Refeitório;</li><li>Seguro de Vida;</li><li>Assistência Médica: Hapvida e Unimed (opcional);</li><li>Assistência Odontológica (opcional);</li><li>Credenciamento com o SESC;</li><li>Cartão de Benefícios Bullla;</li><li>Vale Transporte (opcional).</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagashtri/349/recepcionista-hospital-brites-de-albuquerque-olinda?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[75944743]]></companyId>
-    <city><![CDATA[Olinda]]></city>
-    <state><![CDATA[Pernambuco]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[eab3d1b8-73bb-4638-8dd4-a69bc2ac5d3c]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[eab3d1b8-73bb-4638-8dd4-a69bc2ac5d3c]]></partnerRequisitionId>
-    <company><![CDATA[OSS Hospital do Tricentenário]]></company>
-    <title><![CDATA[AUXILIAR DE SERVIÇOS GERAIS - HOSPITAL BRITES DE ALBUQUERQUE - OLINDA]]></title>
-    <posterEmail><![CDATA[wilmarosa@live.com]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br /><ul><li><b>Período
-     de inscrição: 07 a 10/12/2026 até às 16h.</b></li></ul><b><br /></b><br /><ul>
- <li><b>Tipo
-     de Contrato</b>: Por prazo indeterminado.</li>
-</ul>
-
-<ul>
- <li><b>Regime/Jornada
-     de Trabalho:</b> Plantonista, 42 horas semanais.</li>
- <li><b>Salário</b>:
-     Compatível praticado na instituição.</li>
-</ul><br /><br /><b>01 vaga imediata + cadastro de reserva (6 meses de validade)</b><br />
-
- 
-
-<br /><br />Vaga extensiva a Pessoas com Deficiência (PCD)<br />Para participação como PCD, é necessário anexar o laudo médico no campo do currículo.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar a limpeza de salas, banheiros, salas de reunião, corredores e demais áreas comuns, utilizando produtos e utensílios adequados.</li><li>Reabastecer os materiais de higiene, como papel higiênico, sabonete e toalhas de papel, nas áreas de uso coletivo.</li><li>Organizar os materiais de limpeza, utensílios de copa e demais suprimentos, mantendo-os disponíveis e em condições adequadas de uso.</li><li>Monitorar o consumo de materiais de limpeza e de copa, solicitando a reposição sempre que necessário.</li><li>Realizar a varrição e a lavagem dos pisos das áreas externas, mantendo os espaços limpos e adequados à circulação de pessoas.</li><li>Higienizar janelas e vidros das áreas internas, conforme a periodicidade estabelecida.</li><li>Organizar e preparar a sala de reunião, realizando a limpeza do ambiente e providenciando café, água, copos e demais materiais necessários.</li><li>Recolher e acondicionar os resíduos das áreas internas e externas, respeitando os procedimentos de descarte e as normas de segurança.</li><li>Cumprir as normas de segurança e os procedimentos operacionais, utilizando os equipamentos de proteção individual (EPIs) indicados.</li><li>Executar outras atividades correlatas ao cargo, conforme orientação do superior imediato.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li> Ensino Fundamental completo.</li><li>Experiência mínima de 6 (seis) meses na função de Auxiliar de Serviços Gerais ou em funções correlatas.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Refeitório;</li><li>Seguro de Vida;</li><li>Assistência Médica: Hapvida e Unimed (opcional);</li><li>Assistência Odontológica (opcional);</li><li>Credenciamento com o SESC;</li><li>Cartão de Benefícios Bullla;</li><li>Vale Transporte (opcional).</li></ul><ul>
-</ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagashtri/348/auxiliar-de-servicos-gerais-hospital-brites-de-albuquerque-olinda?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[75944743]]></companyId>
-    <city><![CDATA[Olinda]]></city>
-    <state><![CDATA[Pernambuco]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[9812308b-b966-4443-88d9-5e20b39fadaf]]></partnerJobId>
     <partnerRequisitionId><![CDATA[9812308b-b966-4443-88d9-5e20b39fadaf]]></partnerRequisitionId>
     <company><![CDATA[OSS Hospital do Tricentenário]]></company>
@@ -54975,6 +54768,26 @@ No dia a dia, suas principais atividades serão:<br /><br />
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[efeb6e51-aacf-46c2-8562-0a50ba45748e]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[efeb6e51-aacf-46c2-8562-0a50ba45748e]]></partnerRequisitionId>
+    <company><![CDATA[Grupo PMZ]]></company>
+    <title><![CDATA[PA04 | VENDEDOR(A) DE PEÇAS AUTOMOTIVAS]]></title>
+    <posterEmail><![CDATA[mariane.gomes@grupopmz.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Responsável pelo atendimento a clientes no balcão de peças, ou telefone, buscando a venda de peças e acessórios, inteirando-se das necessidades do cliente, prestando informações, verificando estoque e informando preços e condições de pagamento.<br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar atendimento aos clientes.</li><li>Negociar preços, prazos, condições de pagamento e descontos da venda.</li><li>Orientar quanto às especificações das peças, agregando outras peças ou produtos</li><li>Fazer contatos com clientes potenciais e existentes.</li><li>Cadastrar pedido no sistema.</li><li>Fazer captação de novos clientes via e-mail e telefone.</li><li>Executar outras tarefas relacionadas com o cargo, a critério do superior.</li><li>Realizar devoluções de mercadorias e processo de garantia	</li><li>Conhecer e oferecer aos clientes produtos que estão em campanhas vigentes.</li><li>Realizar contato com clientes não visitados, clientes top 30, Clientes não positivados, clientes com limite de crédito disponível.</li><li>Atualizar-se quanto aos catálogos e novos produtos</li><li>Participar de treinamentos de atualização</li><li>Participar do desenvolvimento de auxiliares de balcão</li><li>Substituir balconistas de outras lojas quando solicitado	</li><li>Manter o ambiente de trabalho organizado e limpo de acordo com o Projeto da Qualidade.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Médio Completo</li><li>Experiência mínimo 6 meses</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Vale transporte</li><li>Vale refeição</li><li>Trilha de Carreira</li><li>Gratificação por Produtividade</li><li>Desconto Drogaria</li><li>Desconto Universidade</li><li>Desconto Sesc</li><li>Bônus Trimestral</li><li>Bônus Anual</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasgrupopmz/527/pa04-vendedor-a-de-pecas-automotivas?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[22287656]]></companyId>
+    <city><![CDATA[Castanhal]]></city>
+    <state><![CDATA[Pará]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[eec3886e-cac9-4180-ad06-a0e3d0cfc72a]]></partnerJobId>
     <partnerRequisitionId><![CDATA[eec3886e-cac9-4180-ad06-a0e3d0cfc72a]]></partnerRequisitionId>
     <company><![CDATA[Grupo PMZ]]></company>
@@ -55300,6 +55113,46 @@ Desconto Universidade</li></ul>]]></description>
     <companyId><![CDATA[1]]></companyId>
     <city><![CDATA[Santarém]]></city>
     <state><![CDATA[Pará]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[938a66f8-5ac9-42df-a345-bcf559663b70]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[938a66f8-5ac9-42df-a345-bcf559663b70]]></partnerRequisitionId>
+    <company><![CDATA[Colégio Paraíso]]></company>
+    <title><![CDATA[AUXILIAR DE SERVIÇOS GERAIS (COZINHA)]]></title>
+    <posterEmail><![CDATA[vitoria.nogueira@cparaiso.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Se você busca uma oportunidade que possa impactar positivamente a vida de diversos indivíduos e facilitar o desenvolvimento educacional, temos um convite especial para você. Estamos em busca de profissionais comprometidos e motivados, que desejam fazer a diferença no ambiente escolar, contribuindo para a formação e o aprendizado de estudantes. Ao se juntar a nossa equipe, você terá a chance de atuar em um ambiente dinâmico, onde suas ideias e iniciativas serão valorizadas. Essa é uma oportunidade de crescimento pessoal e profissional, permitindo que você desenvolva suas habilidades em um contexto colaborativo e inspirador. Se você está pronto(a) para abraçar novos desafios e fazer parte de um projeto que transforma vidas por meio da educação, venha nos conhecer! Estamos ansiosos para receber seu contato e explorar como podemos crescer juntos.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Realizar a limpeza e higienização diária do piso, paredes, portas, janelas, bancadas, pias e demais instalações da cozinha;- Lavar, higienizar e organizar utensílios utilizados no manejo dos alimentos;<br />- Realizar a limpeza e conservação dos equipamentos da cozinha conforme orientação e cuidados específicos;<br />- Higienizar lixeiras e dar a destinação adequada ao lixo produzido no setor;<br />- Auxiliar dentro de atividades manuais na cozinha, como manter utensílios e móveis organizados e limpos;<br />- Evitar o desperdício de água, produtos de limpeza e materiais de consumo. <br /><br /><br /><b>Requisitos e qualificações</b><br /><br />- Disponibilidade para atuar na unidade CONCEITO do colégio Paraíso;- Conhecimento básico sobre higienização de ambientes e utensílios;<br />- Conhecimento sobre utilização e conservação de produtos de limpeza;<br />- Capacidade de organização e trabalho em equipe; <br />- Responsabilidade, pontualidade, zelo e comprometimento. <br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagascolegioparaiso/69/auxiliar-de-servicos-gerais-cozinha?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[35627156]]></companyId>
+    <city><![CDATA[Juazeiro do Norte]]></city>
+    <state><![CDATA[Ceará]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[7dd99648-fc7e-4c2f-aea0-7f7e3acc0b7c]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[7dd99648-fc7e-4c2f-aea0-7f7e3acc0b7c]]></partnerRequisitionId>
+    <company><![CDATA[Colégio Paraíso]]></company>
+    <title><![CDATA[AUXILIAR DE COZINHA]]></title>
+    <posterEmail><![CDATA[vitoria.nogueira@cparaiso.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Se você busca uma oportunidade que possa impactar positivamente a vida de diversos indivíduos e facilitar o desenvolvimento educacional, temos um convite especial para você. Estamos em busca de profissionais comprometidos e motivados, que desejam fazer a diferença no ambiente escolar, contribuindo para a formação e o aprendizado de estudantes. Ao se juntar a nossa equipe, você terá a chance de atuar em um ambiente dinâmico, onde suas ideias e iniciativas serão valorizadas. Essa é uma oportunidade de crescimento pessoal e profissional, permitindo que você desenvolva suas habilidades em um contexto colaborativo e inspirador. Se você está pronto(a) para abraçar novos desafios e fazer parte de um projeto que transforma vidas por meio da educação, venha nos conhecer! Estamos ansiosos para receber seu contato e explorar como podemos crescer juntos.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Higienizar e preparar os alimentos; - Auxiliar dentro de atividades manuais na cozinha como manter utensílios e móveis organizados e limpos;<br />- Auxiliar na preparação de refeições, lanches, sucos, vitaminas e demais alimentos;<br />- Separar e organizar os ingredientes necessários para o preparo das refeições;<br />- Auxiliar no porcionamento das refeições do café da manhã e almoço; <br />- Controlar e evitar o desperdício de alimentos e materiais de consumo;<br />- Cumprir as orientações da nutricionista responsável.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />- Disponibilidade para atuar na unidade CONCEITO do Colégio Paraíso;- Capacidade de manejar e priorizar diferentes demandas;<br />- Conhecimento básico sobre higiene pessoal e manipulação de alimentos;<br />- Noções de preparo, conservação e armazenamento de alimentos; <br />- Limpeza e organização de cozinhas, utensílios e equipamentos;<br />- Organização, responsabilidade, compromisso e pontualidade;<br />- Boa comunicação e relação interpessoal. <br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagascolegioparaiso/68/auxiliar-de-cozinha?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[35627156]]></companyId>
+    <city><![CDATA[Juazeiro do Norte]]></city>
+    <state><![CDATA[Ceará]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
@@ -79185,26 +79038,6 @@ Apoiar as demais atividades administrativas do setor, conforme necessidade.</li>
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[a32e1ee5-6a49-4c6a-a806-7cbd820af6ad]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[a32e1ee5-6a49-4c6a-a806-7cbd820af6ad]]></partnerRequisitionId>
-    <company><![CDATA[Colégio GGE]]></company>
-    <title><![CDATA[AUXILIAR DE SERVIÇOS GERAIS]]></title>
-    <posterEmail><![CDATA[selecaorh@ggeweb.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Manter o prédio da instituição da sua responsabilidade nas melhores condições de higiene, limpeza e conservação, proporcionando aos usuários uma experiência positiva no uso.<br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />Responsável pela limpeza e conservação das instalações da empresa.Realiza limpeza das salas e corredores; limpeza dos banheiros; limpeza de toda área interna e externa da escola, auxilia no serviço de copa quando necessário.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />Ensino Fundamental completo. <br /><br /><br /><br /><br /><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasgge/311/auxiliar-de-servicos-gerais?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[84804947]]></companyId>
-    <city><![CDATA[Recife]]></city>
-    <state><![CDATA[Pernambuco]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[7ccc31fa-f788-442f-b76d-cd00e5453888]]></partnerJobId>
     <partnerRequisitionId><![CDATA[7ccc31fa-f788-442f-b76d-cd00e5453888]]></partnerRequisitionId>
     <company><![CDATA[Colégio GGE]]></company>
@@ -88072,6 +87905,26 @@ estruturas.</li>
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[9045fc61-4a40-49f1-a4ce-68f4fcd85b10]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[9045fc61-4a40-49f1-a4ce-68f4fcd85b10]]></partnerRequisitionId>
+    <company><![CDATA[ISQ Brasil]]></company>
+    <title><![CDATA[Assistente Gasista - São Paulo (SP)]]></title>
+    <posterEmail><![CDATA[tspinheiro@isqbrasil.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Você está buscando uma oportunidade que permita crescer e se desenvolver em um ambiente dinâmico e colaborativo? Temos uma posição aberta, ideal para quem deseja fazer parte de uma equipe comprometida com a excelência. Aqui, você encontrará um espaço para aplicar suas habilidades, contribuir com soluções e participar ativamente de um processo que impacta diretamente na qualidade dos produtos e serviços oferecidos. Valorizamos o potencial de cada colaborador e incentivamos o aprendizado contínuo, proporcionando a chance de se destacar e conquistar novos desafios. Se você tem interesse em atuar em um time que preza pela qualidade e pela inovação, não deixe essa oportunidade passar. Venha fazer parte de um ambiente estimulante, onde suas contribuições serão reconhecidas e valorizadas. Junte-se a nós e inicie uma nova etapa na sua carreira!<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar instalações de redes internas e externas de gás em edificações residenciais, comerciais e industriais. </li><li>Efetuar manutenções preventivas e corretivas em redes e sistemas de gás, incluindo válvulas, reguladores, ramais e medidores residenciais e industriais. </li><li>Executar testes de estanqueidade, detecção de vazamentos e análise de desempenho de sistemas de gás natural. </li><li>Realizar inspeções técnicas conforme normas regulatórias e padrões de segurança. </li><li>Elaborar relatórios técnicos de serviço, laudos de inspeção e registros operacionais. </li><li>Orientar clientes quanto ao uso seguro dos sistemas de gás. </li><li>Cumprir rigorosamente os procedimentos de segurança, saúde e meio ambiente aplicáveis à atividade.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Curso na área do gás</li><li>Proativo </li><li>Comunicativo </li><li>Responsável </li><li>Conhecimento em manutenção </li><li>Vivência na área do gás natural</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Convênio com drogarias Araújo, Drogasil e Raia</li><li>Plano de saúde</li><li>TotalPass</li><li>Gympass</li><li>Convênio com o SESC</li><li>Seguro de vida</li><li>Vale Alimentação/Refeição</li><li>Vale transporte</li><li>Plano odontológico</li><li>C4life (Apoio psicológico, orientação jurídica e financeira)</li><li>Day Off</li><li>Licença Maternidade/Paternidade estendida (Empresa cidadã)</li><li>Programa de Bônus</li><li>Plano de Carreiras</li><li>Parceria com instituições de ensino, descontos em graduação, pós-graduação e muito mais!</li></ul><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/isqbrasilcarreiras/198/assistente-gasista-sao-paulo-sp?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[9424481]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[0fc05a30-f05e-4e2e-9548-87e4c4d10819]]></partnerJobId>
     <partnerRequisitionId><![CDATA[0fc05a30-f05e-4e2e-9548-87e4c4d10819]]></partnerRequisitionId>
     <company><![CDATA[ISQ Brasil]]></company>
@@ -95639,6 +95492,46 @@ empresas que contratam os serviços da Fits e aos clientes dessas empresas.<br /
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[c2a42da4-55e4-4d2d-9558-87fdd76ac416]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[c2a42da4-55e4-4d2d-9558-87fdd76ac416]]></partnerRequisitionId>
+    <company><![CDATA[FitS]]></company>
+    <title><![CDATA[Engenheiro de Software Pl]]></title>
+    <posterEmail><![CDATA[leticia.oliveira@fitbank.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />A Fits está com uma oportunidade em Engenharia de Software (.NET), nível Pleno. A posição será responsável por desenvolver e evoluir aplicações, APIs e serviços que sustentam os produtos e as operações da Fits, atuando da análise à implantação e ao acompanhamento em produção, com autonomia para conduzir demandas de média complexidade e foco na qualidade, na estabilidade e na facilidade de manutenção das soluções.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Desenvolver e manter aplicações em C# e .NET, implementando novas funcionalidades conforme os padrões técnicos e arquiteturais definidos.</li><li>Construir e manter APIs REST, serviços e integrações entre sistemas internos e externos.</li><li>Elaborar consultas e implementar alterações no SQL Server conforme as necessidades das aplicações.</li><li>Criar e manter testes automatizados e participar de revisões de código.</li><li>Investigar e corrigir bugs e falhas nas aplicações.</li><li>Acompanhar implantações e verificar o comportamento das aplicações em produção.</li><li>Propor melhorias incrementais no código, na arquitetura e no desempenho das aplicações.</li><li>Documentar soluções e decisões técnicas relevantes.</li><li>Colaborar com outros engenheiros e com as áreas envolvidas na evolução dos produtos.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Experiência profissional com C# e .NET.</li><li>Experiência no desenvolvimento de APIs REST.</li><li>Conhecimento de SQL Server e bancos de dados relacionais.</li><li>Experiência com Git e controle de versão.</li><li>Conhecimento de testes unitários e automatizados.</li><li>Conhecimento de orientação a objetos e boas práticas de desenvolvimento.</li><li>Capacidade de analisar e solucionar problemas técnicos.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Tipo de contratação: prestação de serviços (PJ), com emissão de 12 notas fiscais por ano + recesso remunerado</li><li>Modelo de trabalho: 100% presencial</li><li>Plano de Saúde: SulAmérica</li><li>Bônus semestral (possibilidade de dois ganhos adicionais ao ano dependendo do resultado da empresa)</li><li>Wellhub (Gympass)</li><li>Seguro de vida: MAG Seguros</li><li>Parcerias exclusivas.</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/fits/90/engenheiro-de-software-pl?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[16164762]]></companyId>
+    <city><![CDATA[Fortaleza]]></city>
+    <state><![CDATA[Ceará]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[7165e31d-fa7d-4147-9730-66c9f4b850c8]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[7165e31d-fa7d-4147-9730-66c9f4b850c8]]></partnerRequisitionId>
+    <company><![CDATA[FitS]]></company>
+    <title><![CDATA[Engenheiro de Software Pl]]></title>
+    <posterEmail><![CDATA[leticia.oliveira@fitbank.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />A Fits está com uma oportunidade em Engenharia de Software (.NET), nível Pleno. A posição será responsável por desenvolver e evoluir aplicações, APIs e serviços que sustentam os produtos e as operações da Fits, atuando da análise à implantação e ao acompanhamento em produção, com autonomia para conduzir demandas de média complexidade e foco na qualidade, na estabilidade e na facilidade de manutenção das soluções.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Desenvolver e manter aplicações em C# e .NET, implementando novas funcionalidades conforme os padrões técnicos e arquiteturais definidos.</li><li>Construir e manter APIs REST, serviços e integrações entre sistemas internos e externos.</li><li>Elaborar consultas e implementar alterações no SQL Server conforme as necessidades das aplicações.</li><li>Criar e manter testes automatizados e participar de revisões de código.</li><li>Investigar e corrigir bugs e falhas nas aplicações.</li><li>Acompanhar implantações e verificar o comportamento das aplicações em produção.</li><li>Propor melhorias incrementais no código, na arquitetura e no desempenho das aplicações.</li><li>Documentar soluções e decisões técnicas relevantes.</li><li>Colaborar com outros engenheiros e com as áreas envolvidas na evolução dos produtos.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Experiência profissional com C# e .NET.</li><li>Experiência no desenvolvimento de APIs REST.</li><li>Conhecimento de SQL Server e bancos de dados relacionais.</li><li>Experiência com Git e controle de versão.</li><li>Conhecimento de testes unitários e automatizados.</li><li>Conhecimento de orientação a objetos e boas práticas de desenvolvimento.</li><li>Capacidade de analisar e solucionar problemas técnicos.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Tipo de contratação: prestação de serviços (PJ), com emissão de 12 notas fiscais por ano + recesso remunerado</li><li>Modelo de trabalho: 100% presencial</li><li>Plano de Saúde: SulAmérica</li><li>Bônus semestral (possibilidade de dois ganhos adicionais ao ano dependendo do resultado da empresa)</li><li>Wellhub (Gympass)</li><li>Seguro de vida: MAG Seguros</li><li>Parcerias exclusivas.</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/fits/91/engenheiro-de-software-pl?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[16164762]]></companyId>
+    <city><![CDATA[Fortaleza]]></city>
+    <state><![CDATA[Ceará]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[15e5c793-4fbc-444a-bfae-55cbd5927f0d]]></partnerJobId>
     <partnerRequisitionId><![CDATA[15e5c793-4fbc-444a-bfae-55cbd5927f0d]]></partnerRequisitionId>
     <company><![CDATA[FitS]]></company>
@@ -95646,6 +95539,28 @@ empresas que contratam os serviços da Fits e aos clientes dessas empresas.<br /
     <posterEmail><![CDATA[leticia.oliveira@fitbank.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />A Fits está com uma oportunidade em Segurança Cibernética, nível Sênior. A posição será responsável por avaliar continuamente a segurança dos ambientes internos da empresa, identificando ameaças, vulnerabilidades e configurações inseguras e conduzindo seu tratamento em parceria com as equipes de Plataforma, Arquitetura e Desenvolvimento. A atuação será prática em segurança cloud, desenvolvimento seguro e gestão de vulnerabilidades, com acompanhamento de indicadores para medir a evolução da postura de segurança.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Avaliar a segurança de ambientes cloud, infraestrutura, aplicações e APIs, identificando exposições e oportunidades de melhoria.</li><li>Identificar, investigar e validar vulnerabilidades, configurações inseguras, permissões excessivas e exposição indevida de recursos e dados.</li><li>Analisar caminhos de ataque e correlacionar achados para priorizar riscos conforme explorabilidade, exposição, criticidade dos ativos e impacto para o negócio.</li><li>Conduzir o ciclo de tratamento dos achados, definindo responsáveis e prioridades, acompanhando prazos, implementando ou orientando correções e validando sua eficácia.</li><li>Implementar correções dentro de sua alçada, em conformidade com os processos de mudança, e atuar com as equipes responsáveis nos demais casos.</li><li>Propor controles compensatórios e documentar riscos residuais e exceções para avaliação e aprovação.</li><li>Apoiar a adoção de práticas de desenvolvimento seguro e integrar verificações de segurança às esteiras de CI/CD.</li><li>Trabalhar com desenvolvedores na análise e correção de vulnerabilidades em aplicações, APIs, dependências e configurações.</li><li>Acompanhar planos de ação decorrentes de pentests, avaliações técnicas e auditorias, incluindo retestes e evidências de encerramento.</li><li>Construir e acompanhar indicadores técnicos e executivos de cobertura, exposição, cumprimento de prazos, tempo de correção, reincidência e evolução do passivo.</li><li>Desenvolver automações e padrões de segurança que reduzam atividades manuais e evitem a recorrência de falhas.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><strong>Segurança cloud e infraestrutura</strong><ul><li>Experiência prática em segurança de ambientes AWS, GCP, Azure e Microsoft 365, incluindo IAM, redes, armazenamento, máquinas virtuais, containers e serviços gerenciados.</li><li>Conhecimentos de menor privilégio, segregação de ambientes, proteção de dados, gestão de segredos e controle de exposição de serviços.</li><li>Conhecimentos de hardening de Linux, Windows, Docker e Kubernetes.</li><li>Capacidade de analisar configurações e arquiteturas, identificar causas de falhas e propor correções tecnicamente viáveis.<br /><br /></li></ul><strong>Gestão de vulnerabilidades e ferramentas</strong><ul><li>Experiência no ciclo completo de gestão de vulnerabilidades, da descoberta de ativos à validação das correções.</li><li>Experiência com plataformas CNAPP/CSPM e ferramentas de avaliação de vulnerabilidades.</li><li>Capacidade de validar achados, avaliar falsos positivos e priorizar tratamentos com base no risco para o ambiente e para o negócio.</li><li>Experiência na gestão de planos de ação, responsáveis, prazos, exceções e evidências.</li><li>Familiaridade com integrações entre ferramentas de segurança, sistemas de chamados e processos internos.<br /><br /></li></ul><strong>Desenvolvimento seguro e DevSecOps</strong><ul><li>Conhecimento prático de segurança de aplicações e APIs, incluindo autenticação, autorização, proteção de dados e gestão de segredos.</li><li>Experiência com SAST, DAST, análise de dependências (SCA), detecção de segredos e análise de imagens de containers e infraestrutura como código.</li><li>Familiaridade com Git, pipelines de CI/CD e critérios de segurança para publicação de aplicações.</li><li>Conhecimento de OWASP Top 10, OWASP API Security Top 10 e ASVS.</li><li>Capacidade de compreender código e discutir vulnerabilidades e soluções com equipes de desenvolvimento.<br /><br /></li></ul><strong>Indicadores e automação</strong><ul><li>Capacidade de construir dashboards e interpretar indicadores de segurança, identificando tendências, desvios e prioridades.</li><li>Capacidade de comunicar a evolução dos riscos e a eficácia dos controles para públicos técnicos e executivos.</li><li>Conhecimento de Python, PowerShell ou Bash para automação de consultas, integrações e rotinas.</li><li>Familiaridade com consumo de APIs e infraestrutura como código.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Tipo de contratação: prestação de serviços (PJ), com emissão de 12 notas fiscais por ano + recesso remunerado.</li><li>Modelo de trabalho: 100% presencial.</li><li>Convênio Médico SulAmérica/Unimed: mais cuidado, segurança e tranquilidade para sua saúde.</li><li>Bônus semestral (possibilidade de dois ganhos adicionais ao ano dependendo do resultado da empresa).</li><li>Wellhub (Gympass).</li><li>Seguro de vida: MAG Seguros.</li><li>Parcerias exclusivas.</li></ul>]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/fits/86/analista-de-seguranca-cibernetica-sr?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[16164762]]></companyId>
+    <city><![CDATA[Fortaleza]]></city>
+    <state><![CDATA[Ceará]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[698db833-d3b8-4d79-b41e-dcb69f1ca063]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[698db833-d3b8-4d79-b41e-dcb69f1ca063]]></partnerRequisitionId>
+    <company><![CDATA[FitS]]></company>
+    <title><![CDATA[Engenheiro de Inteligência Artificial Sr]]></title>
+    <posterEmail><![CDATA[leticia.oliveira@fitbank.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um profissional para atuar como Engenheiro(a) de Inteligência Artificial Sênior, com foco no desenvolvimento e na evolução de soluções corporativas baseadas em IA generativa, agentes e automações. A posição combina engenharia de software, arquitetura de soluções e desenvolvimento prático em iniciativas de AIOps, MCP e desenvolvimento de software assistido por agentes. Você trabalhará com as equipes de Desenvolvimento, DevOps, InfraCloud, Cybersegurança e áreas de negócio para construir soluções seguras, reutilizáveis e escaláveis.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Projetar arquiteturas e desenvolver soluções com LLMs, agentes de IA, MCP, APIs e integrações corporativas. </li><li>Definir padrões técnicos e boas práticas de engenharia de IA, desenvolver componentes reutilizáveis e documentar as soluções. </li><li>Construir automações de AIOps e soluções com agentes para apoiar a geração, a modernização, a revisão e os testes de software. </li><li>Implementar testes e controles de segurança, autenticação, autorização, rastreabilidade, observabilidade, avaliação de qualidade e gestão de custos. </li><li>Participar das decisões técnicas, implementar soluções e orientar desenvolvedores na adoção de padrões e ferramentas. </li><li>Avaliar tecnologias e frameworks considerando confiabilidade, escalabilidade e governança. </li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Experiência sólida em engenharia de software e arquitetura de soluções. </li><li>Experiência prática com IA generativa, LLMs e agentes integrados a aplicações reais, preferencialmente em produção. </li><li>Experiência no desenvolvimento de APIs e integrações com Python e/ou C#/.NET. </li><li>Conhecimento prático de DevOps, incluindo Git, CI/CD, Docker, testes automatizados e observabilidade. </li><li>Conhecimento de segurança de aplicações, autenticação, autorização e proteção de dados. </li></ul><br /><br /><br /><b>Benefícios</b><br /><br /><b>Tipo de contratação: </b>prestação de
+serviços (PJ), com emissão de 12 notas fiscais por ano + recesso remunerado<br /><b>Modelo de trabalho: 100% presencial<br /></b><b>Plano de Saúde;<br /></b><b>Bônus semestral </b>(possibilidade de dois
+ganhos adicionais ao ano dependendo do resultado da empresa)<br /><b>Wellhub </b>(Gympass)<b>Seguro de vida: </b>MAG Seguros<b>Parcerias exclusivas.</b>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/fits/85/engenheiro-de-inteligencia-artificial-sr?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[16164762]]></companyId>
     <city><![CDATA[Fortaleza]]></city>
     <state><![CDATA[Ceará]]></state>
@@ -95820,6 +95735,26 @@ conhecimento com a equipe.<br /><br /><b>Requisitos e qualificações</b><br /><
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[cecc2186-9b2f-4b77-b9f1-415242c31025]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[cecc2186-9b2f-4b77-b9f1-415242c31025]]></partnerRequisitionId>
+    <company><![CDATA[FitS]]></company>
+    <title><![CDATA[Engenheiro de Software Sr]]></title>
+    <posterEmail><![CDATA[leticia.oliveira@fitbank.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />A Fits está com uma oportunidade para a posição de Engenheiro(a) de Software Sr. A posição será responsável por desenvolver, sustentar e evoluir aplicações backend, APIs, integrações e serviços distribuídos de alta criticidade. A atuação será junto ao time de Tecnologia, contribuindo para decisões arquiteturais, a definição de padrões técnicos e a evolução das plataformas e dos produtos da empresa. Valorizamos profissionais com experiência sólida em C# e .NET, visão arquitetural e capacidade de construir sistemas escaláveis, resilientes e de alta disponibilidade.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Desenvolver e evoluir aplicações backend utilizando C# e .NET</li><li>Projetar, desenvolver e manter APIs REST</li><li>Construir soluções escaláveis, resilientes e de alta disponibilidade</li><li>Participar da definição de padrões técnicos e decisões arquiteturais</li><li>Atuar na sustentação e evolução de sistemas críticos</li><li>Implantar e acompanhar aplicações nos ambientes corporativos</li><li>Contribuir com iniciativas de melhoria de performance, qualidade e eficiência operacional</li><li>Utilizar IA para ganho de produtividade e automação de processos de desenvolvimento</li><li>Realizar revisões de código e apoiar tecnicamente a evolução do time</li></ul><br /><br /><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Formação Tecnóloga ou Bacharelado na área de Tecnologia</li><li>Formação Tecnóloga ou Bacharelado na área de Tecnologia</li><li>Experiência sólida com desenvolvimento utilizando C# e .NET</li><li>Experiência com APIs REST</li><li>Experiência com bancos de dados relacionais, especialmente SQL Server</li><li>Conhecimento em arquitetura de microsserviços</li><li>Experiência com Git e processos de CI/CD</li><li>Conhecimento em Docker e containers</li><li>Conhecimento em Clean Code, Design Patterns e boas práticas de desenvolvimento</li><li>Experiência em ambientes corporativos de média ou alta volumetria</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li><b>Tipo de contratação: prestação de serviços (PJ), com emissão de 12 notas fiscais por ano + recesso remunerado </b></li><li><b>Modelo de trabalho: 100% presencial</b></li><li><b>Plano de Saúde</b></li><li><b>Bônus semestral (possibilidade de dois ganhos adicionais ao ano dependendo do resultado da empresa)</b></li><li><b>Wellhub (Gympass)</b></li><li><b>Seguro de vida: MAG Seguros</b></li><li><b>Parcerias exclusivas</b></li></ul><br /><br /><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/fits/83/engenheiro-de-software-sr?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[16164762]]></companyId>
+    <city><![CDATA[Fortaleza]]></city>
+    <state><![CDATA[Ceará]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[cc78cf67-d1dd-453b-9dcb-353f548c9653]]></partnerJobId>
     <partnerRequisitionId><![CDATA[cc78cf67-d1dd-453b-9dcb-353f548c9653]]></partnerRequisitionId>
     <company><![CDATA[FitS]]></company>
@@ -95829,6 +95764,28 @@ conhecimento com a equipe.<br /><br /><b>Requisitos e qualificações</b><br /><
 serviços (PJ), com emissão de 12 notas fiscais por ano + recesso remunerado<b>Modelo de trabalho: 100% presencial</b><br /><b>Plano de Saúde: </b>Unimed Ceará<br /><b>Bônus semestral </b>(possibilidade de dois
 ganhos adicionais ao ano dependendo do resultado da empresa)<br /><b>Wellhub </b>(Gympass)<br /><b>Seguro de vida: </b>MAG Seguros<br /><b>Parcerias exclusivas.</b><br />]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/fits/81/analista-de-projetos-ageis-sr?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[16164762]]></companyId>
+    <city><![CDATA[Fortaleza]]></city>
+    <state><![CDATA[Ceará]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[a64b8132-9d13-4ef6-832c-74f250506353]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[a64b8132-9d13-4ef6-832c-74f250506353]]></partnerRequisitionId>
+    <company><![CDATA[FitS]]></company>
+    <title><![CDATA[Analista de Infraestrutura Cloud Sr]]></title>
+    <posterEmail><![CDATA[leticia.oliveira@fitbank.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />A Fits está com uma oportunidade para a posição de Analista de Infraestrutura Cloud Sênior. A posição será responsável pela sustentação, evolução e melhoria contínua dos ambientes de nuvem da empresa, com foco principal em AWS.<br />
+A atuação envolverá participação ativa na definição e implementação de soluções de infraestrutura, conectando redes, computação, armazenamento, identidade, segurança, observabilidade e automação. Também caberá à posição conduzir iniciativas que envolvam diferentes serviços e equipes, considerando disponibilidade, capacidade, recuperação, custos e facilidade de operação.<br />
+A posição combina execução técnica, análise de problemas complexos, revisão de soluções e compartilhamento de conhecimento, em colaboração com as equipes de DevOps, Desenvolvimento, DBA e Segurança da Informação, contribuindo para uma infraestrutura mais confiável, padronizada e sustentável.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Sustentar e evoluir a infraestrutura AWS, avaliando dependências entre serviços, redes, acessos e sistemas, identificando riscos e propondo melhorias de arquitetura e operação.</li><li>Conduzir projetos de infraestrutura, migrações e mudanças complexas, planejando etapas de implantação, dependências, testes, critérios de sucesso, reversão e transição para sustentação.</li><li>Desenvolver e revisar automações e infraestrutura como código, promovendo componentes reutilizáveis, versionamento, rastreabilidade e redução de atividades manuais.</li><li>Liderar tecnicamente a investigação e o tratamento de incidentes complexos, articulando os envolvidos, fundamentando decisões em evidências e conduzindo análises de causa raiz e ações preventivas.</li><li>Evoluir o monitoramento e a observabilidade da infraestrutura, aprimorando alertas, painéis e registros para facilitar a identificação de falhas e reduzir ocorrências recorrentes.</li><li>Avaliar capacidade, desempenho, custos e resiliência dos ambientes, propondo otimizações e participando de testes de backup e recuperação no escopo da infraestrutura, em conjunto com os responsáveis pelos serviços e dados.</li><li>Implementar e aprimorar controles de infraestrutura, incluindo segregação de ambientes, acessos de menor privilégio, proteção de credenciais e rastreabilidade, em alinhamento com Segurança da Informação.</li><li>Orientar tecnicamente outros analistas e articular entregas entre equipes, mantendo documentação de arquitetura, procedimentos operacionais e decisões técnicas, além de acompanhar dependências com fornecedores.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Formação em Tecnologia da Informação, Redes de Computadores, Ciência da Computação, Engenharia ou áreas correlatas, ou experiência profissional equivalente.</li><li>Certificações relacionadas a AWS, Kubernetes, redes, sistemas operacionais ou infraestrutura como código são desejáveis.</li><li>Experiência consistente com infraestrutura AWS em produção, incluindo computação, armazenamento, redes, identidade, DNS e balanceamento de carga, com capacidade de analisar a interação entre esses componentes.</li><li>Conhecimento aplicado de redes e segurança em nuvem, incluindo TCP/IP, DNS, HTTP/HTTPS, TLS, VPCs, sub-redes, roteamento, NAT, VPN e controles de tráfego e acesso.</li><li>Experiência na administração e no diagnóstico de servidores Linux e/ou Windows Server, envolvendo serviços, processos, permissões, logs, conectividade, armazenamento e desempenho.</li><li>Experiência com infraestrutura como código e automação, utilizando Terraform, Ansible ou ferramenta equivalente, Git e pelo menos uma linguagem de script, como Python, Bash ou PowerShell.</li><li>Capacidade de investigar incidentes complexos com base em métricas, logs e testes, distinguindo sintomas de causas e conduzindo ações de forma controlada, sem ampliar o impacto.</li><li>Conhecimento aplicado de alta disponibilidade, backup e recuperação, além de análise de capacidade e custos, com capacidade de comparar alternativas técnicas e explicar seus riscos e limitações.</li><li>Experiência na condução de mudanças e iniciativas que envolvam diferentes componentes ou equipes, incluindo planejamento, revisão técnica, documentação, validação e reversão.</li><li>Capacidade de compreender documentação técnica em inglês, inclusive com ferramentas de apoio.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Tipo de contratação: prestação de serviços (PJ), com emissão de 12 notas fiscais por ano + recesso remunerado.</li><li>Modelo de trabalho: 100% presencial.</li><li>Convênio Médico SulAmérica/Unimed: mais cuidado, segurança e tranquilidade para sua saúde.</li><li>Bônus semestral (possibilidade de dois ganhos adicionais ao ano dependendo do resultado da empresa).</li><li>Wellhub (Gympass).</li><li>Seguro de vida: MAG Seguros.</li><li>Parcerias exclusivas.</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/fits/73/analista-de-infraestrutura-cloud-sr?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[16164762]]></companyId>
     <city><![CDATA[Fortaleza]]></city>
     <state><![CDATA[Ceará]]></state>
@@ -103525,7 +103482,7 @@ Se você está em busca de um novo desafio e quer crescer na área de orçamento
     <company><![CDATA[RG Contadores Associados]]></company>
     <title><![CDATA[Analista Fiscal]]></title>
     <posterEmail><![CDATA[rh@rgcontadores.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de profissionais talentosos e motivados que desejam fazer parte de uma equipe dinâmica e inovadora. Se você é apaixonado por números e tem um olhar atento aos detalhes, esta é a sua chance de crescer em um ambiente que valoriza o desenvolvimento e a colaboração. Aqui, oferecemos um espaço onde você pode ampliar suas habilidades, aprender com especialistas da área e contribuir para o sucesso de projetos desafiadores. Com um clima organizacional que prioriza a troca de conhecimento e a capacitação contínua, nosso time está pronto para acolher novos talentos que desejam se destacar no campo fiscal. Aproveite esta oportunidade para fazer parte de uma história de sucesso!<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar a escrituração e conferência de notas fiscais;</li><li>Efetuar a apuração de impostos e os fechamentos mensais/trimestrais/anuais, conforme o regime de tributação;</li><li>Executar a conciliação fiscal-contábil das contas de impostos a recolher e a recuperar;</li><li>Elaborar, conferir e transmitir declarações e obrigações acessórias fiscais;</li><li>Acompanhar a situação fiscal dos clientes;</li><li>Realizar a emissão de Certidões Negativas de Débitos (CNDs);</li><li>Efetuar negociações e acompanhamentos de parcelamentos tributários;</li><li>Elaborar declarações de compensação e pedidos de restituição de tributos;</li><li>Manter-se atualizado sobre as Legislações Fiscais.</li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino superior completo ou em andamento em Ciências Contábeis;</li><li>Conhecimento Pacote Office intermediário;</li><li>Noções da Reforma Tributária;</li><li>Conhecimento no sistema Questor será considerado um diferencial.</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Imediatos na admissão:</b><ul><li>Vale refeição / vale alimentação: R$ 700,00 mensais;</li><li>Vale transporte OU Vale combustível (desconto de 6% na folha);</li><li>Ginástica laboral;</li><li>Dia da fruta;</li><li>Auxílio creche;</li><li>Ações de endomarketing;</li><li>Parceria com SESC;</li><li>Parceria com Academia Pratique;</li><li>Treinamentos internos;</li></ul><br /><b><br /></b><br /><b>Após período de experiência de 90 dias</b><br /><ul><li>Plano de saúde Unimed;</li><li>Plano odontológico; </li><li>Treinamentos externos conforme políticas internas;</li><li>Dayoff de aniversário, conforme políticas internas;</li><li>Uniforme.</li></ul><br />]]></description>
+    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de profissionais talentosos e motivados que desejam fazer parte de uma equipe dinâmica e inovadora. Se você é apaixonado por números e tem um olhar atento aos detalhes, esta é a sua chance de crescer em um ambiente que valoriza o desenvolvimento e a colaboração. Aqui, oferecemos um espaço onde você pode ampliar suas habilidades, aprender com especialistas da área e contribuir para o sucesso de projetos desafiadores. Com um clima organizacional que prioriza a troca de conhecimento e a capacitação contínua, nosso time está pronto para acolher novos talentos que desejam se destacar no campo fiscal. Aproveite esta oportunidade para fazer parte de uma história de sucesso!<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar a escrituração e conferência de notas fiscais;</li><li>Efetuar a apuração de impostos e os fechamentos mensais/trimestrais/anuais, conforme o regime de tributação;</li><li>Executar a conciliação fiscal-contábil das contas de impostos a recolher e a recuperar;</li><li>Elaborar, conferir e transmitir declarações e obrigações acessórias fiscais;</li><li>Acompanhar a situação fiscal dos clientes;</li><li>Realizar a emissão de Certidões Negativas de Débitos (CNDs);</li><li>Efetuar negociações e acompanhamentos de parcelamentos tributários;</li><li>Elaborar declarações de compensação e pedidos de restituição de tributos;</li><li>Manter-se atualizado sobre as Legislações Fiscais.</li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino superior completo ou em andamento em Ciências Contábeis;</li><li>Conhecimento Pacote Office intermediário;</li><li>Conhecimento nas apurações de empresas de Lucro Real e Lucro Presumido;</li><li>Noções da Reforma Tributária;</li><li>Conhecimento no sistema Questor será considerado um diferencial.</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Imediatos na admissão:</b><ul><li>Vale refeição / vale alimentação: R$ 700,00 mensais;</li><li>Vale transporte OU Vale combustível (desconto de 6% na folha);</li><li>Ginástica laboral;</li><li>Dia da fruta;</li><li>Auxílio creche;</li><li>Ações de endomarketing;</li><li>Parceria com SESC;</li><li>Parceria com Academia Pratique;</li><li>Treinamentos internos;</li></ul><br /><b><br /></b><br /><b>Após período de experiência de 90 dias</b><br /><ul><li>Plano de saúde Unimed;</li><li>Plano odontológico; </li><li>Treinamentos externos conforme políticas internas;</li><li>Dayoff de aniversário, conforme políticas internas;</li><li>Uniforme.</li></ul><br />]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/rgcontadores/23/analista-fiscal?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[16156669]]></companyId>
     <city><![CDATA[Florianópolis]]></city>
@@ -107135,7 +107092,7 @@ Experiência em oncologia;</li>]]></description>
     <company><![CDATA[Hospital HELP]]></company>
     <title><![CDATA[Farmacêutico(a)]]></title>
     <posterEmail><![CDATA[alana.souza@fundacaopedroamerico.org.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Vaga temporária, com duração de 3 meses. Prestar assistência farmacêutica aos pacientes internados e ambulatoriais, conforme diretrizes e protocolos estabelecidos. Monitorar a cadeia medicamentosa, garantindo o uso seguro e racional de medicamentos e materiais, além de atuar junto à equipe multidisciplinar no acompanhamento farmacoterapêutico.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar validação e revisão farmacêutica das prescrições, considerando doses, alergias, diluições, aprazamentos, vias de administração, incompatibilidades e interações medicamentosas;</li><li>Monitorar o cumprimento das diretrizes e dos protocolos clínicos institucionais;</li><li>Controlar e monitorar o uso de medicamentos psicotrópicos e controlados, conforme a Portaria 344;</li><li>Monitorar o uso seguro de medicamentos potencialmente perigosos;</li><li>Realizar conciliação medicamentosa e validar medicamentos de uso prévio trazidos pelos pacientes;</li><li>Realizar acompanhamento farmacoterapêutico, conforme critérios definidos e classificação de risco;</li><li>Registrar e avaliar informações relacionadas à assistência farmacêutica em prontuário;</li><li>Analisar solicitações de medicamentos não padronizados;</li><li>Realizar orientações de alta para pacientes elegíveis e participar de visitas multiprofissionais;</li><li>Identificar e tratar não conformidades relacionadas à cadeia medicamentosa;</li><li>Participar de comissões internas e realizar atividades de farmacovigilância e tecnovigilância, incluindo notificações à ANVISA de reações adversas e queixas técnicas de produtos para a saúde;</li><li>Realizar revisões de padronização e despadronização de medicamentos;</li><li>Monitorar indicadores de desempenho e assistenciais;</li><li>Orientar equipes, estudantes e pacientes quanto a dúvidas técnicas sobre medicamentos e produtos para a saúde;</li><li>Executar atividades correlatas, conforme orientação da liderança e necessidades da área;</li><li>Cumprir as normas institucionais, legislações vigentes e regras dos órgãos certificadores adotados pela instituição.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Graduação em Farmácia;</li><li>Pós-graduação em Farmácia Clínica Hospitalar, residência ou experiência mínima de 2 anos na área;</li><li>Registro ativo no Conselho Regional de Farmácia;</li><li>Conhecimento básico do pacote Office;</li><li>Disponibilidade de horário para jornada de 44 horas semanais;</li><li>Ética e integridade;</li><li>Comunicação efetiva;</li><li>Trabalho em equipe;</li><li>Criatividade.</li></ul>]]></description>
+    <description><![CDATA[<b>Descrição</b><br /><br />Prestar assistência farmacêutica aos pacientes internados e ambulatoriais, conforme diretrizes e protocolos estabelecidos. Monitorar a cadeia medicamentosa, garantindo o uso seguro e racional de medicamentos e materiais, além de atuar junto à equipe multidisciplinar no acompanhamento farmacoterapêutico.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar validação e revisão farmacêutica das prescrições, considerando doses, alergias, diluições, aprazamentos, vias de administração, incompatibilidades e interações medicamentosas;</li><li>Monitorar o cumprimento das diretrizes e dos protocolos clínicos institucionais;</li><li>Controlar e monitorar o uso de medicamentos psicotrópicos e controlados, conforme a Portaria 344;</li><li>Monitorar o uso seguro de medicamentos potencialmente perigosos;</li><li>Realizar conciliação medicamentosa e validar medicamentos de uso prévio trazidos pelos pacientes;</li><li>Realizar acompanhamento farmacoterapêutico, conforme critérios definidos e classificação de risco;</li><li>Registrar e avaliar informações relacionadas à assistência farmacêutica em prontuário;</li><li>Analisar solicitações de medicamentos não padronizados;</li><li>Realizar orientações de alta para pacientes elegíveis e participar de visitas multiprofissionais;</li><li>Identificar e tratar não conformidades relacionadas à cadeia medicamentosa;</li><li>Participar de comissões internas e realizar atividades de farmacovigilância e tecnovigilância, incluindo notificações à ANVISA de reações adversas e queixas técnicas de produtos para a saúde;</li><li>Realizar revisões de padronização e despadronização de medicamentos;</li><li>Monitorar indicadores de desempenho e assistenciais;</li><li>Orientar equipes, estudantes e pacientes quanto a dúvidas técnicas sobre medicamentos e produtos para a saúde;</li><li>Executar atividades correlatas, conforme orientação da liderança e necessidades da área;</li><li>Cumprir as normas institucionais, legislações vigentes e regras dos órgãos certificadores adotados pela instituição.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Graduação em Farmácia;</li><li>Pós-graduação em Farmácia Clínica Hospitalar, residência ou experiência mínima de 2 anos na área;</li><li>Registro ativo no Conselho Regional de Farmácia;</li><li>Conhecimento básico do pacote Office;</li><li>Disponibilidade de horário para jornada de 44 horas semanais;</li><li>Ética e integridade;</li><li>Comunicação efetiva;</li><li>Trabalho em equipe;</li><li>Criatividade.</li></ul>]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/hospitalhelp/113/farmaceutico-a?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[88303066]]></companyId>
     <city><![CDATA[Campina Grande]]></city>
@@ -114046,6 +114003,50 @@ Oportunidades de desenvolvimento profissional e crescimento na carreira.</li>]]>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/trabalhenauniville/2/analista-serv-administrativo-pl-inovaparq?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[15093238]]></companyId>
     <city><![CDATA[Joinville]]></city>
+    <state><![CDATA[Santa Catarina]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[9d645fd8-1b30-4f06-81bb-18b6ea6a68ae]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[9d645fd8-1b30-4f06-81bb-18b6ea6a68ae]]></partnerRequisitionId>
+    <company><![CDATA[Univille]]></company>
+    <title><![CDATA[AUX SERVIÇOS ENSINO - Colégio SFS]]></title>
+    <posterEmail><![CDATA[maite.nascimento@univille.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de pessoas dedicadas e apaixonadas por fazer a diferença na área de educação. Esta é uma oportunidade ímpar para ingressar em um ambiente dinâmico, cercado por profissionais que compartilham o compromisso de transformar vidas e construir um futuro melhor. Aqui, valorizamos o aprendizado e o desenvolvimento contínuo, proporcionando um espaço onde cada pessoa pode expandir suas habilidades e contribuir de forma significativa. Se você está em busca de um novo desafio que permita impactar positivamente a comunidade e trabalhar em equipe, não perca esta chance! Venha fazer parte de nosso time e ajude a moldar o futuro da educação. Estamos ansiosos para conhecer pessoas que, assim como nós, acreditam no poder da aprendizagem e do serviço. Junte-se a nós e venha crescer junto!<br /><br /><b>Responsabilidades e atribuições</b><br /><br />•Ensino médio completo;<br />
+
+•Desejável experiência com áreas
+administrativas; <br />
+
+•Conhecimento em pacote Microsoft<br />
+
+•Office;<br />
+
+•Vivência em serviços educacionais será um
+diferencial; <br />
+
+•Boa fluência verbal e escrita.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />•Ensino médio completo;<br />
+
+•Desejável experiência com áreas
+administrativas; <br />
+
+•Conhecimento em pacote Microsoft<br />
+
+•Office;<br />
+
+•Vivência em serviços educacionais será um
+diferencial; <br />
+
+•Boa fluência verbal e escrita.<br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/trabalhenauniville/35/aux-servicos-ensino-colegio-sfs?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[15093238]]></companyId>
+    <city><![CDATA[São Francisco do Sul]]></city>
     <state><![CDATA[Santa Catarina]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
