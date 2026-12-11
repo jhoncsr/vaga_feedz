@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <source>
-  <lastBuildDate>Fri, 11 Dec 2026 11:18:15 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 12:18:20 GMT</lastBuildDate>
   <publisherUrl>https://www.totvs.com/</publisherUrl>
   <publisher>TOTVS</publisher>
   <expectedJobCount><![CDATA[4263]]></expectedJobCount>
@@ -1018,26 +1018,6 @@ Salário + Produtividade;</li></ul>]]></description>
     <companyId><![CDATA[228296]]></companyId>
     <city><![CDATA[Joinville]]></city>
     <state><![CDATA[Santa Catarina]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[8abe2ce1-63d6-478d-8afa-9ac2ef1cc89a]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[8abe2ce1-63d6-478d-8afa-9ac2ef1cc89a]]></partnerRequisitionId>
-    <company><![CDATA[TOTVS]]></company>
-    <title><![CDATA[[Cyber]  Especialista de Segurança da Informação | WAF]]></title>
-    <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um profissional hands-on, com sólida experiência em engenharia, administração e operação de soluções de Web Application Firewall (WAF), para atuar como referência técnica em SecOps NetSec.O profissional deverá possuir capacidade analítica para compreender o comportamento das aplicações, antecipar padrões de ataque e conduzir investigações de alta complexidade, contribuindo diretamente para a proteção dos ambientes e serviços.Será responsável pela sustentação e evolução dos controles de segurança, com autonomia para propor soluções, definir padrões operacionais e desenvolver automações.Atuará em colaboração com os times de SOC, Arquitetura de Segurança, Redes, Infraestrutura, DevOps, Desenvolvimento, fornecedores e clientes internos.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><br /><ul><li>Implementar, administrar e evoluir políticas de WAF, regras customizadas e configurações de proteção, assegurando disponibilidade, performance e resiliência das plataformas.</li><li>Conduzir o onboarding de aplicações, incluindo validação, análise de tráfego e tuning das políticas.</li><li>Avaliar solicitações de exceção, equilibrando riscos de segurança e impactos operacionais.</li><li>Gerenciar controles de Bot Management, proteção DDoS, rate limiting e segurança de APIs.</li><li>Conduzir PoCs (Proof of Concept) de novas tecnologias.</li><li>Investigar falsos positivos e falsos negativos, promovendo o refinamento contínuo das políticas de proteção.</li></ul><ul><li>Liderar investigações, contenção e mitigação de incidentes na camada de aplicação, correlacionando alertas de WAF com logs de aplicações, balanceadores, proxies e gateways.</li><li>Analisar tráfego HTTP/HTTPS para identificar anomalias, ataques automatizados e indicadores de comprometimento (IoCs).</li><li>Apoiar o SOC na triagem e priorização de eventos de segurança.</li><li>Elaborar relatórios técnicos contendo causa raiz, evidências e recomendações de melhoria.</li></ul><ul><li>Automatizar o provisionamento de políticas WAF, gestão de exceções, coleta de evidências e resposta a incidentes.</li><li>Integrar soluções WAF com plataformas SIEM, SOAR e ITSM.</li><li>Criar padrões técnicos, procedimentos operacionais e documentação de arquitetura.</li><li>Desenvolver dashboards e KPIs para monitoramento da eficácia dos controles.</li><li>Atuar em conjunto com os times de Arquitetura, Desenvolvimento, Infraestrutura e Cloud para mitigar falhas estruturais e acompanhar ameaças emergentes.</li><li>Executar planos de ação (RDMs), inclusive fora do horário comercial.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Experiência sólida em Segurança da Informação, com atuação prática na implementação, administração e sustentação de soluções WAF em ambientes de produção.</li><li>Conhecimento aprofundado de HTTP/HTTPS, incluindo métodos, headers, status codes, cookies, sessões, redirects e estrutura de requisições e respostas.</li><li>Domínio de segurança de aplicações Web e APIs, incluindo:<ul><li>OWASP Top 10;</li><li>OWASP API Security Top 10;</li><li>OWASP Core Rule Set;</li><li>SQL Injection (SQLi);</li><li>Cross-Site Scripting (XSS);</li><li>Cross-Site Request Forgery (CSRF);</li><li>Remote Code Execution (RCE);</li><li>Server-Side Request Forgery (SSRF);</li><li>Path Traversal;</li><li>Command Injection;</li><li>Session Hijacking.</li></ul></li><li>Conhecimento avançado de TCP/IP, DNS, TLS, certificados X.509, cifras, proxies reversos, balanceadores de carga, gateways de aplicação e SDN.</li><li>Experiência em análise de tráfego e troubleshooting utilizando tcpdump, Wireshark, MTR, ping, tcping, httping ou ferramentas equivalentes.</li><li>Experiência em investigação de incidentes, modelagem de ameaças, análise de vulnerabilidades de infraestrutura e aplicações, interpretação de logs e correlação de eventos em SIEM.</li><li>Conhecimento de arquitetura de sistemas operacionais Windows e Linux.</li><li>Conhecimento de ambientes Cloud multi-tenant, modelos SaaS, PaaS e IaaS e conceito de responsabilidade compartilhada.</li><li>Experiência com scripting utilizando Python, PowerShell ou Bash.</li><li>Conhecimento de APIs REST e integração de ferramentas de segurança.</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13394/cyber-especialista-de-seguranca-da-informacao-waf?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[228296]]></companyId>
-    <city><![CDATA[São Paulo]]></city>
-    <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
@@ -12945,58 +12925,6 @@ Economia, Administração, Engenharia, BI, Ciência de Dados ou áreas correlata
         </highEnd>
         <lowEnd>
           <amount><![CDATA[1800.00]]></amount>
-          <currencyCode>BRL</currencyCode>
-        </lowEnd>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[d0f8bb77-a47e-4569-80f4-b2c1d0557df1]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[d0f8bb77-a47e-4569-80f4-b2c1d0557df1]]></partnerRequisitionId>
-    <company><![CDATA[OM30]]></company>
-    <title><![CDATA[Líder de Outsourcing]]></title>
-    <posterEmail><![CDATA[viviane.coelho@om30.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Executar
-e acompanhar as rotinas operacionais do contrato de outsourcing sob sua
-responsabilidade, garantindo o correto abastecimento de suprimentos,
-funcionamento básico dos equipamentos, e suporte aos usuários. Atuar na linha
-de frente da operação, organizando as atividades diárias da equipe e reportando
-ocorrências à coordenação. Assegurar o cumprimento dos níveis de serviço (SLA)
-previstos em contrato, contribuindo para a estabilidade operacional e
-satisfação do cliente público.<br /><br /><br /><br /><i><b>Vagas inclusivas para PCDs laudados!</b></i><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Distribuir as atividades operacionais da equipe conforme
-demandas do dia;</li><li>Realizar o abastecimento de suprimentos e materiais de
-impressão nas unidades atendidas;</li><li>Apoiar tecnicamente a equipe no uso de equipamentos e
-controle de chamados de primeiro nível;</li><li>Monitorar o bom funcionamento dos equipamentos e
-comunicar falhas críticas ao time técnico ou coordenação;</li><li>Preencher checklists, planilhas de controle e relatórios
-simples de produtividade;</li><li>Organizar a rotina de visitas técnicas preventivas e de
-acompanhamento nos pontos de atendimento;</li><li>Ser o ponto de apoio local para o cliente e canal de
-comunicação com a coordenação OM30;</li><li>Acompanhar rotinas de manutenção leve, limpeza de
-equipamentos e substituição de insumos;</li><li>Orientar novos colaboradores quanto aos procedimentos da
-operação;</li><li>Apoiar as demais necessidades do setor, quando
-necessário;</li><li>Monitorar indicadores de atendimento e prazos de
-resolução de chamados;</li><li>Garantir registro adequado das atividades realizadas para
-fins de controle contratual;</li><li>Apoiar a coordenação na organização de evidências para
-auditorias ou fiscalizações;</li><li>Atuar preventivamente na identificação de riscos de
-indisponibilidade de equipamentos;</li><li>Acompanhar consumo médio de insumos e propor reposição
-estratégica;</li><li>Garantir conformidade com normas de segurança da
-informação e boas práticas de uso de equipamentos.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Médio
-completo</li><li>Habilitação categoria B</li></ul><br /><br /><b>Benefícios</b><br /><br />Assistência Médica<br />Assistência Odontológica<br />Vale Alimentação ou Refeição<br />Vale Transporte ou Vale Combustível<br />Vale Aniversário<br />Auxílio Creche ou Babá<br />Seguro de Vida<br />Totalpass<br />Wellz<br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/om30/228/lider-de-outsourcing?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[1329175]]></companyId>
-    <city><![CDATA[Cotia]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <highEnd>
-          <amount><![CDATA[3922.51]]></amount>
-          <currencyCode>BRL</currencyCode>
-        </highEnd>
-        <lowEnd>
-          <amount><![CDATA[3922.51]]></amount>
           <currencyCode>BRL</currencyCode>
         </lowEnd>
         <period><![CDATA[MONTHLY]]></period>
@@ -25502,47 +25430,6 @@ que podemos alcançar juntos!<br /><br /><b>Responsabilidades e atribuições</b
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[29dc8302-443e-4c3e-9942-ccbe8eba943f]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[29dc8302-443e-4c3e-9942-ccbe8eba943f]]></partnerRequisitionId>
-    <company><![CDATA[Ceneged]]></company>
-    <title><![CDATA[ASSISTENTE ADMINISTRATIVO - PERNAMBUCO]]></title>
-    <posterEmail><![CDATA[ggcaruaru@ceneged.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Se você é uma pessoa organizada, proativa e focada em
-resultados, esta pode ser a oportunidade profissional que você estava
-esperando! Estamos em busca de um profissional para integrar nossa equipe como
-Assistente Administrativo. Aqui, valorizamos o trabalho
-em equipe, o comprometimento e a vontade de aprender. Se você se identifica com
-essas características e busca crescimento profissional, venha fazer parte do
-nosso time!<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul>
- <li></li><li>Alimentação e atualização de bancos de dados;</li><li>Desenvolvimento e manutenção de dashboards no Power BI;</li><li>Programação em Visual Basic;</li><li>Controle e acompanhamento de indicadores de produtividade;</li><li>Análise e interpretação de dados;</li><li>Elaboração de relatórios gerenciais.</li>
-</ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><li>Residir na cidade sinalizada;</li><li>Formação ou estar cursando Análise e Desenvolvimento de Sistemas, Ciência da Computação ou áreas correlatas;</li><li>Conhecimento avançado em Excel;</li><li>Conhecimento em Power BI e ferramentas similares;</li><li>Desejável experiência na área.</li><br /><br /><b>Benefícios</b><br /><br /><ul>
- <li>Salário
-     compatível com o mercado;</li>
- <li>Vale
-     transporte ou combustível;</li>
- <li>Vale
-     Alimentação;</li>
- <li>Plano
-     de saúde e odontológico 100%;</li>
- <li>Seguro
-     de Vida;</li>
- <li>Wellhub
-     (Gympass).</li>
-</ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/cenegedvagas/775/assistente-administrativo-pernambuco?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[9250455]]></companyId>
-    <city><![CDATA[Caruaru]]></city>
-    <state><![CDATA[Pernambuco]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[517f180a-acf8-467d-bbb9-0cfec50e9e35]]></partnerJobId>
     <partnerRequisitionId><![CDATA[517f180a-acf8-467d-bbb9-0cfec50e9e35]]></partnerRequisitionId>
     <company><![CDATA[Ceneged]]></company>
@@ -26057,6 +25944,41 @@ inconsistências e serviços sem materiais </li></ul><br /><br /><b>Benefícios<
     <posterEmail><![CDATA[adrianakarla@ceneged.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de profissionais comprometidos e proativos que desejam se desenvolver. Se você possui interesse em aprender e crescer em um ambiente dinâmico e desafiador, essa pode ser a oportunidade perfeita para você! Como Eletricista LM , você terá a chance de fazer parte de uma equipe dedicada, contribuir para processos essenciais e adquirir uma experiência valiosa para a sua carreira.<br /><div style="text-align:justify"><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />Recebimento e execução de ordens de serviço;<br />Elaborar e Preencher APR;<br />Execução de serviços de construção e manutenção de redes elétricas desenergizadas<br />Instalar Equipamentos e identificar defeitos.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo;</li><li>Curso NR 10 (Básica e Complementar);</li><li>Curso NR 35 - Trabalhos em altura;</li><li>Disponibilidade para viagens;</li><li>CNH B;</li><li>Curso de linhas e redes.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Vale transporte;</li><li>Vale alimentação;</li><li>Plano de saúde e odontológico;</li><li>Bullla Saúde plataforma para cuidar da saúde física e mental (Telemedicina 24h para colaboradores e dependentes, descontos em farmácias - ePharma e mais benefícios;</li><li>Seguro de vida.</li></ul>]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/cenegedvagas/811/eletricista-linha-morta?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[9250455]]></companyId>
+    <city><![CDATA[Serra Talhada]]></city>
+    <state><![CDATA[Pernambuco]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[29dc8302-443e-4c3e-9942-ccbe8eba943f]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[29dc8302-443e-4c3e-9942-ccbe8eba943f]]></partnerRequisitionId>
+    <company><![CDATA[Ceneged]]></company>
+    <title><![CDATA[ASSISTENTE RH SERRA TALHADA  - PERNAMBUCO]]></title>
+    <posterEmail><![CDATA[ggcaruaru@ceneged.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />A CENEGED está em busca de profissionais para atuar como assistente de RH.O profissional será responsável por apoiar os processos de Recursos Humanos, realizando atividades como recrutamento e seleção, acompanhamento e avaliação do período de experiência, condução de entrevistas, entre outras rotinas da área.Valorizamos o trabalho em equipe, o comprometimento, a proatividade e a vontade de aprender. Se você se identifica com essas características e busca novos desafios e oportunidades de crescimento profissional, venha fazer parte do nosso time!<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul>
+ <li>- Recrutamento e seleção;<br />- avaliação do período de experiência; <br />- entrevista de desligamento; <br />- acompanhamento de dados e planilhas;<br /></li>
+</ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><li>Ensino superior em Psicologia e/ou Administração em andamento; Conhecimento de rotinas de RH (Recrutamento e Seleção); Habilidade com informática (Pacote Office e sistemas);<br /></li><br /><br /><b>Benefícios</b><br /><br /><ul>
+ <li>Salário
+     compatível com o mercado;</li>
+ <li>Vale
+     transporte ou combustível;</li>
+ <li>Vale
+     Alimentação;</li>
+ <li>Plano
+     de saúde e odontológico 100%;</li>
+ <li>Seguro
+     de Vida;</li>
+ <li>Wellhub
+     (Gympass).</li>
+</ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/cenegedvagas/775/assistente-rh-serra-talhada-pernambuco?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[9250455]]></companyId>
     <city><![CDATA[Serra Talhada]]></city>
     <state><![CDATA[Pernambuco]]></state>
@@ -31185,6 +31107,31 @@ garantindo que os procedimentos estão corretos de acordo com suas etapas,<br />
     <companyId><![CDATA[1]]></companyId>
     <city><![CDATA[Ribeirão Preto]]></city>
     <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[5fc36dd5-0268-4de8-960f-222d153d357e]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[5fc36dd5-0268-4de8-960f-222d153d357e]]></partnerRequisitionId>
+    <company><![CDATA[Grupo Luiz Höhl]]></company>
+    <title><![CDATA[Assistente Administrativo de Logística]]></title>
+    <posterEmail><![CDATA[guilherme.guimaraes@grupoluizhohl.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de um(a) profissional para integrar o time
+de <b>Logística</b> da<b> Casa do Pica-Pau</b>, que valorize a excelência nas rotinas
+administrativas da operação, atuando de forma organizada, colaborativa e atenta
+aos detalhes, garantindo o controle dos processos, a atualização dos sistemas e
+o cumprimento dos prazos operacionais.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Lançar notas fiscais e movimentações de estoque no sistema;</li><li>Emitir documentos de transporte conforme orientação;</li><li>Controlar fretes e agendamentos com transportadoras e filiais;</li><li>Conferir documentação de recebimento e expedição;</li><li>Atualizar planilhas de transporte e estoque;</li><li>Organizar e arquivar documentos da área.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Médio Completo;</li><li>Conhecimento básico no Pacote Office (Word e
+Excel).</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Auxílio alimentação/refeição flexível no valor de R$ 880,00; </li><li>Plano de Saúde (Unimed); </li><li>Plano Odontológico; </li><li>Day off no aniversário de tempo de empresa; </li><li>Seguro de vida; </li><li>Bolsa educação; </li><li>Parceria com instituições de ensino; </li><li>Universidade corporativa; </li><li>Plano de Carreira; </li><li>Total Pass e Apoio Pass; </li><li>PLR. </li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/trabalhenoglh/227/assistente-administrativo-de-logistica?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[20091464]]></companyId>
+    <city><![CDATA[Goiânia]]></city>
+    <state><![CDATA[Goiás]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
@@ -37280,66 +37227,6 @@ garantindo qualidade e segurança em todas as etapas do trabalho.<b></b><strong>
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[66cf3389-431a-4878-be19-69b7207dfc86]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[66cf3389-431a-4878-be19-69b7207dfc86]]></partnerRequisitionId>
-    <company><![CDATA[Shineray do Brasil]]></company>
-    <title><![CDATA[Conferente I]]></title>
-    <posterEmail><![CDATA[jamilysousa@grupobci.rec.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de pessoas talentosas e motivadas que desejam fazer a diferença em um ambiente dinâmico e desafiador. Se você tem uma paixão por organização e busca um espaço onde suas habilidades possam brilhar, esta é a oportunidade ideal para você. Aqui, promovemos um ambiente inclusivo e acolhedor, propício ao crescimento profissional e pessoal. Valorizamos cada contribuição e acreditamos que o sucesso é alcançado através do trabalho em equipe. Se você está pronto(a) para embarcar em uma nova jornada e contribuir para o nosso sucesso, não perca essa chance! Venha nos conhecer e descubra como seu potencial pode se desenvolver junto conosco. Estamos ansiosos para receber a sua candidatura e explorar juntos essa possibilidade!<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Realizar inventários de estoque conforme demanda solicitada pela equipe de performance;<br />- Receber, conferir e carregar/descarregar os produtos de acordo com os procedimentos de recebimento ou expedição;<br />- Realizar a conferência dos produtos conforme o picking de separação e liberar para carregamento;<br />- Embarcar a quantidade correta de produtos conforme a capacidade dos veículos;<br />- Liberar os veículos somente após a devida conferência e assinatura da nota fiscal que segue com a carga;<br />- Encaminhar a nota fiscal assinada pelo motorista juntamente com a liberação do veículo para arquivamento na área administrativa;<br />- Dar suporte ao encarregado do armazém;<br />- Conferir se a quantidade física está em conformidade com a quantidade informada na nota fiscal;<br />- Organizar a doca para o recebimento de veículos por ordem de chegada e elencar prioridades;<br />- Garantir o endereçamento correto dos materiais recebidos;<br />- Receber as solicitações de separação de pedidos e distribuí-las entre os separadores e operadores de empilhadeira;<br />- Direcionar os auxiliares necessários para a descarga e carregamento dos caminhões conforme necessidade;<br />- Manter a limpeza e organização das docas e parte interna do CD;<br />- Executar outras atividades correlatas em seu campo de atuação. <br /><br /><br /><b>Requisitos e qualificações</b><br /><br />- Ensino médio completo; <br />- Experiência mínima como conferente ou cargos similares;<br />- Conhecimento em controle de estoque, armazenagem e movimentação de materiais;<br />- Perfil com habilidades em comunicação, organização, atenção concentrada, alto nível de detalhismo, comprometimento, proatividade e trabalho em equipe.<br /><br /><br /><br /><br /><b>Benefícios</b><br /><br />- Plano de Saúde; <br />- Plano Odontológico; <br />- Refeitório no local; <br />- Seguro de Vida; <br />- Vale Transporte ou Auxílio Combustível.<br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagashineraydobrasil/220/conferente-i?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[82658351]]></companyId>
-    <city><![CDATA[Cabo de Santo Agostinho]]></city>
-    <state><![CDATA[Pernambuco]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[d3163e32-ba65-4d4d-a6cb-6fab168910d4]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[d3163e32-ba65-4d4d-a6cb-6fab168910d4]]></partnerRequisitionId>
-    <company><![CDATA[Shineray do Brasil]]></company>
-    <title><![CDATA[Auxiliar de Armazém]]></title>
-    <posterEmail><![CDATA[jamilysousa@grupobci.rec.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Você é uma pessoa proativa, organizada e gosta de trabalhar em equipe? Estamos em busca de profissionais para fazer parte do nosso time como Auxiliar de Armazém! Se você se identifica com essas características, venha se juntar a nós em um ambiente dinâmico e desafiador, onde suas habilidades serão valorizadas e seu potencial reconhecido. Não perca a chance de fazer parte de uma empresa que incentiva o crescimento profissional e oferece oportunidades de desenvolvimento. Venha fazer a diferença conosco!<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Receber, descarregar e armazenar adequadamente para facilitar o acesso das operações, de acordo com orientações preestabelecidas;<br />- Realizar o carrego das mercadorias de acordo com as orientações repassadas;<br />- Cumprir as normas de segurança utilizando os EPIs apropriados, bem como zelar pela organização e conservação das instalações;<br />- Zelar pela qualidade dos produtos processados de acordo com os padrões de controle;<br />- Executar outras atividades correlatas em seu campo de atuação.<br /><br /><b>Requisitos e qualificações</b><br /><br />- Ensino fundamental; <br />- Boa capacidade de organização, atenção concentrada, comprometimento e dinamismo.<br /><br /><b>Benefícios</b><br /><br />- Plano de Saúde; <br />- Plano Odontológico; <br />- Refeitório no local; <br />- Seguro de Vida; <br />- Vale Transporte ou Auxílio Combustível. <br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagashineraydobrasil/219/auxiliar-de-armazem?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[82658351]]></companyId>
-    <city><![CDATA[Cabo de Santo Agostinho]]></city>
-    <state><![CDATA[Pernambuco]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[14ca9f2c-5601-4511-aecd-5a6a01a2c3a1]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[14ca9f2c-5601-4511-aecd-5a6a01a2c3a1]]></partnerRequisitionId>
-    <company><![CDATA[Shineray do Brasil]]></company>
-    <title><![CDATA[Separador]]></title>
-    <posterEmail><![CDATA[jamilysousa@grupobci.rec.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Você é organizado, ágil e proativo? Temos uma oportunidade perfeita para você! Estamos em busca de profissionais para integrar nossa equipe como Separador, contribuindo para a eficiência e organização do nosso setor de peças. Se você é comprometido com a qualidade do trabalho, gosta de trabalhar em equipe e busca por um ambiente dinâmico, essa é a sua chance de fazer parte de uma empresa que valoriza e reconhece o talento de seus colaboradores. Venha crescer conosco e desenvolver sua carreira em um ambiente desafiador e repleto de oportunidades. Junte-se a nós e faça a diferença!<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Separar os produtos de acordo com os pedidos de compras recebidos; <br />- Realizar conferência dos produtos separados para evitar erros de entrega; <br />- Disponibilizar os pedidos separados para expedição; <br />- Zelar pelo cumprimento das normas de segurança e utilização de EPIs, bem como pela organização, limpeza e arrumação do ambiente de trabalho; <br />- Zelar pela qualidade dos produtos processados de acordo com os padrões de controle; <br />- Executar outras atividades correlatas em seu campo de atuação.<br /><br /><b>Requisitos e qualificações</b><br /><br />- Ensino médio completo;<br />- Possuir experiência com coletor de dados será um diferencial; <br /> - Capacidade de organização e atenção aos detalhes;<br /> - Agilidade e habilidade para trabalhar em equipe. <br /><br /><br /><b>Benefícios</b><br /><br />- Plano de Saúde; <br />- Plano Odontológico; <br />- Refeitório no local; <br />- Seguro de Vida; <br />- Vale Transporte ou Auxílio Combustível. <br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagashineraydobrasil/218/separador?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[82658351]]></companyId>
-    <city><![CDATA[Cabo de Santo Agostinho]]></city>
-    <state><![CDATA[Pernambuco]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[638adc89-3d79-4c55-9ee8-37927e330dd2]]></partnerJobId>
     <partnerRequisitionId><![CDATA[638adc89-3d79-4c55-9ee8-37927e330dd2]]></partnerRequisitionId>
     <company><![CDATA[Shineray do Brasil]]></company>
@@ -37969,6 +37856,53 @@ Capacidade de organização, gestão do tempo e orientação a resultados.
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/sdinformatica/7/consultor-tecnico-trainee-junior-tecnologia-da-informacao-erp-varejo?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[91058713]]></companyId>
     <city><![CDATA[Cabo Frio]]></city>
+    <state><![CDATA[Rio de Janeiro]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[db5510f8-6007-4b84-b7be-56bc746090f2]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[db5510f8-6007-4b84-b7be-56bc746090f2]]></partnerRequisitionId>
+    <company><![CDATA[SD INFORMÁTICA]]></company>
+    <title><![CDATA[Consultor Técnico Trainee]]></title>
+    <posterEmail><![CDATA[rh@sdinformatica.net]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />O Técnico será responsável por oferecer suporte técnico
+aos usuários presencial e remoto, realizar pequenas manutenções de hardware e  software, implantações, além
+de garantir o bom funcionamento das redes de computadores. Este profissional
+também resolve problemas técnicos, realiza a instalação e configuração de
+sistemas e dispositivos, treinamentos
+dos softwares desenvolvidos pela contratante e de parceiros.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Atendimento Externo: Realizar serviços de suporte técnico e manutenção de equipamentos de informática diretamente nos locais dos clientes.<br /><br /><br />- Instalação e Configuração: Instalar, configurar e atualizar sistemas operacionais, softwares e hardwares.<br /><br /><br />- Diagnóstico e Reparos: Diagnosticar e corrigir problemas técnicos em computadores, redes, servidores, impressoras e outros dispositivos.<br /><br /><br />- Treinamento de Usuários: Oferecer treinamento sobre o uso de sistemas e programas, conforme necessário.<br /><br /><br />- Suporte a Redes e Conectividade: Trabalhar com a configuração e manutenção de redes locais (LAN), conectividade de internet e periféricos.<br /><br /><br />- Manutenção Preventiva: Executar manutenção preventiva em equipamentos para evitar falhas futuras.<br /><br /><br />- Documentação: Elaborar relatórios de atendimentos, manutenções realizadas e solicitações dos clientes.<br /><br /><br /><br /><br /><b>Requisitos e qualificações</b><br /><br />- Formação: Técnico em Informática, Redes de Computadores ou
+áreas correlatas.
+
+- Experiência: Experiência anterior em suporte técnico
+externo, manutenção de computadores e redes.
+
+ 
+
+<b>Conhecimentos Técnicos:</b>
+
+ 
+
+ - Sistemas operacionais Windows e Linux.
+
+ - Redes (cabeamento, configuração de roteadores,
+switches, Mikrotik, etc.).
+
+ - Manutenção de hardware (substituição de peças,
+limpeza, upgrades).
+
+ - Suporte a impressoras e periféricos. Suporte Remoto. -<b> </b><b>DISPONIBILIDADE DE VIAGEM</b>
+
+<b>- CNH B</b><br /><br /><br /><b>Benefícios</b><br /><br />- Vale Refeição e Vale Alimentação- Plano de Saúde <br /><br />- Plano Odontológico<br />- Well Hub<br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/sdinformatica/21/consultor-tecnico-trainee?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[91058713]]></companyId>
+    <city><![CDATA[Campos dos Goytacazes]]></city>
     <state><![CDATA[Rio de Janeiro]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
@@ -47991,26 +47925,6 @@ Aplicada ou correlatas. </li><li> Python </li><li>SQL </li><li>Machine Learning 
     <posterEmail><![CDATA[fernanda.lins@gsinima.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />O Aprendiz participará de um  <b>Programa de Desenvolvimento Profissional </b>em um ambiente formativo ‍️. Sua responsabilidade será cumprir o programa educacional, seguir as normas da Entidade Formadora e desenvolver competências técnicas e comportamentais relacionadas ao curso técnico contratado .<br /><br /><b><u>Por que você vai gostar de ser nosso(a) Aprendiz? </u></b><br /><br /><br /> <b>Salário de Aprendiz compatível:</b> É um incentivo. O desenvolvimento é mais importante;<br />️ <b>Cartão Pluxee (VA e/ou VR):</b> É um super apoio para as refeições / alimentações no dia a dia;<br /> <b>Plano de Saúde: </b>Cuidado completo para você;<br />️ <b>Seguro de Vida sem custo: </b>Proteção para você;<br /> <b>Vale Transporte:</b> Facilidade no deslocamento diário;<br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />Participar das aulas teóricas e práticas oferecidas pelo Programa, conforme grade curricular do curso técnico;<br />Cumprir integralmente a jornada diária e semanal de formação, incluindo horários, frequência mínima e cronograma acadêmico;<br />Seguir todas as normas do Regimento do Programa, incluindo disciplina, comportamento e regras de segurança;<br />Manter bom desempenho escolar (se estudante do Ensino Regular);<br />Entregar ao RH/gestor, quando solicitado, comprovantes de frequência, notas e relatórios fornecidos pela Entidade Formadora;<br />Zelar pelos materiais, equipamentos e ambientes utilizados durante o processo formativo;<br />Demonstrar postura ética, respeito às normas de convivência e alinhamento à cultura da empresa;<br />Desenvolver competências técnicas e socioemocionais previstas no programa, incluindo comunicação, organização, responsabilidade e trabalho em equipe;<br />Cumprir integralmente o calendário da Entidade Formadora, incluindo períodos de recesso;<br />Utilizar corretamente os EPIs obrigatórios exigidos (quando aplicável ao curso).<br />Representar a empresa com responsabilidade e comprometimento durante a participação no programa.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />✅ Ter disponibilidade para cumprir a formação nos dias e horários definidos;<br />✅ Compromisso com frequência, pontualidade e regras da entidade formadora;<br />✅ Capacidade de deslocamento até a Entidade Formadora e ao ambiente de Atividades Práticas;<br />✅ Uso adequado dos EPIs exigidos (quando aplicável ao curso);<br />✅ Apresentação de documentação básica para admissão;<br />✅ Para menores de 18 anos: presença do responsável quando solicitado.<br /><br /><br /><b>Benefícios</b><br /><br />• Vale Alimentação / Refeição;<br />• Plano de Saúde;<br />• Seguro de Vida;<br />• Vale Transporte;<br />]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasgsinima/704/aprendiz?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[36870042]]></companyId>
-    <city><![CDATA[Maceió]]></city>
-    <state><![CDATA[Alagoas]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[f5ff9ef2-3a6b-4d67-91e9-d1ef209a7ef5]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[f5ff9ef2-3a6b-4d67-91e9-d1ef209a7ef5]]></partnerRequisitionId>
-    <company><![CDATA[GS Inima Brasil]]></company>
-    <title><![CDATA[Agente Comercial (Temporária)]]></title>
-    <posterEmail><![CDATA[fernanda.lins@gsinima.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />❇️Responsável pela leitura de medidores, identificação de irregularidades, coleta de dados em campo e entrega de contas. Atua na otimização de rotas, realiza vistorias, utiliza dispositivos móveis para ordens de serviço e segue normas de segurança, uso de EPIs/EPCs e diretrizes do grupo.<br /><br />⏱️<b>Horário de Trabalho:</b> <br />• De segunda à sexta-feira, das 07h00 às 16h00 com 01h00 de intervalo/refeição.<br />• Sábado, das  07h00 às 11h00.<br /><br /><b>Prazo de Contrato:</b> 3 meses.<br /><br />️ <b>Vale Alimentação / Refeição </b>– apoio para suas refeições diárias<br />️ <b>Seguro de Vida sem custo</b> – proteção para você e sua família<br /> <b>Vale Transporte</b> – facilidade no deslocamento diário<br /><br /><br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />• Coletar informações sobre rotas de leitura e desenvolver projetos de otimização de rotas e de capacidade de entrega de contas e avisos, conforme os endereços estabelecidos nas rotas e setores;<br />• Possuir conhecimento básico de leitura manual e por telemetria de medidores, conferindo números de hidrômetros e coletando dados corretamente;<br />• Identificar vazamentos, irregularidades e alterações cadastrais, preenchendo fichas de irregularidades e reportando ao setor responsável;<br />• Realizar pesquisas de levantamento de informações em campo, bem como realizar vistorias e coletar dados relevantes;<br />• Possuir conhecimento básico de verificação e teste de aparelhos e/ou equipamentos utilizados no trabalho, bem como utilizar dispositivos móveis (mobile) para executar Ordens de Serviço (OS);<br />• Conhecer as normas e procedimentos estabelecidos pelo grupo para o uso de uniformes, equipamentos e materiais, bem como o código de ética, os requisitos dos sistemas de gestão da qualidade e as normas de segurança do trabalho;<br />• Possuir conhecimento básico de leitura manual e por telemetria de medidores, conferindo números de hidrômetros e coletando dados corretamente;<br />• Conhecer e utilizar Equipamentos de Proteção Individual (EPIs) e Equipamentos de Proteção Coletiva (EPCs), conforme exigido pela atividade.<br /><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><b>Formação:</b> Ensino Fundamental.<br /><br /><b>Benefícios</b><br /><br />• Vale Alimentação/ Vale Refeição;<br />• Seguro de Vida;<br />• Vale Transporte;<br /><br /><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasgsinima/681/agente-comercial-temporaria?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[36870042]]></companyId>
     <city><![CDATA[Maceió]]></city>
     <state><![CDATA[Alagoas]]></state>
@@ -58855,6 +58769,37 @@ contínuo em aprendizado e desenvolvimento profissional.</li></ul><br /><br /><b
       </salary>
     </salaries>
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[a6c10196-a88a-4cfc-a52c-14a260ebf347]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[a6c10196-a88a-4cfc-a52c-14a260ebf347]]></partnerRequisitionId>
+    <company><![CDATA[Vittude]]></company>
+    <title><![CDATA[Banco de Talentos | Vittude]]></title>
+    <posterEmail><![CDATA[fabiola.oliveira@vittude.com]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Este é o Banco de Talentos da Vittude. Não é uma vaga aberta no momento: é por aqui que conhecemos pessoas para as nossas próximas oportunidades.<br /><br />
+Estamos em um momento de crescimento, com metas desafiadoras, ritmo acelerado e muito espaço para propor e construir. Procuramos pessoas que gostam de desafio, são donas do próprio resultado e lidam bem com mudanças.<br /><br /><strong>Como funciona</strong><br />Seu perfil fica no nosso Banco de Talentos e, quando surgir uma oportunidade, o time de People entra em contato. A inscrição não garante contato imediato, mas todos os perfis são considerados.<br /><br />
+Conheça mais sobre a Vittude: https://vittude.com.br/<br /><br /><br /><br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><strong>Áreas de interesse</strong>
+<ul>
+<li>Comercial e Vendas B2B</li>
+<li>Customer Success, Operações e Projetos</li>
+<li>Atendimento / CX</li>
+<li>Tecnologia e Produto<br /><br /><br /></li></ul><br /><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Experiência na área de interesse.</li>
+<li>Histórico de entregas com metas, indicadores e prazos.</li>
+<li>Autonomia e senso de dono.</li>
+<li>Facilidade para lidar com mudanças e com um ritmo acelerado.</li>
+<li>Comunicação clara e colaborativa.</li></ul><br /><br /><br /><b>Benefícios</b><br /><br />Os benefícios que apoiam o bem-estar do Vittuder:<br /><ul><li>VR e VT no cartão Swile;</li><li>Plano de saúde e dental SulAmérica;</li><li>4 sessões de psicoterapia/mês e desconto para dependentes na plataforma;</li><li>Totalpass;</li><li>Auxílio Home Office e reembolso para compra de cadeira ergonômica;</li><li>Auxílio Parental;</li><li>Auxílio Excepcional;</li><li>Seguro de Vida Prudential;</li><li>Feriados e emendas de feriados;</li><li>Day off e gift de Aniversário;</li><li>Convênio SESC;</li></ul><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasvittude/16/banco-de-talentos-vittude?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[10636073]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
   </job>
   <job>
     <partnerJobId><![CDATA[2b04bf87-ba97-40d8-ac7c-604a3a37279f]]></partnerJobId>
@@ -77602,6 +77547,26 @@ BIM da empresa.<br />
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[b21cdb8b-7237-4385-8a88-7863e38446ed]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[b21cdb8b-7237-4385-8a88-7863e38446ed]]></partnerRequisitionId>
+    <company><![CDATA[Real Distribuidora e Logística Ltda]]></company>
+    <title><![CDATA[Vendedor Externo]]></title>
+    <posterEmail><![CDATA[rh.selecao1@realdec.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Se você está em busca de um ambiente colaborativo, onde o aprendizado e o crescimento são valorizados, esta é a sua chance.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />Realizar atendimento e negociação com clientes, acompanhar relatórios de metas e de campanhas e participar das reuniões.<br /><br /><b>Requisitos e qualificações</b><br /><br />Ensino médio<br /><br /><b>Benefícios</b><br /><br />SalárioComissão <br />KM <br />Plano de saúde <br />Plano odontologico <br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasrealdistibuidora/69/vendedor-externo?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[33236465]]></companyId>
+    <city><![CDATA[Aparecida de Goiânia]]></city>
+    <state><![CDATA[Goiás]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[75cac9c6-0d36-4a01-97c2-e389e441f411]]></partnerJobId>
     <partnerRequisitionId><![CDATA[75cac9c6-0d36-4a01-97c2-e389e441f411]]></partnerRequisitionId>
     <company><![CDATA[Real Distribuidora e Logística Ltda]]></company>
@@ -83032,34 +82997,6 @@ Disponibilidade para atuar presencialmente.</li>]]></description>
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[4b108527-edad-4760-bb23-fb67991e1dff]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[4b108527-edad-4760-bb23-fb67991e1dff]]></partnerRequisitionId>
-    <company><![CDATA[Escola Beit Yaacov]]></company>
-    <title><![CDATA[​INTERNSHIP - EARLY CHILDHOOD (30 horas semanais)]]></title>
-    <posterEmail><![CDATA[ana.grandizoli@beityaacov.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />We are looking for a <strong>Pedagogy Intern</strong> to work in <strong>Early Childhood Education</strong>, supporting teaching practices and contributing to children’s cognitive, social, and emotional development in a welcoming and stimulating learning environment.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />Assist the teacher in carrying out planned learning experiences;Assist the teacher throughout the student's routine;<br />Ensure the safety and well-being of the children;<br />Intervene, with the teacher's guidance, in the children's play;<br />Help organize the classroom, materials, and students' belongings;<br />Help the children with hygiene;<br />Intervene, when necessary, in social interactions among students (with the guidance of the teacher and coordinator);<br />Prepare materials and spaces;<br />Accompany students during arrival/departure times, lunches, snacks, park visits, and specialist classes.<br /><br /><br /><br /><br /><b>Requisitos e qualificações</b><br /><br />Fluent English<br /><br /><b>Benefícios</b><br /><br />Transportation allowance of R$233,20<br />Breakfast and lunch at school<br />Parking spot<br />Meal voucher<br />Gym partnership programs<br />Discounts on Safra Theater and Cinemark tickets<br />Partnership with Petlove<br />Sesc partnership<br />Total Pass<br /><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasescolabeityaacov/79/internship-early-childhood-30-horas-semanais?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[1336374]]></companyId>
-    <city><![CDATA[São Paulo]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <highEnd>
-          <amount><![CDATA[1840.00]]></amount>
-          <currencyCode>BRL</currencyCode>
-        </highEnd>
-        <lowEnd>
-          <amount><![CDATA[1840.00]]></amount>
-          <currencyCode>BRL</currencyCode>
-        </lowEnd>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[746f7da4-4bb0-496d-bf06-55f8f87cffc6]]></partnerJobId>
     <partnerRequisitionId><![CDATA[746f7da4-4bb0-496d-bf06-55f8f87cffc6]]></partnerRequisitionId>
     <company><![CDATA[Escola Beit Yaacov]]></company>
@@ -88086,26 +88023,6 @@ estruturas.</li>
     <description><![CDATA[<b>Descrição</b><br /><br />Você está buscando uma oportunidade que permita crescer e se desenvolver em um ambiente dinâmico e colaborativo? Temos uma posição aberta, ideal para quem deseja fazer parte de uma equipe comprometida com a excelência. Aqui, você encontrará um espaço para aplicar suas habilidades, contribuir com soluções e participar ativamente de um processo que impacta diretamente na qualidade dos produtos e serviços oferecidos. Valorizamos o potencial de cada colaborador e incentivamos o aprendizado contínuo, proporcionando a chance de se destacar e conquistar novos desafios. Se você tem interesse em atuar em um time que preza pela qualidade e pela inovação, não deixe essa oportunidade passar. Venha fazer parte de um ambiente estimulante, onde suas contribuições serão reconhecidas e valorizadas. Junte-se a nós e inicie uma nova etapa na sua carreira!<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Acompanhar e orientar as interações com a rede e/ou ramal de distribuição de gás, fornecendo informações técnicas sobre o posicionamento das redes e outros ativos da Comgás</li><li>Atuar até que não exista mais risco à integridade dos ativos, conforme disposto na IN-555 ou documento que venha a substitui-la e/ou complementá-la</li><li>Executar atividades de instalação, conversão, adequação e montagem de medidores de gás</li><li>Realizar manutenção preventiva e corretiva em aparelhos e redes de gás</li><li>Atender ocorrências e emergências em campo seguindo os protocolos de segurança estabelecidos</li><li>Registrar e documentar as atividades realizadas em campo, incluindo relatórios técnicos e notas de serviço</li><li>Garantir o cumprimento das normas técnicas aplicáveis em todas as atividades executadas</li><li>Manter comunicação constante com a supervisão, reportando ocorrências, desvios e necessidades operacionais</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Formação e Certificação de Gasista pelo SENAI e Gasista de Emergência (Certificado FAT)</li><li>Experiência em operações de campo no setor de gás, incluindo atendimento a emergências</li><li>Conhecimento técnico em procedimentos de instalação, conversão, adequação, montagem de medidor e manutenção de aparelhos a gás e redes de gás</li><li>Conhecimento em normas e regulamentações de segurança: NR-20, NBR 13103, NBR 13523, NBR 15514, NBR 15526</li><li>Foco em segurança com comprometimento com o cumprimento das normas e capacidade de assegurar que a equipe siga os protocolos</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Convênio com drogarias Araújo, Drogasil e Raia</li><li>Plano de saúde</li><li>TotalPass</li><li>Gympass</li><li>Convênio com o SESC</li><li>Seguro de vida</li><li>Vale Alimentação/Refeição</li><li>Vale transporte</li><li>Plano odontológico</li><li>C4life (Apoio psicológico, orientação jurídica e financeira)</li><li>Day Off</li><li>Licença Maternidade/Paternidade estendida (Empresa cidadã)</li><li>Programa de Bônus</li><li>Plano de Carreiras</li><li>Parceria com instituições de ensino, descontos em graduação, pós-graduação e muito mais!</li></ul><br />]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/isqbrasilcarreiras/150/tecnico-gasista-vaga-para-sao-paulo-sp?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[9424481]]></companyId>
-    <city><![CDATA[São Paulo]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[50f805c9-6eb8-4a56-9544-2b76569343b4]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[50f805c9-6eb8-4a56-9544-2b76569343b4]]></partnerRequisitionId>
-    <company><![CDATA[Enfil SA Controle Ambiental]]></company>
-    <title><![CDATA[Analista de R&S]]></title>
-    <posterEmail><![CDATA[leidiane.cruz@enfil.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Você está convidado(a) a fazer parte de uma equipe dinâmica e inovadora, onde seu talento e esforço serão valorizados. Em um ambiente que promove a colaboração e o desenvolvimento profissional, você terá a oportunidade de contribuir para o nosso crescimento, tornando-se uma peça fundamental na operação do dia a dia. Procuramos pessoas comprometidas, proativas e com vontade de aprender para se juntarem a nós e enfrentarem juntos os desafios que nos aguardam. Se você busca um local onde possa potencializar suas habilidades e fazer a diferença, esta é a sua chance.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Conduzir processos seletivos completos (alinhamento de perfil, divulgação, triagem, entrevistas e proposta);</li><li>Atuar com vagas de diferentes níveis (operacionais, administrativos e estratégicos);</li><li>Alinhar requisitos e expectativas com gestores;</li><li>Realizar entrevistas por competência e elaboração de pareceres;</li><li>Acompanhar indicadores de recrutamento (tempo de fechamento, qualidade da contratação, etc.);</li><li>Aplicar feedbacks aos candidatos;</li><li>Sugerir melhorias nos processos de atração e seleção;</li><li>Conferir documentação dos candidatos aprovados no processo seletivo; </li><li>Apoiar na elaboração de descrições de cargo; </li><li>Realizar interface com áreas internas para processos de admissão e onboarding.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Conhecimento em entrevista por competência;</li><li>Conhecimento em elaboração de descrições de cargos;</li><li>Familiaridade com ferramentas de recrutamento (ATS, LinkedIn, etc.);</li><li>Conhecimento em indicadores de RH.</li></ul><br /><br /><br /><br /><br /><br /><br /><b>Benefícios</b><br /><br />Vale refeição;Assistência medica e odontológica;<br />Gympass;<br />Vale transporte. <br /><br /><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/enfil/51/analista-de-r-s?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[685095]]></companyId>
     <city><![CDATA[São Paulo]]></city>
     <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
@@ -94213,6 +94130,36 @@ Facilidade para trabalhar em equipe.</li></ul><br /><br /><b>Benefícios</b><br 
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[9c054e48-96e2-49a7-b28c-8f22100352de]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[9c054e48-96e2-49a7-b28c-8f22100352de]]></partnerRequisitionId>
+    <company><![CDATA[Growth Supplements Carreiras]]></company>
+    <title><![CDATA[ANALISTA DE P&D EMBALAGENS]]></title>
+    <posterEmail><![CDATA[dienifer.marques@grwt.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de um(a) <b>Analista de P&amp;D Embalagens</b> para integrar no nosso time. Se você tem paixão por excelência, domínio técnico na sua área e busca um ambiente onde o sucesso coletivo é prioridade, essa oportunidade é para você. Aqui, você terá o espaço para acompanhar testes com novos materiais, busca novos fornecedores. Trabalhar com reporte direto ao P&amp;D em conjunto com 
+áreas de produção, regulatórios e qualidade para garantir que as embalagens atendam às necessidades da empresa,  e 
+estejam de acordo com as normas dos órgãos regulamentadores idêntica a arte aprovada pelo departamento de Assuntos 
+Regulatórios.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar testes avançado de desempenho, resistência e funcionalidade de embalagens; </li><li>Elaborar especificações técnicas de embalagens; </li><li>Auxiliar na definição de embalagens, barreiras e materiais para os produtos,  comparando materiais e fornecedores, 
+buscando melhorias e inovação; </li><li>Conferir as entradas de embalagens na fábrica, a fim de mantê-las idênticas aos rótulos aprovados por Assuntos 
+Regulatórios; </li><li>Dar suporte à produção no que tange à resolução de problemas simples relacionados às embalagens; </li><li>Propor, apoiar e executar projetos para melhorar a performance das embalagens em máquina, armazenamento, transporte 
+e sustentabilidade considerando redução de custos; </li><li>Realizar outras atividades pertinentes à função, conforme a necessidade da área e/ou orientação do superior imediato.; </li><li> Definir embalagens e materiais para os produtos;
+Identificar e conduzir projetos de melhoria e performance considerando redução de custos; </li><li>Propor e conduzir projetos para melhorar a performance das embalagens em máquina, armazenamento, transporte e 
+sustentabilidade;</li><li>Desenvolver novos fornecedores de embalagens;</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Superior Completo em Química, Alimentos 
+ou correlatas; </li><li>Experiência de 3 anos no cargo;</li><li>Conhecimento sobre as normas regulamentadoras 
+de embalagens, relacionadas à segurança alimentar;</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Vale alimentação R$1.100,00</li><li>Convenio Farmácia</li><li>Seguro de Vida</li><li>Desconto Exclusivo para compra de produtos Growth </li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/growthtalentos/101/analista-de-p-d-embalagens?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[112227475]]></companyId>
+    <city><![CDATA[Tijucas]]></city>
+    <state><![CDATA[Santa Catarina]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[eba42cef-0132-4fba-bb9f-3ec11562ed1a]]></partnerJobId>
     <partnerRequisitionId><![CDATA[eba42cef-0132-4fba-bb9f-3ec11562ed1a]]></partnerRequisitionId>
     <company><![CDATA[Growth Supplements Carreiras]]></company>
@@ -94477,6 +94424,26 @@ Pacote Office em geral (Word, Power Point, etc.);</li></ul><br /><br /><b>Benef�
     <companyId><![CDATA[3270358]]></companyId>
     <city><![CDATA[São José]]></city>
     <state><![CDATA[Santa Catarina]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[50711db9-8c0e-4759-b0fc-1ab39c70b6b5]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[50711db9-8c0e-4759-b0fc-1ab39c70b6b5]]></partnerRequisitionId>
+    <company><![CDATA[VMI MEDICA]]></company>
+    <title><![CDATA[EXECUTIVO COMERCIAL]]></title>
+    <posterEmail><![CDATA[rh.regulatorio@vmimedica.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><ul><li>Realizar prospecção e manutenção de carteira de clientes, elaborar propostas comerciais, conduzir negociações, realizar visitas periódicas ao mercado e reportar semanalmente as atividades e resultados à gerência.</li><li>Ensino médio completo ou superior cursando em áreas correlatas Experiência prévia com vendas externas ou representação comercial CNH categoria B e veículo próprio Habilidade em negociação e persuasão Proatividade, organização e foco em resultados Disponibilidade para viagens em de SP e RJ.</li></ul><br /><br /><b>Responsabilidades e atribuições</b><br /><br />Conhecimento em processos de vendas para clientes públicos e privados; Experiência em pregões, licitações e contratos administrativos; Conhecimento em contratos de manutenção e prestação de serviços; Noções de gestão de funil de vendas e contratos; Leitura e interpretação de editais e termos de referência; Experiência com CRM, ERP e controles comerciais; Conhecimento em rotinas de pós‑vendas; Noções de formação de preços e condições comerciais.<br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo; superior em curso em Administração, Gestão Comercial ou áreas afins será um diferencial.</li><li>Experiência anterior em vendas externas ou representação comercial.</li><li>CNH categoria B e veículo próprio.</li><li>Disponibilidade para viajar pelos estados de São Paulo e Rio de Janeiro.</li><li>Boa capacidade de negociação e persuasão.</li><li>Proatividade, organização e foco em resultados.</li></ul><br /><br /><b>Benefícios</b><br /><br />Horário de trabalho: de segunda a sexta-feira, das 07h30 às 17h18.<br />100% presencial <br />Local R- Rua Arizona, 1366 – Conj 81<br />Brooklin - São Paulo - SP. <br />O que oferecemos:<br />* Transporte <br />* Vale Alimentação no valor de R$ 600,00 por mês<br />     . Refeição R$35,00 por dia útil. *Plano de Saúde Unimed e odontológico (95% mensalidade custeada pela empresa)<br />* Outros benefícios]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasvmi/11/executivo-comercial?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[11753118]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
+    <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
@@ -97240,6 +97207,26 @@ Domínio do Pacote Office, especialmente Excel.</li></ul><br /><br /><b>Benefíc
       </salary>
     </salaries>
     <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[8a2f069e-57cf-44dd-8d7a-019ea1042ee0]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[8a2f069e-57cf-44dd-8d7a-019ea1042ee0]]></partnerRequisitionId>
+    <company><![CDATA[Grupo Vênus]]></company>
+    <title><![CDATA[PROMOTOR(A) DE CAPTAÇÃO]]></title>
+    <posterEmail><![CDATA[andreia.menezes@grupovenusrv.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Apoiar no desenvolvimento da franquia na captação de novos revendedores, impulsionando o aumento da base de Revendedores ativos.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar a prospecção de novos Revendedores, por meio de visitas e também por redes sociais e canais de comunicação utilizados pela franquia;</li><li>Controlar as intenções de revenda, registrando os contatos realizados e contatos pendentes;</li><li>Garantir o preenchimento das fichas para cadastro, garantindo as inscrições de novos revendedores, seja no espaço do revendedor ou por outros meios de comunicação;</li><li>Apoiar no contato com novos revendedores, garantindo que realizem o primeiro pedido e continuem em contato com o supervisor responsável;</li><li>Realizar os treinamentos pertinentes à função, através das plataformas de ensino e momentos disponíveis para este fim.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo;</li><li>Conhecimento básico em Pacote Office (Word, Excel e PowerPoint);</li><li>Disponibilidade para viagens e flexibilidade de horários;</li><li>Possuir CNH válida e veículo próprio;</li><li>Boa comunicação verbal e escrita;</li><li>Habilidade de negociação e persuasão;</li><li>Proatividade, dinamismo e foco em resultados;</li><li>Organização e capacidade de planejamento de rotinas externas.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Day off no Aniversário;</li><li>Presente de Aniversário;</li><li>Plano Odontológico;</li><li>Plano de Saúde;</li><li>Seguro de vida;</li><li>Caju + ( Conexa Saúde, Psicologia Viva e Wellhub);</li><li>Desconto exclusivo em produtos O Boticário;</li><li>Vale Transporte.</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/portaldecarreirasgrupovenus/87/promotor-a-de-captacao?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[90872087]]></companyId>
+    <city><![CDATA[Rio Verde]]></city>
+    <state><![CDATA[Goiás]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
   </job>
   <job>
     <partnerJobId><![CDATA[695940fc-4738-4357-8b4c-29f9eac22949]]></partnerJobId>
@@ -102602,26 +102589,6 @@ CNH categoria B.</li><br /><br /><b>Benefícios</b><br /><br />Ticket Alimentaç
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[c0fa81d5-3842-49d3-bd4c-5ca95f22033b]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[c0fa81d5-3842-49d3-bd4c-5ca95f22033b]]></partnerRequisitionId>
-    <company><![CDATA[Guaianazes Transportes]]></company>
-    <title><![CDATA[MOTORISTA CARRETEIRO]]></title>
-    <posterEmail><![CDATA[washington.souza@guaianazestransportes.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Realizar o transporte de cargas de acordo com as especificações da empresa.Zelar pela segurança da carga.Realizar inspeções diárias nos veículos antes de cada viagemManter comunicação constante com a equipe de logística para garantir o sucesso das operações.Veiculo: Carreta Rodotrem<br /><br /><b>Responsabilidades e atribuições</b><br /><br />Transporte de Carga !<br /><br /><b>Requisitos e qualificações</b><br /><br />CNH E<br />EXPERIENCIA MINIMA DE 1 ANO !]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagastransporteguaianazes/40/motorista-carreteiro?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[96029372]]></companyId>
-    <city><![CDATA[Jundiaí]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[fe0063e7-a1cd-4123-b566-0273294367e6]]></partnerJobId>
     <partnerRequisitionId><![CDATA[fe0063e7-a1cd-4123-b566-0273294367e6]]></partnerRequisitionId>
     <company><![CDATA[Guaianazes Transportes]]></company>
@@ -102808,6 +102775,26 @@ de segurança durante as entregas.<br /><br /><b>Responsabilidades e atribuiçõ
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagastransporteguaianazes/34/motorista-de-caminhao?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[96029372]]></companyId>
     <city><![CDATA[Piracicaba]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[c0fa81d5-3842-49d3-bd4c-5ca95f22033b]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[c0fa81d5-3842-49d3-bd4c-5ca95f22033b]]></partnerRequisitionId>
+    <company><![CDATA[Guaianazes Transportes]]></company>
+    <title><![CDATA[MOTORISTA CARRETEIRO]]></title>
+    <posterEmail><![CDATA[washington.souza@guaianazestransportes.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Realizar o transporte de cargas de acordo com as especificações da empresa.Zelar pela segurança da carga.Realizar inspeções diárias nos veículos antes de cada viagemManter comunicação constante com a equipe de logística para garantir o sucesso das operações.Veiculo: Carreta Rodotrem<br /><br /><b>Responsabilidades e atribuições</b><br /><br />Transporte de Carga !<br /><br /><b>Requisitos e qualificações</b><br /><br />CNH E<br />EXPERIENCIA MINIMA DE 1 ANO !]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagastransporteguaianazes/40/motorista-carreteiro?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[96029372]]></companyId>
+    <city><![CDATA[Sumaré]]></city>
     <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
@@ -104743,6 +104730,26 @@ A <strong>Elborah Multiserviços</strong> está contratando <strong>Técnico de 
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/elborah/40/tecnico-de-seguranca-do-trabalho?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[8512712]]></companyId>
     <city><![CDATA[Alagoinhas]]></city>
+    <state><![CDATA[Bahia]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[192389a8-22f8-470b-9c63-ce8af8019a0b]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[192389a8-22f8-470b-9c63-ce8af8019a0b]]></partnerRequisitionId>
+    <company><![CDATA[Grupo Elborah]]></company>
+    <title><![CDATA[SONDADOR]]></title>
+    <posterEmail><![CDATA[lilian.feitosa@wnfacilities.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><br />O profissional será responsável por executar e acompanhar atividades de sondagem em superfície e subsolo, realizando operações de perfuração e manuseio de equipamentos específicos, especialmente a sonda DIAMEC 232. Deverá garantir a execução dos trabalhos conforme os procedimentos operacionais e normas de segurança, zelando pela conservação dos equipamentos e contribuindo para a eficiência e qualidade das operações.<br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Operar equipamentos de sondagem em atividades de superfície e subsolo;</li><li>Realizar operações de sondagem conforme os procedimentos técnicos e operacionais estabelecidos;</li><li>Operar e acompanhar o funcionamento da sonda DIAMEC 232;</li><li>Acompanhar as atividades de perfuração, garantindo a execução adequada dos trabalhos;</li><li>Zelar pela conservação, limpeza e manutenção básica dos equipamentos e ferramentas utilizados;</li><li>Identificar e comunicar possíveis falhas ou condições inseguras durante as operações;</li><li>Cumprir rigorosamente os procedimentos de segurança e as normas aplicáveis às atividades de sondagem;</li><li>Trabalhar em conjunto com a equipe, contribuindo para o cumprimento das metas e dos resultados operacionais.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Médio completo;</li><li>Experiência prévia com sondagem de superfície e subsolo;</li><li>Conhecimento em operação de sonda DIAMEC 232;</li><li>CNH categoria B;</li><li>Curso técnico em Mineração ou Geologia será considerado um diferencial;</li><li>Disciplina operacional e senso de segurança;</li><li>Proatividade e organização;</li><li>Boa comunicação e habilidade para trabalhar em equipe.</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/elborah/48/sondador?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[8512712]]></companyId>
+    <city><![CDATA[Barrocas]]></city>
     <state><![CDATA[Bahia]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
@@ -111249,6 +111256,30 @@ superior imediato.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[4b7008ad-12a7-43e9-ae70-c06a0e70456b]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[4b7008ad-12a7-43e9-ae70-c06a0e70456b]]></partnerRequisitionId>
+    <company><![CDATA[PAM PLÁSTICOS PÁGINA DE CARREIRA]]></company>
+    <title><![CDATA[Inspetor de Qualidade]]></title>
+    <posterEmail><![CDATA[fernanda.teixeira@pamplasticos.ind.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Se você busca uma nova oportunidade para impulsionar sua carreira em um ambiente dinâmico e colaborativo, temos uma proposta especialmente pensada para você. Estamos em busca de profissionais apaixonados e comprometidos, prontos para contribuir para o crescimento de uma equipe que valoriza o talento e a dedicação. Aqui, você encontrará um espaço para desenvolver suas habilidades técnicas, ao mesmo tempo em que se integra a um time que prioriza a inovação e a excelência. <br /><br />Venha fazer parte de um projeto sólido, onde sua atuação será reconhecida e valorizada. Se você está preparado para desafios e deseja contribuir significativamente para o nosso sucesso, não perca essa chance de se unir a nós. Estamos ansiosos para conhecer mais sobre seu potencial e como ele pode se alinhar aos nossos objetivos. <br /><br /><br /><b>Junte-se a nós e faça a diferença!</b><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Efetuar inspeções por amostragem dos lotes de peças, conforme os padrões de qualidade estabelecidos;</li><li>Registrar os resultados obtidos nos respectivos controles de inspeção;</li><li>Monitorar a qualidade das matérias-primas utilizadas no processo produtivo;</li><li>Inspecionar os materiais no recebimento, verificando suas características funcionais e/ou cosméticas;</li><li>Executar medições dimensionais utilizando instrumentos e equipamentos de metrologia;</li><li>Realizar visitas técnicas aos clientes para acompanhamento das rotinas diárias de qualidade;</li><li>Conduzir auditorias de setup, verificando a conformidade do processo com os requisitos estabelecidos.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo;</li><li>Formação em técnico em Qualidade, Mecânica ou áreas correlatas;</li><li>Informática básica ou avançada;</li><li>Conhecimento em instrumentos de medição (paquímetro, micrômetro e similares);</li><li>Leitura e interpretação de desenhos técnicos;</li><li>Conhecimento em ferramentas da Qualidade;</li><li>Disponibilidade para início imediato.</li></ul><br /><br /><br />Vaga destinada também a PCD.<br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Plano de saúde</li><li>Plano odontológico</li><li>Refeição na empresa</li><li>Transporte fretado (Rota)</li><li>Cesta básica</li><li>Seguro de vida</li><li>Totalpass</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/trabalheconoscopamplasticos/6/inspetor-de-qualidade?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[24925406]]></companyId>
+    <city><![CDATA[Manaus]]></city>
+    <state><![CDATA[Amazonas]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <highEnd>
+          <amount><![CDATA[2057.00]]></amount>
+          <currencyCode>BRL</currencyCode>
+        </highEnd>
         <period><![CDATA[MONTHLY]]></period>
         <type><![CDATA[BASE_SALARY]]></type>
       </salary>
@@ -118167,41 +118198,10 @@ Apoiar a melhoria e padronização dos processos, além do desenvolvimento e cad
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[c11be0c7-949c-40e7-93f2-179edc25be5a]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[c11be0c7-949c-40e7-93f2-179edc25be5a]]></partnerRequisitionId>
-    <company><![CDATA[Vida Card]]></company>
-    <title><![CDATA[Vendedor(a) - Vida Card Alegrete]]></title>
-    <posterEmail><![CDATA[gestaodepessoas@grupovidacard.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Procuramos alguém que goste de atender pessoas, tenha facilidade para conversar e queira crescer em vendas. Você vai atender quem procura o cartão Vida Card e os planos odontológicos, apresentar as opções de forma clara e acompanhar o cliente depois da venda, para que ele continue com a gente.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Atender clientes presencialmente, por telefone, WhatsApp e redes sociais.</li>
-<li>Buscar novos clientes por meio de ações na unidade, ações externas, parcerias e indicações.</li>
-<li>Apresentar os planos, coberturas, valores e condições de forma clara e honesta.</li>
-<li>Entender a necessidade e a realidade de cada cliente para indicar a opção mais adequada.</li>
-<li>Negociar e fechar vendas, preenchendo corretamente propostas, contratos e cadastros.</li>
-<li>Acompanhar o cliente na adesão e no pós-venda, cuidando das renovações.</li>
-<li>Registrar vendas, atendimentos e retornos no sistema e nas planilhas da unidade.</li>
-<li>Participar de campanhas, eventos e ações comerciais.</li>
-<li>Cumprir metas individuais e da equipe.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo.</li>
-<li>Experiência com vendas.</li>
-<li>Facilidade de comunicação e de negociação.</li>
-<li>Conhecimento básico de computador e internet.</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vidacard/12/vendedor-a-vida-card-alegrete?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[65903632]]></companyId>
-    <city><![CDATA[Alegrete]]></city>
-    <state><![CDATA[Rio Grande do Sul]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[ebde1a55-cf97-4e3e-a080-9f8818afa2c6]]></partnerJobId>
     <partnerRequisitionId><![CDATA[ebde1a55-cf97-4e3e-a080-9f8818afa2c6]]></partnerRequisitionId>
     <company><![CDATA[Vida Card]]></company>
-    <title><![CDATA[Vendedor(a)]]></title>
+    <title><![CDATA[Vendedor(a) - Vida Card Bagé]]></title>
     <posterEmail><![CDATA[gestaodepessoas@grupovidacard.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Procuramos alguém que goste de atender pessoas, tenha facilidade para conversar e queira crescer em vendas. Você vai atender quem procura o cartão Vida Card e os planos odontológicos, apresentar as opções de forma clara e acompanhar o cliente depois da venda, para que ele continue com a gente.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Atender clientes presencialmente, por telefone, WhatsApp e redes sociais.</li>
 <li>Buscar novos clientes por meio de ações na unidade, ações externas, parcerias e indicações.</li>
@@ -118215,7 +118215,7 @@ Apoiar a melhoria e padronização dos processos, além do desenvolvimento e cad
 <li>Experiência com vendas.</li>
 <li>Facilidade de comunicação e de negociação.</li>
 <li>Conhecimento básico de computador e internet.</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vidacard/13/vendedor-a?applicationSource=0]]></applyUrl>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vidacard/13/vendedor-a-vida-card-bage?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[65903632]]></companyId>
     <city><![CDATA[Bagé]]></city>
     <state><![CDATA[Rio Grande do Sul]]></state>
