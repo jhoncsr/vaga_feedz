@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <source>
-  <lastBuildDate>Fri, 11 Dec 2026 12:18:20 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 13:19:11 GMT</lastBuildDate>
   <publisherUrl>https://www.totvs.com/</publisherUrl>
   <publisher>TOTVS</publisher>
-  <expectedJobCount><![CDATA[4263]]></expectedJobCount>
+  <expectedJobCount><![CDATA[4261]]></expectedJobCount>
   <job>
     <partnerJobId><![CDATA[f65e9225-da86-4ef9-b0f0-0fb387125d35]]></partnerJobId>
     <partnerRequisitionId><![CDATA[f65e9225-da86-4ef9-b0f0-0fb387125d35]]></partnerRequisitionId>
@@ -1018,6 +1018,26 @@ Salário + Produtividade;</li></ul>]]></description>
     <companyId><![CDATA[228296]]></companyId>
     <city><![CDATA[Joinville]]></city>
     <state><![CDATA[Santa Catarina]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[8abe2ce1-63d6-478d-8afa-9ac2ef1cc89a]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[8abe2ce1-63d6-478d-8afa-9ac2ef1cc89a]]></partnerRequisitionId>
+    <company><![CDATA[TOTVS]]></company>
+    <title><![CDATA[[Cyber]  Especialista de Segurança da Informação | WAF]]></title>
+    <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um profissional hands-on, com sólida experiência em engenharia, administração e operação de soluções de Web Application Firewall (WAF), para atuar como referência técnica em SecOps NetSec.O profissional deverá possuir capacidade analítica para compreender o comportamento das aplicações, antecipar padrões de ataque e conduzir investigações de alta complexidade, contribuindo diretamente para a proteção dos ambientes e serviços.Será responsável pela sustentação e evolução dos controles de segurança, com autonomia para propor soluções, definir padrões operacionais e desenvolver automações.Atuará em colaboração com os times de SOC, Arquitetura de Segurança, Redes, Infraestrutura, DevOps, Desenvolvimento, fornecedores e clientes internos.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><br /><ul><li>Implementar, administrar e evoluir políticas de WAF, regras customizadas e configurações de proteção, assegurando disponibilidade, performance e resiliência das plataformas.</li><li>Conduzir o onboarding de aplicações, incluindo validação, análise de tráfego e tuning das políticas.</li><li>Avaliar solicitações de exceção, equilibrando riscos de segurança e impactos operacionais.</li><li>Gerenciar controles de Bot Management, proteção DDoS, rate limiting e segurança de APIs.</li><li>Conduzir PoCs (Proof of Concept) de novas tecnologias.</li><li>Investigar falsos positivos e falsos negativos, promovendo o refinamento contínuo das políticas de proteção.</li></ul><ul><li>Liderar investigações, contenção e mitigação de incidentes na camada de aplicação, correlacionando alertas de WAF com logs de aplicações, balanceadores, proxies e gateways.</li><li>Analisar tráfego HTTP/HTTPS para identificar anomalias, ataques automatizados e indicadores de comprometimento (IoCs).</li><li>Apoiar o SOC na triagem e priorização de eventos de segurança.</li><li>Elaborar relatórios técnicos contendo causa raiz, evidências e recomendações de melhoria.</li></ul><ul><li>Automatizar o provisionamento de políticas WAF, gestão de exceções, coleta de evidências e resposta a incidentes.</li><li>Integrar soluções WAF com plataformas SIEM, SOAR e ITSM.</li><li>Criar padrões técnicos, procedimentos operacionais e documentação de arquitetura.</li><li>Desenvolver dashboards e KPIs para monitoramento da eficácia dos controles.</li><li>Atuar em conjunto com os times de Arquitetura, Desenvolvimento, Infraestrutura e Cloud para mitigar falhas estruturais e acompanhar ameaças emergentes.</li><li>Executar planos de ação (RDMs), inclusive fora do horário comercial.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Experiência sólida em Segurança da Informação, com atuação prática na implementação, administração e sustentação de soluções WAF em ambientes de produção.</li><li>Conhecimento aprofundado de HTTP/HTTPS, incluindo métodos, headers, status codes, cookies, sessões, redirects e estrutura de requisições e respostas.</li><li>Domínio de segurança de aplicações Web e APIs, incluindo:<ul><li>OWASP Top 10;</li><li>OWASP API Security Top 10;</li><li>OWASP Core Rule Set;</li><li>SQL Injection (SQLi);</li><li>Cross-Site Scripting (XSS);</li><li>Cross-Site Request Forgery (CSRF);</li><li>Remote Code Execution (RCE);</li><li>Server-Side Request Forgery (SSRF);</li><li>Path Traversal;</li><li>Command Injection;</li><li>Session Hijacking.</li></ul></li><li>Conhecimento avançado de TCP/IP, DNS, TLS, certificados X.509, cifras, proxies reversos, balanceadores de carga, gateways de aplicação e SDN.</li><li>Experiência em análise de tráfego e troubleshooting utilizando tcpdump, Wireshark, MTR, ping, tcping, httping ou ferramentas equivalentes.</li><li>Experiência em investigação de incidentes, modelagem de ameaças, análise de vulnerabilidades de infraestrutura e aplicações, interpretação de logs e correlação de eventos em SIEM.</li><li>Conhecimento de arquitetura de sistemas operacionais Windows e Linux.</li><li>Conhecimento de ambientes Cloud multi-tenant, modelos SaaS, PaaS e IaaS e conceito de responsabilidade compartilhada.</li><li>Experiência com scripting utilizando Python, PowerShell ou Bash.</li><li>Conhecimento de APIs REST e integração de ferramentas de segurança.</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13394/cyber-especialista-de-seguranca-da-informacao-waf?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[228296]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
+    <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
@@ -5386,43 +5406,6 @@ completo</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Ótimo ambie
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[f149ac19-be0a-4e4c-abd6-575144b1b6f5]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[f149ac19-be0a-4e4c-abd6-575144b1b6f5]]></partnerRequisitionId>
-    <company><![CDATA[Metalúrgica Mor]]></company>
-    <title><![CDATA[Inspetor de Qualidade - 2º turno]]></title>
-    <posterEmail><![CDATA[julia.keller@mor.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br /><ul><li>Assegurar a correta
-inspeção, conforme especificações técnicas e testes de cada produto ou matéria
-prima</li><li>Contribuir com a
-conformidade dos requisitos da norma </li><li>Garantir o cumprimento das normas de segurança do
-trabalho, a organização e limpeza do setor</li><li>Inspecionar os produtos nacionais, importados e
-matéria prima de acordo com padrões estabelecidos, assim como Itens
-promocionais, peças intermediárias e produtos de terceiros</li><li>Realizar testes na linha de térmicos e isotérmicos </li><li>Retirar
-produto aleatoriamente da linha de produção</li><li>Realizar
-acompanhamento dos inspetores externos durante a programação das inspeções dos
-produtos prontos para exportação</li><li>Realizar
-as inspeções dos produtos prontos para venda das exportações já destinados nos
-Boxs, com ou sem acompanhamento dos inspetores externos</li><li>Lançar as
-inspeções realizadas </li><li>Retrabalhar
-os produtos se houver necessidade</li><li>Etiquetar
-matéria prima e viabilizar liberação para armazenagem</li><li>Abrir RNC
-quando aplicável</li><li>Auxiliar
-a chefia em demais tarefas do setor</li></ul><br /><br /><b>Responsabilidades e atribuições</b><br /><br />-<br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino
-fundamental completo</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Ótimo ambiente de trabalho</li><li>Assistência odontológica</li><li>Assistência médica</li><li>Refeitório próprio</li><li>Transporte de qualidade</li><li>Benefício assiduidade</li><li>Oportunidade de crescimento</li><li>PPR</li><li>Bônus efetivação </li><li>Bônus temporário</li><li>Unimed para efetivos</li><li>Descontos nos produtos Mor</li></ul><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasmor/486/inspetor-de-qualidade-2-turno?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[205062]]></companyId>
-    <city><![CDATA[Santa Cruz do Sul]]></city>
-    <state><![CDATA[Rio Grande do Sul]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[422a9d10-e50e-4ed5-9e2b-35e94678838c]]></partnerJobId>
     <partnerRequisitionId><![CDATA[422a9d10-e50e-4ed5-9e2b-35e94678838c]]></partnerRequisitionId>
     <company><![CDATA[Metalúrgica Mor]]></company>
@@ -9274,6 +9257,47 @@ variar de acordo com a função exercida.</i>]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/fribal/668/padeiro-imperatriz?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[24503298]]></companyId>
     <city><![CDATA[Imperatriz]]></city>
+    <state><![CDATA[Maranhão]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[bbe352a2-00d2-4f80-b1cb-958eb775d01b]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[bbe352a2-00d2-4f80-b1cb-958eb775d01b]]></partnerRequisitionId>
+    <company><![CDATA[Fribal - Especialistas em Carne]]></company>
+    <title><![CDATA[Auxiliar de Utilidades - Sala de Maquinas]]></title>
+    <posterEmail><![CDATA[grazielly.moreira@fribal.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Atua no apoio às operações dos sistemas de refrigeração e utilidades do
+frigorífico, contribuindo para o funcionamento contínuo e seguro dos
+equipamentos que garantem a conservação dos produtos.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Ajuda no controle de condensação;</li><li>Efetuar limpeza e organização da sala de máquinas e dos equipamentos;</li><li>Apoiar no controle e reposição de insumos utilizados nos sistemas (óleo, água, etc.);</li><li>Seguir rigorosamente as normas de segurança,</li><li>Colaborar com a equipe de manutenção e utilidades para garantir a eficiência operacional.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Médio Completo;</li><li>Manutenção preventiva e corretiva;</li><li>Normas de segurança;</li><li>Disponibilidade de horário;</li><li>Boa disposição para atividades operacionais;</li><li>Organização, responsabilidade e atenção;</li><li>Facilidade para trabalhar em equipe;</li><li>Comprometimento com as normas de segurança do trabalho.</li></ul><br /><br /><b>Benefícios</b><br /><br />colaboradores:
+
+<ul>
+ <li><b>Proteção
+     e Segurança Financeira: </b>Pensando no seu amanhã! Nosso seguro de
+     vida proporciona tranquilidade e segurança para você e seus entes queridos
+     em momentos desafiadores.<br />
+     <br />
+     </li>
+</ul>
+
+<ul>
+ <li><b>Clube
+     de Descontos:</b> Através de um programa de parceiras com
+     estabelecimentos e instituições diversas você terá acesso a descontos
+     exclusivos em produtos e serviços!<br />
+     <br />
+     <br />
+     </li>
+<li>         <b>Vale Refeição</b> (VR) </li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/fribal/803/auxiliar-de-utilidades-sala-de-maquinas?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[24503298]]></companyId>
+    <city><![CDATA[Santa Inês]]></city>
     <state><![CDATA[Maranhão]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
@@ -25430,26 +25454,6 @@ que podemos alcançar juntos!<br /><br /><b>Responsabilidades e atribuições</b
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[517f180a-acf8-467d-bbb9-0cfec50e9e35]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[517f180a-acf8-467d-bbb9-0cfec50e9e35]]></partnerRequisitionId>
-    <company><![CDATA[Ceneged]]></company>
-    <title><![CDATA[ELETRICISTA - PERNAMBUCO]]></title>
-    <posterEmail><![CDATA[ggcaruaru@ceneged.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Venha fazer parte da nossa equipe e fazer a diferença na área da elétrica! Estamos em busca de candidatos com habilidades técnicas e interesse em se desenvolver profissionalmente. Se você é proativo, dedicado e busca por desafios, essa é a sua oportunidade! Junte-se a nós e faça parte de um time que valoriza o trabalho em equipe e a busca por soluções inovadoras. Venha fazer parte do nosso time de eletricistas e crescer junto conosco!<br /><br /><b>Responsabilidades e atribuições</b><br /><br />Medição Anti-furto (MAF)<br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Médio completo;</li><li>NR10 Básico;</li><li>NR10 Sep;</li><li>NR35;</li><li>NR12;</li><li>Linhas e Redes;</li><li>Residir na cidade sinalizada;</li><li>CNH D.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Vale alimentação;</li><li>Plano de saúde;</li><li>Plano odontológico gratuito;</li><li>Seguro de vida;</li><li>Bulla Benefícios;</li><li>Vale Transporte.</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/cenegedvagas/760/eletricista-pernambuco?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[9250455]]></companyId>
-    <city><![CDATA[Caruaru]]></city>
-    <state><![CDATA[Pernambuco]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[55de9ed6-fe19-497c-9751-ee3d795bfa23]]></partnerJobId>
     <partnerRequisitionId><![CDATA[55de9ed6-fe19-497c-9751-ee3d795bfa23]]></partnerRequisitionId>
     <company><![CDATA[Ceneged]]></company>
@@ -26021,6 +26025,26 @@ inconsistências e serviços sem materiais </li></ul><br /><br /><b>Benefícios<
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/cenegedvagas/749/jovem-aprendiz?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[9250455]]></companyId>
     <city><![CDATA[Serra Talhada]]></city>
+    <state><![CDATA[Pernambuco]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[517f180a-acf8-467d-bbb9-0cfec50e9e35]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[517f180a-acf8-467d-bbb9-0cfec50e9e35]]></partnerRequisitionId>
+    <company><![CDATA[Ceneged]]></company>
+    <title><![CDATA[ELETRICISTA SERTANIA - PERNAMBUCO]]></title>
+    <posterEmail><![CDATA[ggcaruaru@ceneged.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Venha fazer parte da nossa equipe e fazer a diferença na área da elétrica! Estamos em busca de candidatos com habilidades técnicas e interesse em se desenvolver profissionalmente. Se você é proativo, dedicado e busca por desafios, essa é a sua oportunidade! Junte-se a nós e faça parte de um time que valoriza o trabalho em equipe e a busca por soluções inovadoras. Venha fazer parte do nosso time de eletricistas e crescer junto conosco!<br /><br /><b>Responsabilidades e atribuições</b><br /><br />Medição Anti-furto (MAF)<br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Médio completo;</li><li>NR10 Básico;</li><li>NR10 Sep;</li><li>NR35;</li><li>NR12;</li><li>Linhas e Redes;</li><li>Residir na cidade sinalizada;</li><li>CNH D.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Vale alimentação;</li><li>Plano de saúde;</li><li>Plano odontológico gratuito;</li><li>Seguro de vida;</li><li>Bulla Benefícios;</li><li>Vale Transporte.</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/cenegedvagas/760/eletricista-sertania-pernambuco?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[9250455]]></companyId>
+    <city><![CDATA[Sertânia]]></city>
     <state><![CDATA[Pernambuco]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
@@ -52735,26 +52759,6 @@ Conhecimentos
     <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[542e1fce-038b-45f9-b0ab-87e7d796a3b3]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[542e1fce-038b-45f9-b0ab-87e7d796a3b3]]></partnerRequisitionId>
-    <company><![CDATA[BRAM OFFSHORE]]></company>
-    <title><![CDATA[Analista de Contas a Pagar I]]></title>
-    <posterEmail><![CDATA[isadora.teixeira@chouest.com]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Responsável pelas rotinas de contas a pagar, incluindo conferência e lançamento de notas fiscais, controle de pagamentos, suporte às áreas financeira, fiscal e contábil, além do relacionamento com fornecedores.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar o fluxo de pagamentos e seus vencimentos (Provisionamento das notas);</li><li>Conferir e lançar as notas fiscais e impostos;</li><li>Prestar suporte a área fiscal, contábil e tesouraria nas demandas do financeiro; </li><li>Manter relacionamento com os fornecedores para negociações na área financeira;</li><li>Gerar informações consistentes para os indicadores da área.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Superior Completo em Administração, Ciências Contábeis ou áreas Correlatas;</li><li>Conhecimento básico em  pacote Office, principalmente Word, Excel e Powerpoint;</li><li>Inglês Avançado.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Plano de Saúde e Odontológico, extensivo aos dependentes;<br /><br /></li><li>Vale Alimentação/ Refeição;<br /><br /></li><li>Vale Transporte;<br /><br /></li><li>Plataforma de cursos online para todos os colaboradores;<br /><br /></li><li>Plataforma para apoiar no cuidado a saúde mental;<br /><br /></li><li>Previdência Privada;<br /><br /></li><li>Benefício de Academias e Plataforma de Incentivo a rotina saudável.</li></ul><br /><br /><br /><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bramoffshore/475/analista-de-contas-a-pagar-i?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[5672510]]></companyId>
-    <city><![CDATA[Rio de Janeiro]]></city>
-    <state><![CDATA[Rio de Janeiro]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[3b894a94-08c4-4f97-9c7a-12896bba9ae2]]></partnerJobId>
     <partnerRequisitionId><![CDATA[3b894a94-08c4-4f97-9c7a-12896bba9ae2]]></partnerRequisitionId>
     <company><![CDATA[BRAM OFFSHORE]]></company>
@@ -52885,13 +52889,13 @@ Contribuições, PER/DCOMP)</b> <br /> - Conhecimentos contábeis avançados <br
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[78bdaa99-060d-4064-a134-88736aaba4ef]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[78bdaa99-060d-4064-a134-88736aaba4ef]]></partnerRequisitionId>
+    <partnerJobId><![CDATA[861234dd-78c9-4bf9-9c20-1e56e1bba6ca]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[861234dd-78c9-4bf9-9c20-1e56e1bba6ca]]></partnerRequisitionId>
     <company><![CDATA[BRAM OFFSHORE]]></company>
-    <title><![CDATA[Marinheiro de Máquinas (MNM)]]></title>
+    <title><![CDATA[Operador de Equipamentos Offshore]]></title>
     <posterEmail><![CDATA[mauricio.almeida@chouest.com]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br /><b>Você está em busca de um desafio setor offshore? </b><br /><br /><br />O Marinheiro de Máquinas (MNM) fará a operação de manutenção e vigilância dos sistemas de máquinas e equipamentos da embarcação. <br /><br /><br /><br /><b>Local da vaga</b>: Offshore.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Responsável por vigiar funções desempenhadas na praça de máquinas ou no convés, bem como a manutenção dos níveis de óleo de todos os equipamentos localizados na praça de máquinas e no convés; </li><li>Limpar o equipamento, maquinário e áreas de trabalho que são controlados pelo Oficial de Maquinas de Serviço de quarto; </li><li>Auxiliar o Chefe de Máquinas ou outros engenheiros quando realizando manutenção ou reparos no equipamento, além de realizar qualquer exercício ordenado pelo Oficial de Maquinas de serviço de quarto.; </li><li>Conforme instruções do Chefe de Máquinas ou SubChefe de Máquinas, fornecer uma manutenção geral para os motores da embarcação e peças mecânicas, incluindo lubrificação das diferentes partes do motor, garantindo que tudo está funcionando em ordem e sem problemas, e verificar os níveis de óleo em máquinas onde for apropriado; </li><li>Encarregado por instruções do Chefe de Máquinas ou SubChefe de Máquinas, de algumas funções extras, como medições das diversas máquinas da embarcação.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Mínimo 3 anos de experiência na função;</li><li>Ensino Médio Completo;</li><li>Certificado de Competência III/5;</li><li>CIR válida;</li><li>EBCP;</li><li>TBS-1 válido.</li></ul><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Plano de Saúde Bradesco - Acomodação Quarto (coparticipação de 20% para consulta e exames simples)</li><li>Dental Bradesco - (com opção de Upgrade)</li><li>Pluxee Alimentação</li><li>Seguro de Vida</li><li>Previdência Privada com Match de 5% da empresa</li><li>Ajuda Locomoção</li><li>Plataforma de cursos online para todos os colaboradores;</li><li>Plataforma para apoiar no cuidado a saúde mental;</li><li>Benefício de Academias e Plataforma de Incentivo a rotina saudável.</li></ul><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bramoffshore/504/marinheiro-de-maquinas-mnm?applicationSource=0]]></applyUrl>
+    <description><![CDATA[<b>Descrição</b><br /><br /><b>Você está em busca de um desafio setor offshore? Temos uma oportunidade empolgante para você! </b><br /><br /><br />Estamos em um busca de um <b>Operador de Equipamentos Offshore</b> para integrar a nossa equipe de mar!<br /><b><br /></b><br /><b>Local da vaga:</b> Offshore.<br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Operar guinchos, ajustar comandos e colocar a máquina em movimento;</li><li>Operar o Guincho Subsea, atuando nas manobras de inboard/outboard das cargas que são lançadas durante as operações;</li><li>Inspecionar todos os equipamentos de elevação;</li><li>Certificar que a carga levantada esteja livre de obstruções, balanceado e devidamente seguro com identificação e fixada;</li><li>Manter os equipamentos de guincho, A-frames, içamento e movimentação sob a direção do responsável da base;</li><li>Realizar inspeções nos guinchos, A-frames e outros equipamentos de elevação a fim de identificar falhas e se estão em boas condições;</li><li>Dar suporte a manutenção preventiva dos equipamentos;</li><li>Auxiliar nas atividades de movimentação de carga;</li><li>Informar ao chefe de máquinas sobre quaisquer defeitos e necessidades de substituição.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Buscamos um profissional com fortes habilidades de organização e total domínio técnico em sua área de conhecimento;</li><li>Experiência comprovada em operações com guincho;</li><li>Técnico em elétrica, eletrônica, controle e automação, ou afins;</li><li>CBSP Válido;</li><li>Curso de Operador de Guindaste - Nível I</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Plano de Saúde Bradesco - Acomodação Quarto (coparticipação de 20% para consulta e exames simples)</li><li>Dental Bradesco - (com opção de Upgrade)</li><li>Vale Alimentação</li><li>Seguro de Vida</li><li>Previdência Privada com Match de 5% da empresa</li><li>Ajuda Locomoção</li><li>Plataforma de cursos online para todos os colaboradores;</li><li>Plataforma para apoiar no cuidado a saúde mental;</li><li>Benefício de Academias e Plataforma de Incentivo a rotina saudável.</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bramoffshore/536/operador-de-equipamentos-offshore?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[5672510]]></companyId>
     <city><![CDATA[Rio de Janeiro]]></city>
     <state><![CDATA[Rio de Janeiro]]></state>
@@ -52914,26 +52918,6 @@ Contribuições, PER/DCOMP)</b> <br /> - Conhecimentos contábeis avançados <br
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bramoffshore/498/radio-operador?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[5672510]]></companyId>
     <city><![CDATA[Rio de Janeiro]]></city>
-    <state><![CDATA[Rio de Janeiro]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[4d30ddeb-bac7-4faa-a79f-a9da089804a8]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[4d30ddeb-bac7-4faa-a79f-a9da089804a8]]></partnerRequisitionId>
-    <company><![CDATA[BRAM OFFSHORE]]></company>
-    <title><![CDATA[Auxiliar de Almoxarifado]]></title>
-    <posterEmail><![CDATA[isadora.teixeira@chouest.com]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de um profissional organizado e comprometido para integrar nosso time e apoiar as rotinas do almoxarifado, contribuindo diretamente para a eficiência das nossas operações.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Organizar o ambiente de trabalho e o estoque de materiais</li><li>Enviar e receber materiais nacionais e importados; organizar mercadorias, cargas e embalagens, com o auxílio do Almoxarife</li><li>Cadastrar os produtos no sistema</li><li>Apoiar na organização dos materiais dos escaninhos das embarcações conforme a programação das trocas de turma</li><li>Manter os escaninhos das embarcações atualizados conforme as emissões de packings lists de entrada e saída</li><li>Organizar e arrumar o almoxarifado, catalogando materiais, cuidando da segurança dos itens e mantendo as etiquetas de identificação</li><li>Executar outras tarefas de mesma natureza e complexidade, a critério de seu superior</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Médio Completo</li><li>Conhecimento técnico em Logística e Movimentação de Materiais</li><li>Conhecimento em pacote Office, principalmente Word, Excel e Powerpoint</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Plano de Saúde e Odontológico, extensivo aos dependentes</li></ul><br /><br /><ul><li>Vale Alimentação/ Refeição</li></ul><br /><br /><ul><li>Vale Transporte</li></ul><br /><br /><ul><li>Plataforma de cursos online para todos os colaboradores</li></ul><br /><br /><ul><li>Plataforma para apoiar no cuidado a saúde mental</li></ul><br /><br /><ul><li>Previdência Privada</li></ul><br /><br /><ul><li>Benefício de Academias e Plataforma de Incentivo a rotina saudável</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bramoffshore/469/auxiliar-de-almoxarifado?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[5672510]]></companyId>
-    <city><![CDATA[São Gonçalo]]></city>
     <state><![CDATA[Rio de Janeiro]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
@@ -61273,46 +61257,6 @@ de riscos e da qualidade dos serviços prestados.<br /><br /><br /><b>Requisitos
 de riscos e da qualidade dos serviços prestados.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />OAB Ativa; Experiência sólida em auditoria jurídica, controle de qualidade, gestão de processos ou áreas correlatas;<br />Conhecimento avançado em contencioso cível, previdenciário ou áreas correlatas;<br />Domínio de indicadores de desempenho, gestão de riscos e controles internos;<br />Conhecimento em indicadores de desempenho (KPIs), gestão de processos e análise de riscos;<br />Capacidade analítica, atenção aos detalhes, organização e visão crítica para identificação de oportunidades de melhoria contínua.<br /><br /><br /><br /><b>Benefícios</b><br /><br />Plano Médico 95% subsidiado e sem coparticipação;<br />Plano Odontológico;<br />Totalpass e/ou Wellhub (Gympass);<br />Day off;<br />Seguro de Vida;<br />Convênio com SESC;<br />Descontos nas principais universidades de SP e escolas de idiomas;<br />Benefícios de saúde e bem estar;<br />Nota de aniversário de contrato;<br />Descanso remunerado (após 1 ano de contrato).]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagascaiquecastro/62/advogado-a-auditoria-juridica?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[78695091]]></companyId>
-    <city><![CDATA[São Paulo]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[bf67f37e-05ba-4be8-8192-3881ba8da68d]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[bf67f37e-05ba-4be8-8192-3881ba8da68d]]></partnerRequisitionId>
-    <company><![CDATA[MC2 LIVE MARKETING]]></company>
-    <title><![CDATA[PRODUTOR SÊNIOR - LIVE MARKETING]]></title>
-    <posterEmail><![CDATA[vanessa.vieira@mc2.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />VAGA PJ - Segunda à quinta-feira: Presencial | Sextas-Feira: Home-Office<b> (Modalidade Inegociável).</b><br /><br /><br />Planejar, coordenar e executar projetos de Live Marketing de alta complexidade, garantindo excelência operacional desde o atendimento inicial até a entrega final. Atuar em todas as etapas do processo, incluindo atendimento, acompanhamento de pós-evento, assegurando qualidade, prazos e alinhamento com as necessidades do cliente.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><li><strong>Gestão de Projetos:</strong></li>Atuar como responsável operacional em projetos de Live Marketing, cuidando de todas as etapas — do planejamento à execução — garantindo prazos, qualidade e alinhamento com o cliente.<br /><ul><li><strong>Atendimento ao Cliente:</strong></li></ul>Realizar contato direto com clientes desde o briefing até o pós-evento, conduzindo reuniões, alinhamentos e follow-ups.<br /><ul><li><strong>Planejamento de Produção:</strong></li></ul>Elaborar cronogramas, organizar orçamentos, estruturar planos de ação, controlar KPIs de entrega e acompanhar cada fase do projeto.<br /><ul><li><strong>Execução em Campo:</strong></li></ul>Atuar presencialmente em todas as etapas operacionais, coordenando montagem, execução e desmontagem, com foco na solução rápida de demandas e imprevistos.<br /><ul><li><strong>Pós-Evento:</strong></li></ul>Elaborar relatórios de entrega, apoiar processos de avaliação pós-evento e consolidar aprendizados para melhorias futuras.<br /><ul><li><strong>Gestão de Fornecedores:</strong></li></ul>Pesquisar, negociar e contratar fornecedores nacionais, assegurando qualidade, cumprimento de prazos e custos dentro do planejado.<br /><ul><li><strong>Controle Orçamentário:</strong></li></ul>Garantir a execução do projeto dentro do budget, analisando desvios e propondo otimizações quando necessário.<br /><br /><b>Requisitos e qualificações</b><br /><br /><li>Formação superior completa (preferencialmente em Comunicação, Marketing, Produção de Eventos, Publicidade ou áreas correlatas).</li><li>Experiência mínima de 5 anos em produção de eventos ou Live Marketing, com histórico comprovado em diferentes formatos de projetos.</li><li>Conhecimento avançado em logística de eventos, produção técnica, gestão orçamentária e gestão de fornecedores nacionais.</li><br /><br /><b>Benefícios</b><br /><br />Vantagens:  <br /><br /><br /><ul><li>13ª nota</li><li>Descanso remunerado - Férias</li><li>Ajuda de custo R$ 600,00 - Cartão Flash</li><li>Total pass</li><li>Day- off</li><li>Incentivo de resultado - PLR</li><li>Rendimento por performance - Bônus</li></ul><br /><br /><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/mc2vagas/21/produtor-senior-live-marketing?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[5400796]]></companyId>
-    <city><![CDATA[São Paulo]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[73d98b78-3ef2-45d9-a9fa-40733d71f44e]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[73d98b78-3ef2-45d9-a9fa-40733d71f44e]]></partnerRequisitionId>
-    <company><![CDATA[MC2 LIVE MARKETING]]></company>
-    <title><![CDATA[PRODUTOR SÊNIOR - NOVOS NEGÓCIOS]]></title>
-    <posterEmail><![CDATA[vanessa.vieira@mc2.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Atuar de forma estratégica na área de Produção, apoiando a agência na <b>elaboração de propostas competitivas em concorrências</b>. Responsável por garantir a viabilidade técnica, operacional e financeira dos projetos em fase de prospecção, conectando criação, planejamento e atendimento.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Analisar briefings e identificar necessidades de produção para propostas.<br /></li><li>Converter conceitos criativos em <b>planos técnicos e orçamentos exequíveis</b>.<br /></li><li>Realizar <b>cotações, negociações e homologação de fornecedores</b> para projetos em concorrência.<br /></li><li>Apoiar o time de new business e atendimento na <b>formatação de apresentações e defesas</b>.<br /></li><li>Elaborar <b>cronogramas preliminares, layouts e especificações técnicas</b> de produção.<br /></li><li>Pesquisar e propor <b>novos formatos, materiais e soluções inovadoras</b> que diferenciem os projetos da agência.<br /></li><li>Garantir organização e atualização das informações técnicas em todas as fases da concorrência.<br /></li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><li><b>Formação:</b> Superior completo em Produção de Eventos, Comunicação, Marketing, Publicidade ou áreas correlatas.<br /></li><li><b>Experiência:</b> Atuação em produção de eventos/live marketing; experiência em concorrências será diferencial.<br /></li><li><b>Conhecimentos Técnicos:</b><br /></li><ul><li>Orçamentação, logística e operação de eventos.<br /></li><li>Pacote Office/Google Workspace (com foco em Excel/Sheets).<br /></li><li>Ferramentas de apresentação (PowerPoint, Keynote, Canva).<br /></li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>13ª nota</li><li>Descanso remunerado - Férias</li><li>Ajuda de custo R$ 600,00 - Cartão Flash</li><li>Total pass</li><li>Day- off</li><li>Incentivo de resultado - PLR</li><li>Rendimento por performance - Metas</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/mc2vagas/20/produtor-senior-novos-negocios?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[5400796]]></companyId>
     <city><![CDATA[São Paulo]]></city>
     <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
@@ -70864,34 +70808,6 @@ sempre limpos e bem expostos nas gôndolas do cliente, dentre outras.<br /><br /
     <posterEmail><![CDATA[jadson.maia@donizete.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Se você é apaixonado por construir relacionamentos, promover soluções e conquistar resultados, temos uma oportunidade incrível para você! Imagine fazer parte de uma equipe dinâmica, onde a sua habilidade de conectar-se com pessoas e entender suas necessidades será valorizada e transformada em grandes conquistas. Aqui, você poderá desenvolver sua carreira em um ambiente desafiador e inspirador, cercado(a) por profissionais motivados e dispostos a compartilhar conhecimento. Se está em busca de um espaço onde seu talento e dedicação serão reconhecidos e recompensados, não perca a chance de se juntar a nós. Venha trazer sua energia e criatividade para uma jornada onde suas contribuições farão a diferença. Estamos ansiosos para conhecer sua história e como você pode ser parte do nosso sucesso!<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><br /><ul><li>Realizar atendimento presencial e remoto aos clientes, por telefone, WhatsApp e showroom;</li><li>Prospectar clientes e identificar oportunidades de vendas;</li><li>Apresentar produtos, elaborar orçamentos e negociar condições comerciais;</li><li>Efetuar vendas, registrar pedidos e acompanhar entregas;</li><li>Gerenciar carteira de clientes, buscando fidelização e novas oportunidades;</li><li>Realizar pós-venda e prestar suporte aos clientes;</li><li>Acompanhar metas e indicadores comerciais;</li><li>Manter cadastros e informações comerciais atualizados;</li><li>Atuar em conjunto com os setores de logística, financeiro e estoque.</li></ul><br /><br /><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><br /><ul><li>Ensino médio completo;</li><li>Conhecimento no Pacote Office;</li><li>Familiaridade com os sistemas Máxima e Sales Chat será considerada um diferencial.</li></ul><br /><br /><br /><br /><br /><b>Benefícios</b><br /><br />Vale Alimentação;<br />Vale Transporte; ( por adesão)<br />Plano de saúde; ( por adesão)<br />Plano odontológico; ( por adesão)<br />WellHub (Gympass); ( por adesão) <br />Convênio com faculdades.<br /><br /><br />]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/donizetevagas/217/consultor-de-vendas-internas?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[22184004]]></companyId>
-    <city><![CDATA[Itaitinga]]></city>
-    <state><![CDATA[Ceará]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <highEnd>
-          <amount><![CDATA[1739.08]]></amount>
-          <currencyCode>BRL</currencyCode>
-        </highEnd>
-        <lowEnd>
-          <amount><![CDATA[1739.08]]></amount>
-          <currencyCode>BRL</currencyCode>
-        </lowEnd>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[ad440100-6b88-49f2-9510-fc101171ec04]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[ad440100-6b88-49f2-9510-fc101171ec04]]></partnerRequisitionId>
-    <company><![CDATA[DONIZETE DISTRIBUIDORA S/A]]></company>
-    <title><![CDATA[AUXILIAR DE SERVIÇOS GERAIS - NOITE]]></title>
-    <posterEmail><![CDATA[milene.silva@donizete.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Você está pronto(a) para dar o próximo passo na sua carreira e embarcar em uma jornada cheia de oportunidades e aprendizado? Estamos em busca de profissionais dinâmicos e dedicados, que queiram fazer parte de uma equipe colaborativa e inovadora. Aqui, o trabalho é valorizado e o desenvolvimento pessoal é incentivado, permitindo que cada um traga suas habilidades e ideias únicas. Junte-se a nós em um ambiente onde o comprometimento e a proatividade são recompensados, e onde você poderá impactar positivamente o dia a dia da operação. Se você está disposto(a) a enfrentar desafios e crescer em um setor em constante evolução, queremos conhecer você! Esta é a sua chance de se destacar em uma companhia que preza pelo talento e pelo potencial humano. Venha fazer a diferença conosco!<br /><br /><b>Responsabilidades e atribuições</b><br /><br />Realizar os serviços gerais;<br />Atividades relacionadas a zeladoria no galpão logístico;<br />Manusear produtos de limpeza e garantir organização do local. <br /><br /><br /><b>Requisitos e qualificações</b><br /><br />Ensino fundamental ou médio.<br /><br /><b>Benefícios</b><br /><br />Vale Alimentação;<br />Vale Transporte;<br />Adicional Noturno;<br />Plano de saúde (por adesão);<br />Plano odontológico (por adesão);<br />Convênio com faculdades;<br />WellHub (Gympass);<br /><br /><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/donizetevagas/215/auxiliar-de-servicos-gerais-noite?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[22184004]]></companyId>
     <city><![CDATA[Itaitinga]]></city>
     <state><![CDATA[Ceará]]></state>
@@ -97214,7 +97130,7 @@ Domínio do Pacote Office, especialmente Excel.</li></ul><br /><br /><b>Benefíc
     <company><![CDATA[Grupo Vênus]]></company>
     <title><![CDATA[PROMOTOR(A) DE CAPTAÇÃO]]></title>
     <posterEmail><![CDATA[andreia.menezes@grupovenusrv.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Apoiar no desenvolvimento da franquia na captação de novos revendedores, impulsionando o aumento da base de Revendedores ativos.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar a prospecção de novos Revendedores, por meio de visitas e também por redes sociais e canais de comunicação utilizados pela franquia;</li><li>Controlar as intenções de revenda, registrando os contatos realizados e contatos pendentes;</li><li>Garantir o preenchimento das fichas para cadastro, garantindo as inscrições de novos revendedores, seja no espaço do revendedor ou por outros meios de comunicação;</li><li>Apoiar no contato com novos revendedores, garantindo que realizem o primeiro pedido e continuem em contato com o supervisor responsável;</li><li>Realizar os treinamentos pertinentes à função, através das plataformas de ensino e momentos disponíveis para este fim.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo;</li><li>Conhecimento básico em Pacote Office (Word, Excel e PowerPoint);</li><li>Disponibilidade para viagens e flexibilidade de horários;</li><li>Possuir CNH válida e veículo próprio;</li><li>Boa comunicação verbal e escrita;</li><li>Habilidade de negociação e persuasão;</li><li>Proatividade, dinamismo e foco em resultados;</li><li>Organização e capacidade de planejamento de rotinas externas.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Day off no Aniversário;</li><li>Presente de Aniversário;</li><li>Plano Odontológico;</li><li>Plano de Saúde;</li><li>Seguro de vida;</li><li>Caju + ( Conexa Saúde, Psicologia Viva e Wellhub);</li><li>Desconto exclusivo em produtos O Boticário;</li><li>Vale Transporte.</li></ul>]]></description>
+    <description><![CDATA[<b>Descrição</b><br /><br />Apoiar no desenvolvimento da franquia na captação de novos revendedores, impulsionando o aumento da base de Revendedores ativos.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar a prospecção de novos Revendedores, por meio de visitas e também por redes sociais e canais de comunicação utilizados pela franquia;</li><li>Controlar as intenções de revenda, registrando os contatos realizados e contatos pendentes;</li><li>Garantir o preenchimento das fichas para cadastro, garantindo as inscrições de novos revendedores, seja no espaço do revendedor ou por outros meios de comunicação;</li><li>Apoiar no contato com novos revendedores, garantindo que realizem o primeiro pedido e continuem em contato com o supervisor responsável;</li><li>Realizar os treinamentos pertinentes à função, através das plataformas de ensino e momentos disponíveis para este fim.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo;</li><li>Conhecimento básico em Pacote Office (Word, Excel e PowerPoint);</li><li>Disponibilidade para viagens e flexibilidade de horários;</li><li>Possuir CNH válida e veículo próprio;</li><li>Boa comunicação verbal e escrita;</li><li>Habilidade de negociação e persuasão;</li><li>Proatividade, dinamismo e foco em resultados;</li><li>Organização e capacidade de planejamento de rotinas externas.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Vale Alimentação;</li><li>Day off no Aniversário;</li><li>Presente de Aniversário;</li><li>Plano Odontológico;</li><li>Plano de Saúde;</li><li>Seguro de vida;</li><li>Caju + ( Conexa Saúde, Psicologia Viva e Wellhub);</li><li>Desconto exclusivo em produtos O Boticário;</li><li>Vale Transporte.</li></ul>]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/portaldecarreirasgrupovenus/87/promotor-a-de-captacao?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[90872087]]></companyId>
     <city><![CDATA[Rio Verde]]></city>
@@ -111263,6 +111179,30 @@ superior imediato.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[56492ce6-323e-4126-b902-07c5cc03904a]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[56492ce6-323e-4126-b902-07c5cc03904a]]></partnerRequisitionId>
+    <company><![CDATA[PAM PLÁSTICOS PÁGINA DE CARREIRA]]></company>
+    <title><![CDATA[Trocador de Moldes - Injeção Plástica]]></title>
+    <posterEmail><![CDATA[fernanda.teixeira@pamplasticos.ind.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Se você busca uma nova oportunidade para impulsionar sua carreira em um ambiente dinâmico e colaborativo, temos uma proposta especialmente pensada para você. Estamos em busca de profissionais apaixonados e comprometidos, prontos para contribuir para o crescimento de uma equipe que valoriza o talento e a dedicação. Aqui, você encontrará um espaço para desenvolver suas habilidades técnicas, ao mesmo tempo em que se integra a um time que prioriza a inovação e a excelência. <br /><br />Venha fazer parte de um projeto sólido, onde sua atuação será reconhecida e valorizada. Se você está preparado para desafios e deseja contribuir significativamente para o nosso sucesso, não perca essa chance de se unir a nós. Estamos ansiosos para conhecer mais sobre seu potencial e como ele pode se alinhar aos nossos objetivos. <br /><br /><br /><b>Junte-se a nós e faça a diferença!</b><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Efetuar a troca de moldes em máquinas injetoras, garantindo a segurança e a eficiência das operações;</li><li>Auxiliar nas atividades de setup e nos ajustes necessários para o início da produção;</li><li>Operar ponte rolante para movimentação, montagem e desmontagem de moldes, conforme as normas de segurança;</li><li>Contribuir para a redução dos tempos de setup e a melhoria da produtividade;</li><li>Zelar pela organização, limpeza e conservação dos moldes, equipamentos e ferramentas de trabalho;</li><li>Cumprir os procedimentos operacionais e os padrões de qualidade e segurança estabelecidos pela empresa.</li></ul><br /><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino médio completo;</li><li>Experiência comprovada de, no mínimo, 1 ano na função de Trocador de Moldes;</li><li>Experiência com máquinas injetoras de plástico;</li><li>Habilidade na operação de ponte rolante;</li><li>Conhecimento em matérias-primas plásticas (polímeros).</li></ul><br /><br /><br />Vaga destinada também a PCD.<br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Plano de saúde</li><li>Plano odontológico</li><li>Refeição na empresa</li><li>Transporte fretado (Rota)</li><li>Cesta básica</li><li>Seguro de vida</li><li>Totalpass</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/trabalheconoscopamplasticos/7/trocador-de-moldes-injecao-plastica?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[24925406]]></companyId>
+    <city><![CDATA[Manaus]]></city>
+    <state><![CDATA[Amazonas]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <highEnd>
+          <amount><![CDATA[2703.80]]></amount>
+          <currencyCode>BRL</currencyCode>
+        </highEnd>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[4b7008ad-12a7-43e9-ae70-c06a0e70456b]]></partnerJobId>
     <partnerRequisitionId><![CDATA[4b7008ad-12a7-43e9-ae70-c06a0e70456b]]></partnerRequisitionId>
     <company><![CDATA[PAM PLÁSTICOS PÁGINA DE CARREIRA]]></company>
@@ -113383,6 +113323,26 @@ função correlata <br />• Vivência com prospecção ativa, especialmente col
     <companyId><![CDATA[54295074]]></companyId>
     <city><![CDATA[Natal]]></city>
     <state><![CDATA[Rio Grande do Norte]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[551262d5-b807-4683-b787-8da69295b114]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[551262d5-b807-4683-b787-8da69295b114]]></partnerRequisitionId>
+    <company><![CDATA[Grupo Pulsa]]></company>
+    <title><![CDATA[Biomédico (a)]]></title>
+    <posterEmail><![CDATA[rh@pulsa-rs.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />O Grupo Pulsa está contratando Biomédico (a)! Venha fazer parte de um time que é essencial para a vida.Somos o maior Grupo de Hemoterapia da América Latina e estamos prontos para ir além!No Grupo Pulsa, somos um só time que pulsa o mesmo propósito: entregar segurança de ponta a ponta, acolher com humanidade e gerar resultados que realmente transformam vidas. Aqui, cada colaborador tem um papel fundamental na nossa missão e queremos pessoas que compartilhem desse mesmo ritmo.Se você é comprometido, busca evolução contínua e quer fazer parte de uma organização que carrega a responsabilidade de ser essencial para a vida, seu lugar pode ser aqui.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Coleta de Sangue: Realizar a coleta de amostras de sangue de doadores voluntários ou pacientes, seguindo os procedimentos padrão e garantindo a segurança e conforto do doador/paciente.</li><li>Processamento de Amostras: Executar o processamento de amostras de sangue, incluindo centrifugação, separação de componentes sanguíneos (plasma, plaquetas, hemácias), e preparação para análises laboratoriais ou armazenamento.</li><li>Análise Laboratorial: Realizar análises laboratoriais em amostras de sangue, utilizando equipamentos especializados e técnicas específicas para identificar características hematológicas, bioquímicas e imunológicas.</li><li>Controle de Qualidade: Monitorar e garantir a qualidade dos procedimentos e análises realizadas no banco de sangue, seguindo os padrões regulatórios e de boas práticas laboratoriais.</li><li>Armazenamento e Distribuição: Gerenciar o armazenamento adequado de componentes sanguíneos, seguindo os protocolos de segurança e conservação, e realizar a distribuição de unidades sanguíneas conforme as solicitações médicas.</li><li>Gestão de Documentação: Manter registros precisos e atualizados de todas as atividades realizadas no banco de sangue, incluindo dados de doadores, resultados de testes, e movimentação de unidades sanguínea</li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Graduação em Biomedicina;</li><li>Experiência na área de hematologia, imunologia ou análises clínicas.</li><li>Possuir registro ativo no Conselho Regional de Biomedicina (CRBM).</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Assistência médica</li><li>Assistência odontológica</li><li>Convênios e descontos comerciais</li><li>Seguro de vida</li><li>Vale alimentação/refeição</li><li>Vale-transporte</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/grupopulsacarreiras/56/biomedico-a?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[54295074]]></companyId>
+    <city><![CDATA[Caxias do Sul]]></city>
+    <state><![CDATA[Rio Grande do Sul]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
