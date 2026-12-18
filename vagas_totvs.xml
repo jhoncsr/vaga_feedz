@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <source>
-  <lastBuildDate>Fri, 18 Dec 2026 18:16:54 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 20:14:53 GMT</lastBuildDate>
   <publisherUrl>https://www.totvs.com/</publisherUrl>
   <publisher>TOTVS</publisher>
-  <expectedJobCount><![CDATA[4380]]></expectedJobCount>
+  <expectedJobCount><![CDATA[4384]]></expectedJobCount>
   <job>
     <partnerJobId><![CDATA[f65e9225-da86-4ef9-b0f0-0fb387125d35]]></partnerJobId>
     <partnerRequisitionId><![CDATA[f65e9225-da86-4ef9-b0f0-0fb387125d35]]></partnerRequisitionId>
@@ -1398,26 +1398,6 @@ Salário + Produtividade;</li></ul>]]></description>
     <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[959975bd-b85b-48f6-968b-650dfd6f280d]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[959975bd-b85b-48f6-968b-650dfd6f280d]]></partnerRequisitionId>
-    <company><![CDATA[TOTVS]]></company>
-    <title><![CDATA[[Dados] Especialista  em Engenharia de Dados e IA | Plataforma de Dados]]></title>
-    <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Você fará parte da área de Inteligência de Dados e IA (IDeIA), responsável pelas plataformas de dados utilizadas pelos times de produto da TOTVS.<br /><br /><br />Todos os dias, terabytes de dados de ERP passam por essas plataformas e sustentam projetos de dezenas de times internos. Do agronegócio ao varejo, da construção à saúde, esses dados apoiam a operação e a tomada de decisão de milhares de empresas brasileiras.<br /><br /><br />Nesta posição, você atuará em parceria com os times que desenvolvem nossos produtos, ajudando a transformar necessidades de negócio em soluções de dados seguras, eficientes e escaláveis. Suas responsabilidades incluirão o desenho técnico das soluções, a revisão de arquiteturas, o apoio na resolução de questões técnicas e a identificação de oportunidades de evolução das plataformas.<br /><br /><br />A atuação é principalmente consultiva. Os times de produtos internos conduzem a implementação, enquanto você orienta as decisões arquiteturais, compartilha boas práticas e contribui para ampliar o uso de dados e IA nas soluções TOTVS.<br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Conduzir o onboarding de novos times nas plataformas de dados;</li><li>Elaborar desenhos técnicos em conjunto com os times e revisar a arquitetura dos projetos;</li><li>Orientar engenheiros na resolução de dúvidas por chat, chamados e videochamadas;</li><li>Acompanhar soluções, considerando custo, desempenho, confiabilidade e experiência de uso;</li><li>Criar automações e agentes de apoio que ampliem a autonomia dos usuários das plataformas;</li><li>Disseminar boas práticas de arquitetura, engenharia de dados e uso responsável de IA;</li><li>Propor evoluções e melhorias para as plataformas com base nos aprendizados da operação;</li><li>Construir e sustentar pipelines de dados batch e streaming em produção;</li><li>Atuar com orquestração de cargas, tratamento de falhas, monitoramento e rastreabilidade;</li><li>Integrar dados por meio de APIs e sistemas de mensageria, considerando a consistência dos dados;</li><li>Definir estratégias de cargas completas e incrementais;</li><li>Apoiar a definição da camada de consumo considerando volume, latência e custo;</li><li>Disponibilizar dados por APIs REST, MCP ou ferramentas de BI;</li><li>Atuar na gestão e otimização de custos em nuvem, incluindo análise de billing e utilização de recursos;</li><li>Apoiar a aplicação de boas práticas de segurança, autenticação, autorização e controle de acesso;</li><li>Atuar com segurança e isolamento de dados entre clientes em ambientes multi-tenant.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Experiência com serviços de nuvem para ingestão, processamento e consumo de dados;</li><li>Experiência com modelagem dimensional e arquiteturas de dados em camadas;</li><li>Conhecimento de data warehouses, bancos de dados de baixa latência e mecanismos de cache;</li><li>Experiência com pipelines batch e streaming em produção;</li><li>Conhecimento de APIs REST, sistemas de mensageria e integração de dados;</li><li>Conhecimento de autenticação, autorização e controle de acesso;</li><li>Capacidade para analisar diferentes cenários e orientar decisões arquiteturais;</li><li>Capacidade para discutir arquitetura com engenheiros e sustentar recomendações técnicas;</li><li>Comunicação escrita clara, estruturada e adequada a diferentes públicos;</li><li>Autonomia para investigar problemas e propor soluções;</li><li>Pensamento crítico para identificar oportunidades de automação e aprimorar a experiência de uso;</li><li>Inglês para leitura e compreensão de documentação técnica;</li><li>Conhecimentos em GCP, especialmente BigQuery, Cloud Storage, Cloud Run, Cloud SQL, AlloyDB, Pub/Sub e Dataflow;</li><li>Conhecimentos em SQL, Python e JavaScript (Node.js);</li><li>Conhecimentos em APIs REST, MCP e DuckDB;</li><li>Conhecimentos em Looker Studio ou ferramentas de BI e visualização;</li><li>Conhecimentos em Jenkins e GitHub Actions;</li><li>Conhecimentos em Terraform e Git;</li><li>Conhecimentos em Jira e Zendesk;</li><li>Conhecimentos ou experiência com Gemini e OpenAI (Codex).</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/12079/dados-especialista-em-engenharia-de-dados-e-ia-plataforma-de-dados?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[228296]]></companyId>
-    <city><![CDATA[São Paulo]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[a12f8526-581c-4a70-ab3b-12373ae9bfa9]]></partnerJobId>
     <partnerRequisitionId><![CDATA[a12f8526-581c-4a70-ab3b-12373ae9bfa9]]></partnerRequisitionId>
     <company><![CDATA[TOTVS]]></company>
@@ -2588,6 +2568,26 @@ Você vai trabalhar ao lado de profissionais experientes, com contato direto com
     <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[90f89f76-a7c1-4191-b831-d569036cdb01]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[90f89f76-a7c1-4191-b831-d569036cdb01]]></partnerRequisitionId>
+    <company><![CDATA[TOTVS]]></company>
+    <title><![CDATA[[Tech] Analista Sênior de Engenharia de IA | TOTVS Smart Harness - IA Coder]]></title>
+    <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Impulsionar a produtividade dos times de desenvolvimento de software dos segmentos de Supermercados, Hospitalidade, Moda e Agro, por meio da implantação e evolução de soluções de Engenharia de Software baseadas em Inteligência Artificial.<br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />O QUE VOCÊ VAI FAZER:<br /><ul><li>Implantar a solução de Harness Corporativo e kits reutilizáveis nos segmentos;</li><li>Expandir os contextos do Harness junto às Engenharias Locais dos segmentos;</li><li>Disseminar conhecimentos e boas práticas em desenvolvimento agêntico;</li><li>Apoiar projetos que envolvam a utilização de agentes autônomos;</li><li>Contribuir com as decisões de arquitetura e a evolução técnica dos serviços do Harness.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><b>O QUE ESPERAMOS DE VOCÊ:</b><b><br /></b><ul><li>Ensino superior completo em Tecnologia ou áreas correlatas;</li><li>Experiência com desenvolvimento de software Backend;</li><li>Conhecimento em arquitetura de software, APIs HTTP, Git, containers e testes automatizados;</li><li>Experiência prática com desenvolvimento assistido por IA, agentes ou coding agents;</li><li>Conhecimento em LLMs, prompt engineering, tool calling, MCP, RAG, embeddings e integração com modelos de linguagem;</li><li>Capacidade de analisar códigos, investigar comportamentos complexos e realizar troubleshooting de integrações distribuídas;</li><li>Conhecimento em segurança, observabilidade e confiabilidade de serviços Backend.</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13410/tech-analista-senior-de-engenharia-de-ia-totvs-smart-harness-ia-coder?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[228296]]></companyId>
+    <city><![CDATA[Ribeirão Preto]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[f6e754c1-4456-402d-b7b2-5a96000d5182]]></partnerJobId>
     <partnerRequisitionId><![CDATA[f6e754c1-4456-402d-b7b2-5a96000d5182]]></partnerRequisitionId>
     <company><![CDATA[TOTVS]]></company>
@@ -2677,6 +2677,26 @@ Você vai trabalhar ao lado de profissionais experientes, com contato direto com
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13423/vendas-gerente-de-contas-pleno-farmer-manufatura?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[228296]]></companyId>
     <city><![CDATA[São Carlos]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[17f83425-1570-4f33-9a6d-61f6919233b5]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[17f83425-1570-4f33-9a6d-61f6919233b5]]></partnerRequisitionId>
+    <company><![CDATA[TOTVS]]></company>
+    <title><![CDATA[[Suporte] Analista de Suporte Junior | Linx]]></title>
+    <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Garantir a satisfação e o sucesso dos clientes por meio de um atendimento ágil, empático e resolutivo, solucionando dúvidas, incidentes e apoiando nas configurações do sistema para assegurar a continuidade operacional dos usuários.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />Atender clientes via chat, telefone e sistema de tickets; diagnosticar e resolver dúvidas, falhas e configurações do sistema; registrar os atendimentos na ferramenta de chamados e escalonar casos complexos quando necessário.<br /><br /><b>Requisitos e qualificações</b><br /><br />Experiência com atendimento ao cliente, suporte técnico ou Service Desk, Conhecimento básico em Windows, navegadores e ferramentas Office, Noções de sistemas, internet, redes e banco de dados, Boa comunicação verbal e escrita e senso de responsabilidade e comprometimento.<br /><br /><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13442/suporte-analista-de-suporte-junior-linx?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[228296]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
     <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
@@ -2877,26 +2897,6 @@ cliente, focando no ROI e no valor de negócio da plataforma RM;</li><li><b>Atua
     <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Venha fazer parte da maior empresa de tecnologia do Brasil como Assistente Administrativo Financeiro.<br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />O QUE VOCÊ VAI FAZER:<br /><ul><li>Notas Fiscais para Pagamentos dos fornecedores (análise, lançamento e acompanhamento);</li><li>Análise e conferência de contratos de TI;</li><li>Atendimento e abertura de tickets via Pipefy - interface com diversas áreas de negócio;</li><li>Garantir as corretas alocações de custos e despesas conforme a estrutura de resultados por responsabilidade, atendendo às regras contábeis da companhia por meio da execução de atividades com interface da contabilidade (reclassificações, provisões e diferimentos);</li><li>Tombamento de pagamentos de adquiridas Totvs (mudança de CNPJs, análise dos contratos existentes, mudança de forma de pagamento ao fornecedor);</li><li>Atendimento a diversas áreas de negócio da cia.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><b>O QUE ESPERAMOS DE VOCÊ:</b><b><br /></b><ul><li>Formação completa em Administração de Empresas, Economia, Ciências Contábeis ou em áreas correlatas;</li><li>Boa comunicação, comprometimento, pró atividade;</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13359/financeiro-assistente-em-contabil-fiscal-corporativo-afirmativa-para-pessoa-com-deficiencia?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[228296]]></companyId>
-    <city><![CDATA[São Paulo]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[75d6b31e-bc0e-4a59-aeb0-75b07b32716f]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[75d6b31e-bc0e-4a59-aeb0-75b07b32716f]]></partnerRequisitionId>
-    <company><![CDATA[TOTVS]]></company>
-    <title><![CDATA[[Vendas] Gerente de Contas Pleno - Cross | RD Station]]></title>
-    <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Atuar como executivo(a) de vendas estratégico(a)  na expansão do ecossistema RD Station em São Paulo, combinando gestão e ampliação de carteira (Cross-sell e Upsell) com prospecção de novos clientes (New Names). Sua missão é diagnosticar a maturidade digital e os gargalos de aquisição/conversão de empresas de diferentes segmentos (atuação Cross), conectando as soluções de Marketing, Vendas e Atendimento conversacional da RD Station aos resultados de receita dos clientes.<br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Expansão de Base (Cross-sell /Upsell): Mapear oportunidades dentro da carteira ativa da TOTVS em SP, identificando clientes que ainda não utilizam (ou subutilizam) o portfólio RD Station para acelerar suas máquinas de vendas;</li><li>Prospecção de Novos Negócios (New Names): Conduzir ações estruturadas de prospecção ativa (outbound) e conversão de leads para abertura de novos logos no mercado paulista;</li><li>Venda Consultiva &amp; Diagnóstico de Funil: Entender a jornada comercial e de marketing do cliente (geração de leads, nutrição, CRM e atendimento), apresentando o ROI e o impacto financeiro das soluções RD Station;</li><li>Atuação Cross-Segmento: Transitar com agilidade entre empresas de diferentes verticais (Serviços, Indústria, Educação, B2B, Varejo), adaptando o discurso de valor às dores específicas de cada operação;</li><li>Gestão de Pipeline e Forecast: Manter disciplina rigorosa na atualização do CRM, garantindo previsibilidade de fechamento e cobertura saudável do funil comercial;</li><li>Sinergia com Ecossistema TOTVS: Atuar em parceria com os Executivos de Conta (ESNs) de ERP/Backoffice, Pré-Vendas e Customer Success para construir propostas integradas e maximizar a retenção e o ticket médio da carteira.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Superior Completo; </li><li><b><i>Conhecimento e vivência do RD Station;</i></b></li><li>Vivência com vendas complexas e consultivas B2B de software de tecnologia e ERP;</li><li>Conhecer os setores de uma empresa e ter conhecimento de negócio: Financeiro, RH, Contábil, Fiscal, Estoque e Backoffice; </li><li>Habilidade de negociação, comunicação e gestão de relacionamento com decisores;</li><li>Organização, proatividade, resiliência e orientação a resultados;</li><li>Alta autonomia, disciplina e senso de responsabilidade para gerenciar carteira, pipeline e agenda;</li><li><b>Disponibilidade para viagens e atuação em modelo híbrido.</b></li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Remuneração variável com potencial de ganho atrativa;</li><li>Universidade em Rede TOTVS, uma universidade Corporativa com conteúdos e certificações gratuitos para cada colaborador(a);</li><li>Programa +Saudáveis, que cuida de cada colaborador(a) com assessoria e ações voltadas para o bem estar em corpo, mente e finanças pessoais;</li><li>Programa +Vantagens, a maior rede de descontos da América Latina, exclusivos para colaboradores;</li><li>Programa + Cuidado, programa de apoio pessoal para colaboradores e familiares, com orientações em diversas especialidades como: psicologia, serviço social, pet consultoria...</li><li>Einstein Conecta, benefício de orientação médica online pelos médicos do Hospital Israelita Albert Einstein, totalmente gratuito;</li><li>Plano de saúde e odontológico;</li><li>Vale refeição e alimentação;</li><li>Vale transporte e fretados em algumas estações do metrô;</li><li>Licença maternidade e paternidade estendida;</li><li>Espaço de lactário;</li><li>Bicicletário;</li><li>Vestiário;</li><li>Seguro de vida;</li><li>Auxílio creche;</li><li>Previdência privada;</li><li>Escritório que estimula a criatividade e produtividade com ambientes para lanches, salas de jogos, mesas de bilhar e poltronas para relaxar;</li><li>Wellhub.</li></ul><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13360/vendas-gerente-de-contas-pleno-cross-rd-station?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[228296]]></companyId>
     <city><![CDATA[São Paulo]]></city>
     <state><![CDATA[São Paulo]]></state>
@@ -3123,10 +3123,10 @@ eventuais problemas</li></ul><br /><br /><b>Requisitos e qualificações</b><br 
     <partnerJobId><![CDATA[db0ce6ae-62c9-4c46-99c2-1757be2adbd2]]></partnerJobId>
     <partnerRequisitionId><![CDATA[db0ce6ae-62c9-4c46-99c2-1757be2adbd2]]></partnerRequisitionId>
     <company><![CDATA[TOTVS]]></company>
-    <title><![CDATA[[Vendas] Gerente de Contas Pleno - RH]]></title>
+    <title><![CDATA[[Vendas] Gerente de Contas Sênior - Farmer | Produto RH]]></title>
     <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Atuar na geração, desenvolvimento e fechamento de novos negócios (New Name e expansão) em soluções de software B2B, conduzindo vendas consultivas de ciclo completo, com foco em metas de receita recorrente, implantação e rentabilidade, garantindo previsibilidade de pipeline e crescimento sustentável da carteira.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><li><b>Venda Especialista Compartilhada:</b> Atuar em sinergia com o executivo da conta (<i>Account Planner</i>), conduzindo a jornada de vendas verticalizada em RH do nível N1 até as demonstrações técnicas de N2.</li><li>Mapear proativamente as contas ativas da empresa para identificar oportunidades de venda cruzada, realizar o contato direto com as <i>personas</i> decisoras do RH e gerar novos negócios.</li><li> Mapear necessidades e apresentar soluções cobrindo todo o ciclo do RH, desde o operacional/transacional ao tático (da admissão ao desligamento, folha, ponto e eSocial).</li><li><b>Relacionamento Executivo C-Level:</b> Conectar-se com diretores, gerentes e tomadores de decisão de Recursos Humanos, articulando os desafios do cliente com o portfólio de soluções de tecnologia.</li><li>Vivência consistente voltado aos processos de Recursos Humanos (do transacional ao tático).</li><li><b>Vendas B2B de Tecnologia:</b> Histórico consolidado em vendas consultivas de soluções de software, SaaS ou ERP voltados para a área de RH.</li><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Superior Completo; </li><li><b><i>Conhecimento e vivência no segmento (de acordo com o segmento da vaga)</i></b>; </li><li>Vivência com vendas complexas e consultivas B2B de software de tecnologia e ERP;</li><li>Conhecer os setores de uma empresa e ter conhecimento de negócio: Financeiro, RH, Contábil, Fiscal, Estoque e Backoffice; </li><li>Habilidade de negociação, comunicação e gestão de relacionamento com decisores;</li><li>Organização, proatividade, resiliência e orientação a resultados;</li><li>Alta autonomia, disciplina e senso de responsabilidade para gerenciar carteira, pipeline e agenda;</li><li><b>Disponibilidade para viagens e atuação em modelo híbrido.</b></li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Remuneração variável com potencial de ganho atrativa;</li><li>Universidade em Rede TOTVS, uma universidade Corporativa com conteúdos e certificações gratuitos para cada colaborador(a);</li><li>Programa +Saudáveis, que cuida de cada colaborador(a) com assessoria e ações voltadas para o bem estar em corpo, mente e finanças pessoais;</li><li>Programa +Vantagens, a maior rede de descontos da América Latina, exclusivos para colaboradores;</li><li>Programa + Cuidado, programa de apoio pessoal para colaboradores e familiares, com orientações em diversas especialidades como: psicologia, serviço social, pet consultoria...</li><li>Einstein Conecta, benefício de orientação médica online pelos médicos do Hospital Israelita Albert Einstein, totalmente gratuito;</li><li>Plano de saúde e odontológico;</li><li>Vale refeição e alimentação;</li><li>Vale transporte e fretados em algumas estações do metrô;</li><li>Licença maternidade e paternidade estendida;</li><li>Espaço de lactário;</li><li>Bicicletário;</li><li>Vestiário;</li><li>Seguro de vida;</li><li>Auxílio creche;</li><li>Previdência privada;</li><li>Escritório que estimula a criatividade e produtividade com ambientes para lanches, salas de jogos, mesas de bilhar e poltronas para relaxar;</li><li>Wellhub.</li></ul><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/12353/vendas-gerente-de-contas-pleno-rh?applicationSource=0]]></applyUrl>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/12353/vendas-gerente-de-contas-senior-farmer-produto-rh?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[228296]]></companyId>
     <city><![CDATA[São Paulo]]></city>
     <state><![CDATA[São Paulo]]></state>
@@ -3854,6 +3854,26 @@ percepção de valor pelo cliente/prospect sobre os produtos e serviços TOTVS.<
     <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[c1410828-ec6e-4daf-b827-8baaf8641962]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[c1410828-ec6e-4daf-b827-8baaf8641962]]></partnerRequisitionId>
+    <company><![CDATA[TOTVS]]></company>
+    <title><![CDATA[[Tech] Engenharia de Software Fullstack Sênior - Node Js/React | TI]]></title>
+    <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de profissionais para desenvolver e sustentar funcionalidades de software e também de sua interface, que agreguem valor ao produto, garantindo a satisfação do cliente dentro do segmento de atuação.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Desenvolver soluções técnicas de média e alta complexidade, com baixo nível de supervisão e pouco apoio, através do desenvolvimento de requisitos de softwares utilizando-se das tecnologias front-end e back-end envolvidas no projeto;</li><li>Conhecer a fundo a arquitetura front-end e back-end do software e ser capaz de atuar nela através da análise de seus componentes, organização e funcionalidades;</li><li>Criar testes de alta complexidade, sejam estes manuais ou automatizados, que cubram o comportamento desejado dos componentes técnicos desenvolvidos utilizando os requisitos e ferramentas de testes;</li><li>Documentar as etapas de desenvolvimento realizando o registro do desenvolvimento nas ferramentas de versionamento e documentação;</li><li>Orientar e trabalhar com o time de desenvolvimento para encontrar soluções de negócio, arquitetura e desenho através da comunicação e trocas de conhecimento;</li><li>Manter a qualidade do software verificando os processos, ferramentas e boas práticas disponíveis para o produto e tecnologia utilizados;</li><li>Orientar desenvolvedores de menor senioridade apoiando suas dúvidas, disseminando seu conhecimento, desenhando e arquitetando soluções ou indicando documentação de apoio;</li><li>Detalhar requisitos de média e alta complexidade através do contato com clientes e áreas envolvidas no projeto/atendimento.</li><li>Cria framework se necessário para o desenvolvimento de suas soluções.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><b>Formação:</b> Superior completo em tecnologia e afins<br /><br /><b>Conhecimentos técnico:</b><br /><ul><li>Linguagem de programação para back-end (Node.js e TypeScript) – nível avançado;</li><li>Linguagem de programação para front-end (React) – nível avançado;</li><li>Fundamentos em frameworks de back-end (exemplo: NestJS, Spring, Express, Rails, outros) – nível avançado;</li><li>Fundamento em testes unitários - nível avançado;</li><li>Banco de Dados (Relacional e NoSql)– nível avançado;</li><li>Métodos ágeis de desenvolvimento de software – desejável nível intermediário;</li><li>Arquitetura de Software (exemplo: cliente-servidor, web, outros)</li><li>Experiência com segurança de aplicações e autenticação (OAuth2, JWT).</li><li>Mentorar desenvolvedores Júnior e Pleno, além de influenciar decisões de negócio através da tecnologia;</li><li>Vivência em projetos com filas</li><li>Conhecimento em Serverless</li><li>Conhecimento em AWS</li><li>Vivência com uso de IA para geração de códigos</li></ul><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Universidade em Rede TOTVS, uma universidade Corporativa com conteúdos e certificações gratuitos para cada pessoa colaboradora;</li><li>Programa +Saudáveis, que cuida de cada TOTVER com assessoria e ações voltadas para o bem estar em corpo, mente e finanças pessoais;</li><li>Programa +Vantagens, a maior rede de descontos da América Latina, exclusivos para nossas pessoas colaboradoras;</li><li>Programa + Cuidado, programa de apoio pessoal para pessoas colaboradoras e familiares, com orientações em diversas especialidades como: psicologia, serviço social, pet consultoria...</li><li>Einstein Conecta, benefício de orientação médica online pelos médicos do Hospital Israelita Albert Einstein, totalmente gratuito;</li><li>Plano de saúde e odontológico;</li><li>Vale refeição e / ou alimentação;</li><li>Vale transporte e fretados em algumas estações do metrô;</li><li>Licença maternidade e paternidade estendida;</li><li>Espaço de lactário;</li><li>Bicicletário;</li><li>Vestiário;</li><li>Seguro de vida;</li><li>Auxílio creche;</li><li>Previdência privada;</li><li>Escritório que estimula a criatividade e produtividade com ambientes para lanches, salas de jogos, mesas de bilhar e poltronas para relaxar;</li><li>Gympass.</li></ul><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/10945/tech-engenharia-de-software-fullstack-senior-node-js-react-ti?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[228296]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[309baf4d-8706-4d19-bc1d-a15f13f2fdba]]></partnerJobId>
     <partnerRequisitionId><![CDATA[309baf4d-8706-4d19-bc1d-a15f13f2fdba]]></partnerRequisitionId>
     <company><![CDATA[TOTVS]]></company>
@@ -4193,26 +4213,6 @@ a gestão de riscos.</li></ul><br /><br /><b>Requisitos e qualificações</b><br
     <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[f99e56fa-96d1-4bcb-9efc-2521b853e2e8]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[f99e56fa-96d1-4bcb-9efc-2521b853e2e8]]></partnerRequisitionId>
-    <company><![CDATA[TOTVS]]></company>
-    <title><![CDATA[[Dados] Especialista  em Engenharia de Dados e IA | Plataforma de Dados]]></title>
-    <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Você fará parte da área de Inteligência de Dados e IA (IDeIA), responsável pelas plataformas de dados utilizadas pelos times de produto da TOTVS.<br /><br /><br />Todos os dias, terabytes de dados de ERP passam por essas plataformas e sustentam projetos de dezenas de times internos. Do agronegócio ao varejo, da construção à saúde, esses dados apoiam a operação e a tomada de decisão de milhares de empresas brasileiras.<br /><br /><br />Nesta posição, você atuará em parceria com os times que desenvolvem nossos produtos, ajudando a transformar necessidades de negócio em soluções de dados seguras, eficientes e escaláveis. Suas responsabilidades incluirão o desenho técnico das soluções, a revisão de arquiteturas, o apoio na resolução de questões técnicas e a identificação de oportunidades de evolução das plataformas.<br /><br /><br />A atuação é principalmente consultiva. Os times de produtos internos conduzem a implementação, enquanto você orienta as decisões arquiteturais, compartilha boas práticas e contribui para ampliar o uso de dados e IA nas soluções TOTVS.<br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Conduzir o onboarding de novos times nas plataformas de dados;</li><li>Elaborar desenhos técnicos em conjunto com os times e revisar a arquitetura dos projetos;</li><li>Orientar engenheiros na resolução de dúvidas por chat, chamados e videochamadas;</li><li>Acompanhar soluções, considerando custo, desempenho, confiabilidade e experiência de uso;</li><li>Criar automações e agentes de apoio que ampliem a autonomia dos usuários das plataformas;</li><li>Disseminar boas práticas de arquitetura, engenharia de dados e uso responsável de IA;</li><li>Propor evoluções e melhorias para as plataformas com base nos aprendizados da operação;</li><li>Construir e sustentar pipelines de dados batch e streaming em produção;</li><li>Atuar com orquestração de cargas, tratamento de falhas, monitoramento e rastreabilidade;</li><li>Integrar dados por meio de APIs e sistemas de mensageria, considerando a consistência dos dados;</li><li>Definir estratégias de cargas completas e incrementais;</li><li>Apoiar a definição da camada de consumo considerando volume, latência e custo;</li><li>Disponibilizar dados por APIs REST, MCP ou ferramentas de BI;</li><li>Atuar na gestão e otimização de custos em nuvem, incluindo análise de billing e utilização de recursos;</li><li>Apoiar a aplicação de boas práticas de segurança, autenticação, autorização e controle de acesso;</li><li>Atuar com segurança e isolamento de dados entre clientes em ambientes multi-tenant;</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li><b>Experiência com serviços de nuvem para ingestão, processamento e consumo de dados;</b></li><li><b>Experiência com modelagem dimensional e arquiteturas de dados em camadas;</b></li><li><b>Conhecimento de data warehouses, bancos de dados de baixa latência e mecanismos de cache;</b></li><li><b>Experiência com pipelines batch e streaming em produção;</b></li><li><b>Conhecimento de APIs REST, sistemas de mensageria e integração de dados;</b></li><li><b>Conhecimento de autenticação, autorização e controle de acesso;</b></li><li><b>Capacidade para analisar diferentes cenários e orientar decisões arquiteturais;</b></li><li><b>Capacidade para discutir arquitetura com engenheiros e sustentar recomendações técnicas;</b></li><li><b>Comunicação escrita clara, estruturada e adequada a diferentes públicos;</b></li><li><b>Autonomia para investigar problemas e propor soluções;</b></li><li><b>Pensamento crítico para identificar oportunidades de automação e aprimorar a experiência de uso;</b></li><li><b>Inglês para leitura e compreensão de documentação técnica;</b></li><li><b>Conhecimentos em GCP, especialmente BigQuery, Cloud Storage, Cloud Run, Cloud SQL, AlloyDB, Pub/Sub e Dataflow;</b></li><li><b>Conhecimentos em SQL, Python e JavaScript (Node.js);</b></li><li><b>Conhecimentos em APIs REST, MCP e DuckDB;</b></li><li><b>Conhecimentos em Looker Studio ou ferramentas de BI e visualização;</b></li><li><b>Conhecimentos em Jenkins e GitHub Actions;</b></li><li><b>Conhecimentos em Terraform e Git;</b></li><li><b>Conhecimentos em Jira e Zendesk;</b></li><li><b>Conhecimentos ou experiência com Gemini e OpenAI (Codex).</b></li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/12083/dados-especialista-em-engenharia-de-dados-e-ia-plataforma-de-dados?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[228296]]></companyId>
-    <city><![CDATA[São Paulo]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[4944b532-ab53-4ce3-9037-fce76b38d43d]]></partnerJobId>
     <partnerRequisitionId><![CDATA[4944b532-ab53-4ce3-9037-fce76b38d43d]]></partnerRequisitionId>
     <company><![CDATA[TOTVS]]></company>
@@ -4318,26 +4318,6 @@ gerenciais;</li><li>Realizar a gestão de processos operacionais para aplicaçã
 na Unidade de sua responsabilidade, assim como, a gestão de pessoas.</li></ul><br /><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><b>O QUE ESPERAMOS DE VOCÊ:</b><b><br /></b><ul><li>Formação superior completa e desejável pós graduação;</li><li>Domínio nos processos de Gestão de Pessoas (admissão,
 avaliação de performance, treinamentos e outros);</li><li>Conhecimento em modelos de remuneração;</li><li>Conhecimento em Legislação Trabalhista,</li><li>Sólida vivência como Business Partner (consultoria interna).</li></ul><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Universidade em Rede TOTVS, uma universidade Corporativa com conteúdos e certificações gratuitos para cada pessoa colaboradora;</li><li>Programa +Saudáveis, que cuida de cada TOTVER com assessoria e ações voltadas para o bem estar em corpo, mente e finanças pessoais;</li><li>Programa +Vantagens, a maior rede de descontos da América Latina, exclusivos para nossas pessoas colaboradoras;</li><li>Programa + Cuidado, programa de apoio pessoal para pessoas colaboradoras e familiares, com orientações em diversas especialidades como: psicologia, serviço social, pet consultoria...</li><li>Einstein Conecta, benefício de orientação médica online pelos médicos do Hospital Israelita Albert Einstein, totalmente gratuito;</li><li>Plano de saúde e odontológico;</li><li>Vale refeição e / ou alimentação;</li><li>Vale transporte e fretados em algumas estações do metrô;</li><li>Licença maternidade e paternidade estendida;</li><li>Espaço de lactário;</li><li>Bicicletário;</li><li>Vestiário;</li><li>Seguro de vida;</li><li>Auxílio creche;</li><li>Previdência privada;</li><li>Escritório que estimula a criatividade e produtividade com ambientes para lanches, salas de jogos, mesas de bilhar e poltronas para relaxar;</li><li>Gympass.</li></ul><br />]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/12424/gente-especialista-em-business-partner-hrbp-corporativo?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[228296]]></companyId>
-    <city><![CDATA[São Paulo]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[638cdb18-b872-4810-9cfe-b2b9b12e171a]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[638cdb18-b872-4810-9cfe-b2b9b12e171a]]></partnerRequisitionId>
-    <company><![CDATA[TOTVS]]></company>
-    <title><![CDATA[[Dados] Especialista em Engenharia de Dados e IA | Plataforma de Dados]]></title>
-    <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Você fará parte da área de Inteligência de Dados e IA (IDeIA), responsável pelas plataformas de dados utilizadas pelos times de produto da TOTVS.<br /><br /><br />Todos os dias, terabytes de dados de ERP passam por essas plataformas e sustentam projetos de dezenas de times internos. Do agronegócio ao varejo, da construção à saúde, esses dados apoiam a operação e a tomada de decisão de milhares de empresas brasileiras.<br /><br /><br />Nesta posição, você atuará em parceria com os times que desenvolvem nossos produtos, ajudando a transformar necessidades de negócio em soluções de dados seguras, eficientes e escaláveis. Suas responsabilidades incluirão o desenho técnico das soluções, a revisão de arquiteturas, o apoio na resolução de questões técnicas e a identificação de oportunidades de evolução das plataformas.<br /><br /><br />A atuação é principalmente consultiva. Os times de produtos internos conduzem a implementação, enquanto você orienta as decisões arquiteturais, compartilha boas práticas e contribui para ampliar o uso de dados e IA nas soluções TOTVS.<br /><br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Conduzir o onboarding de novos times nas plataformas de dados;</li><li>Elaborar desenhos técnicos em conjunto com os times e revisar a arquitetura dos projetos;</li><li>Orientar engenheiros na resolução de dúvidas por chat, chamados e videochamadas;</li><li>Acompanhar soluções, considerando custo, desempenho, confiabilidade e experiência de uso;</li><li>Criar automações e agentes de apoio que ampliem a autonomia dos usuários das plataformas;</li><li>Disseminar boas práticas de arquitetura, engenharia de dados e uso responsável de IA;</li><li>Propor evoluções e melhorias para as plataformas com base nos aprendizados da operação;</li><li>Construir e sustentar pipelines de dados batch e streaming em produção;</li><li>Atuar com orquestração de cargas, tratamento de falhas, monitoramento e rastreabilidade;</li><li>Integrar dados por meio de APIs e sistemas de mensageria, considerando a consistência dos dados;</li><li>Definir estratégias de cargas completas e incrementais;</li><li>Apoiar a definição da camada de consumo considerando volume, latência e custo;</li><li>Disponibilizar dados por APIs REST, MCP ou ferramentas de BI;</li><li>Atuar na gestão e otimização de custos em nuvem, incluindo análise de billing e utilização de recursos;</li><li>Apoiar a aplicação de boas práticas de segurança, autenticação, autorização e controle de acesso;</li><li>Atuar com segurança e isolamento de dados entre clientes em ambientes multi-tenant;</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li><b>Experiência com serviços de nuvem para ingestão, processamento e consumo de dados;</b></li><li><b>Experiência com modelagem dimensional e arquiteturas de dados em camadas;</b></li><li><b>Conhecimento de data warehouses, bancos de dados de baixa latência e mecanismos de cache;</b></li><li><b>Experiência com pipelines batch e streaming em produção;</b></li><li><b>Conhecimento de APIs REST, sistemas de mensageria e integração de dados;</b></li><li><b>Conhecimento de autenticação, autorização e controle de acesso;</b></li><li><b>Capacidade para analisar diferentes cenários e orientar decisões arquiteturais;</b></li><li><b>Capacidade para discutir arquitetura com engenheiros e sustentar recomendações técnicas;</b></li><li><b>Comunicação escrita clara, estruturada e adequada a diferentes públicos;</b></li><li><b>Autonomia para investigar problemas e propor soluções;</b></li><li><b>Pensamento crítico para identificar oportunidades de automação e aprimorar a experiência de uso;</b></li><li><b>Inglês para leitura e compreensão de documentação técnica;</b></li><li><b>Conhecimentos em GCP, especialmente BigQuery, Cloud Storage, Cloud Run, Cloud SQL, AlloyDB, Pub/Sub e Dataflow;</b></li><li><b>Conhecimentos em SQL, Python e JavaScript (Node.js);</b></li><li><b>Conhecimentos em APIs REST, MCP e DuckDB;</b></li><li><b>Conhecimentos em Looker Studio ou ferramentas de BI e visualização;</b></li><li><b>Conhecimentos em Jenkins e GitHub Actions;</b></li><li><b>Conhecimentos em Terraform e Git;</b></li><li><b>Conhecimentos em Jira e Zendesk;</b></li><li><b>Conhecimentos ou experiência com Gemini e OpenAI (Codex).</b></li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Universidade em Rede TOTVS, uma universidade Corporativa com conteúdos e certificações gratuitos para cada pessoa colaboradora;</li><li>Programa +Saudáveis, que cuida de cada TOTVER com assessoria e ações voltadas para o bem estar em corpo, mente e finanças pessoais;</li><li>Programa +Vantagens, a maior rede de descontos da América Latina, exclusivos para nossas pessoas colaboradoras;</li><li>Programa + Cuidado, programa de apoio pessoal para pessoas colaboradoras e familiares, com orientações em diversas especialidades como: psicologia, serviço social, pet consultoria...</li><li>Einstein Conecta, benefício de orientação médica online pelos médicos do Hospital Israelita Albert Einstein, totalmente gratuito;</li><li>Plano de saúde e odontológico;</li><li>Vale refeição e / ou alimentação;</li><li>Vale transporte e fretados em algumas estações do metrô;</li><li>Licença maternidade e paternidade estendida;</li><li>Espaço de lactário;</li><li>Bicicletário;</li><li>Vestiário;</li><li>Seguro de vida;</li><li>Auxílio creche;</li><li>Previdência privada;</li><li>Escritório que estimula a criatividade e produtividade com ambientes para lanches, salas de jogos, mesas de bilhar e poltronas para relaxar;</li><li>Gympass.</li></ul><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/11861/dados-especialista-em-engenharia-de-dados-e-ia-plataforma-de-dados?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[228296]]></companyId>
     <city><![CDATA[São Paulo]]></city>
     <state><![CDATA[São Paulo]]></state>
@@ -7703,6 +7683,26 @@ engajamento cotidiano;<br />- Dia da Fruta Ship;<br />- Wellhub (Gympass);<br />
       </salary>
     </salaries>
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[e729f670-311e-4502-8a71-4c5434b3a63b]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[e729f670-311e-4502-8a71-4c5434b3a63b]]></partnerRequisitionId>
+    <company><![CDATA[Fast Movn]]></company>
+    <title><![CDATA[Analista de Back Office Comercial]]></title>
+    <posterEmail><![CDATA[nicole.ramia@hiperstream.com]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />A FAST MOVN está em busca de um(a) Analista de Back Office Comercial para atuar de forma estratégica no suporte à gestão comercial, transformando dados em informações relevantes para a tomada de decisão.<br />Essa pessoa será responsável por acompanhar resultados, analisar indicadores, elaborar relatórios gerenciais, identificar desvios e contribuir para o planejamento e a eficiência dos processos comerciais.<br />Buscamos um perfil analítico, organizado e com facilidade para trabalhar com dados, sistemas e ferramentas tecnológicas, que consiga conectar informações, acompanhar a performance da área e apoiar a Diretoria na definição de estratégias e planos de ação.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Acompanhar indicadores e resultados da área comercial.</li><li>Elaborar relatórios gerenciais e apresentações para a Diretoria.</li><li>Analisar dados, identificar desvios e propor melhorias nos processos comerciais.</li><li>Acompanhar metas, performance e produtividade da equipe comercial.</li><li>Apoiar o planejamento e o controle das atividades comerciais.</li><li>Monitorar oportunidades de negócio e acompanhar o funil de vendas.</li><li>Acompanhar a previsibilidade de faturamento de novos negócios e da carteira de clientes.</li><li>Organizar e gerenciar informações comerciais.</li><li>Apoiar a condução de reuniões e o acompanhamento de planos de ação.</li><li>Atuar na interface entre as áreas, garantindo o fluxo de informações.</li><li>Contribuir para a melhoria e otimização dos processos comerciais.</li><li>Utilizar sistemas e ferramentas tecnológicas para análise, acompanhamento e gestão das informações.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Formação acadêmica obrigatória.</li><li>Experiência sólida com processos, rotinas e metodologias da área comercial.</li><li>Experiência com inteligência comercial, análise de indicadores e elaboração de relatórios gerenciais.</li><li>Conhecimento avançado em Excel, Word e PowerPoint.</li><li>Conhecimento em CRM e ERP.</li><li>Conhecimento em Power BI e análise de dados.</li><li>Familiaridade com Inteligência Artificial aplicada às rotinas de trabalho.</li><li>Conhecimentos em Marketing.</li></ul><br /><br /><b>Benefícios</b><br /><br /><br /><br /><ul><li>Bônus anual</li><li>Va/Vr- cartão de beneficio Ifood</li><li>Assistência médica: Bradesco Saúde</li><li>Assistência odontológica: Bradesco Saúde</li><li>Seguro de vida</li><li>Auxílio home office - cartão de beneficio Ifood</li><li>Auxílio creche</li><li>Auxílio filhos excepcionais</li><li>WellHub + plataforma Avus</li><li>Day off</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/fastmovnsuacarreira/97/analista-de-back-office-comercial?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[6610021]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
   </job>
   <job>
     <partnerJobId><![CDATA[d5c944bf-e6a2-42c0-a04f-6e40dd71f2eb]]></partnerJobId>
@@ -11938,6 +11938,33 @@ visão analítica e interlocução executiva<br /><br /><b>Benefícios</b><br />
     <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[84808d3d-1224-43ba-8756-78ba5ecb0f64]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[84808d3d-1224-43ba-8756-78ba5ecb0f64]]></partnerRequisitionId>
+    <company><![CDATA[Strati - Full Service Provider]]></company>
+    <title><![CDATA[Analista de Monitoramento Júnior]]></title>
+    <posterEmail><![CDATA[fernanda.tobio@adn.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Como
+Analista de Monitoramento Júnior, você atuará no acompanhamento dos ambientes
+tecnológicos dos nossos clientes, realizando a identificação, triagem e
+primeiro atendimento de eventos e incidentes gerados pelas ferramentas de
+monitoramento. Seu papel será contribuir para a estabilidade dos ambientes,
+seguindo procedimentos operacionais, registrando ocorrências e realizando os
+escalonamentos necessários às equipes responsáveis, sempre com atenção à
+criticidade, aos níveis de serviço e à experiência do cliente.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Monitorar continuamente os ambientes e itens de configuração dos clientes por meio das ferramentas de monitoração, identificando eventos e possíveis incidentes;</li><li>Realizar a triagem e o primeiro atendimento dos incidentes, avaliando criticidade, impacto e urgência, e executando os procedimentos definidos para normalização dos ambientes.</li><li>Registrar, atualizar e acompanhar os incidentes na ferramenta de ITSM, garantindo informações completas e o cumprimento dos procedimentos e prazos estabelecidos.</li><li>Realizar o escalonamento dos incidentes para os níveis técnicos responsáveis, de acordo com a criticidade e os procedimentos definidos.</li><li>Manter comunicação com os clientes durante o tratamento dos incidentes, realizando atualizações e checkpoints quando necessário.</li><li>Acionar e acompanhar prestadores de serviços terceiros envolvidos na resolução de incidentes.</li><li>Contribuir para a identificação de recorrências e oportunidades de melhoria nos processos de monitoramento e atendimento.</li><li>Atuar de acordo com os procedimentos operacionais, níveis de serviço e políticas de segurança da Strati.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino superior completo ou em andamento em Tecnologia da Informação, Redes de Computadores, Sistemas de Informação ou áreas correlatas.</li><li>Experiência ou vivência em monitoramento de ambientes de TI, preferencialmente ambientes críticos.</li><li>Conhecimentos básicos de redes e servidores Windows e Linux.</li><li>Familiaridade com ferramentas de monitoramento de redes, sistemas e infraestrutura</li><li>Conhecimentos básicos de ITSM e conceitos de incidentes, criticidade, impacto e urgência.</li><li>Boa comunicação verbal e escrita, especialmente para interação com clientes e equipes técnicas.</li><li>Organização, atenção aos detalhes e responsabilidade no acompanhamento de incidentes e cumprimento de prazos.</li><li>Capacidade de trabalhar em equipe, seguir procedimentos e atuar com senso de urgência em situações críticas.</li><li>Disponibilidade para trabalhar em escala 12x36.</li></ul><br /><br /><b>Benefícios</b><br /><br />Acreditamos que pessoas bem cuidadas entregam seu melhor. Por isso, oferecemos um pacote de benefícios pensado para apoiar sua saúde, bem-estar, desenvolvimento e qualidade de vida.<b> Saúde e bem-estar:</b><ul><li>Plano de Saúde Amil;</li><li>Plano Odontológico Amil;</li><li>Plataforma de saúde integrada (telemedicina, consultas com especialistas, programas de cuidado, nutrição e Wellhub);</li><li>Atendimento psicológico;</li><li>Apoio social, financeiro e jurídico.</li></ul><b> Desenvolvimento profissional:</b><ul><li>Strati<strong> </strong>Academy, nossa plataforma interna de aprendizagem e desenvolvimento;</li><li>Incentivo à participação em treinamentos e certificações, conforme o plano de desenvolvimento e as necessidades da área.</li></ul><b> Qualidade de vida:</b><ul><li>Vale Alimentação/Refeição (Flash);</li><li>Auxílio Home Office (para posições híbridas e remotas);</li><li>Vale Transporte (para posições híbridas e presenciais);</li><li>Seguro de Vida;</li><li>Auxílio Creche (para filhos de 0 a 6 anos);</li><li>Day Off no mês do aniversário.</li></ul><b> Bem-estar e cultura:</b><ul><li>Convênio com o SESC;</li><li>Clube de benefícios;</li><li>Ações de integração, reconhecimento e incentivo ao bem-estar ao longo do ano.</li></ul><br /><br /><strong>Informações adicionais:</strong><br /><ul><li><strong>Modelo de contratação:</strong> CLT</li></ul><ul><li><strong>Jornada de trabalho:</strong> 12x36 - 08h00 às 20h00</li><li><b>Modalidade:</b> Remoto</li></ul><br /><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/strati/120/analista-de-monitoramento-junior?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[11547423]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[07bf3c29-f727-491d-9581-773d5d25c1af]]></partnerJobId>
     <partnerRequisitionId><![CDATA[07bf3c29-f727-491d-9581-773d5d25c1af]]></partnerRequisitionId>
     <company><![CDATA[Strati - Full Service Provider]]></company>
@@ -12247,26 +12274,6 @@ Principais atividades:<br /><br /><ul><li>Levantar regras de negócio com as ár
     <companyId><![CDATA[1972]]></companyId>
     <city><![CDATA[Salvador]]></city>
     <state><![CDATA[Bahia]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[8af4d733-f4fe-4823-b506-3ce86888f663]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[8af4d733-f4fe-4823-b506-3ce86888f663]]></partnerRequisitionId>
-    <company><![CDATA[adn.tech]]></company>
-    <title><![CDATA[Analista Devops]]></title>
-    <posterEmail><![CDATA[erilaine.barbosa@adn.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br /><b>Sua Missão<br /></b><br />Fazer acontecer dentro de um time altamente engajado e que busca aprender todos os dias, promovendo aos nossos clientes serviços de qualidade e excelência. Assim, esperamos que se engaje com a gente e busque entregar o melhor para si mesmo, para os nossos clientes e para nosso time ADN.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Entender as necessidades do cliente ou do negócio;</li><li>Identificar e solucionar questões técnicas ou de processos;</li><li>Criar diagramas e modelos que representem o funcionamento do sistema;</li><li>Acompanhar as melhorias e desenvolvimento junto ao fornecedor;</li><li>Saber explicar ideias técnicas de forma clara para equipes e clientes.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Conhecimento em bancos de dados com diferentes sistemas de gerenciamento;</li><li>Conhecimento em Cloud Azure;</li><li>Conhecimento em práticas de DevOps;<br /></li><li>Experiência em integrações REST e SOAP;</li><li>Formação em Análise de Sistemas, Ciência da Computação, Egenharia da computação ou cursos correlatos da área. </li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Vamos além da carreira, queremos que você tenha disposição, saúde, bem-estar físico e mental para ter a melhor das jornadas (pessoal e profissional) da sua vida<br /><br /></b><ul><li>Convênio Médico (Amil); </li><li>Convênio Odontológico (Amil); </li><li>Telemedicina e Acompanhamento de Pacientes Crônicos (Boon);</li><li>Assistência Psicológica e atendimentos emergenciais (Imnd); </li><li>Rede de academias, estúdios e app's de bem estar (Wellhub, antigo GymPass);</li><li>Plataforma digital de cursos da Conquer; </li><li>Plataforma digital de cursos da Alura;<br /></li><li>Programa de Apoio Social (para questões sociais, jurídicas e financeiras); </li><li>Vale Alimentação/Refeição (Flash);  </li><li>Seguro de vida em grupo;</li><li>Empréstimo Consignado; </li><li>Auxílio Creche </li><li>DayOff no mês do seu aniversário.<br /><br /></li></ul> <b>Venha fazer parte da nossa empresa!<br /><br />Horário: De 08:00 ás 18:00h com intervalo de 2h.<br />Contratação temporária </b>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/adn/43/analista-devops?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[1972]]></companyId>
-    <city><![CDATA[São Paulo]]></city>
-    <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
@@ -15975,26 +15982,6 @@ oportunidade!</b>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/unimarka/819/analista-fiscal?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[65466539]]></companyId>
     <city><![CDATA[Colatina]]></city>
-    <state><![CDATA[Espírito Santo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[cc93d28c-9a1d-49a0-a4a2-73bd7e31d117]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[cc93d28c-9a1d-49a0-a4a2-73bd7e31d117]]></partnerRequisitionId>
-    <company><![CDATA[Unimarka Distribuidora]]></company>
-    <title><![CDATA[Motorista de Veículos Leves]]></title>
-    <posterEmail><![CDATA[rh@unimarka.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Se você busca trabalhar em uma empresa que ofereça segurança, jornada de trabalho organizada, remuneração acima da média do mercado e frota nova com tecnologia e conforto. <br /><b>Fique ligado nessa oportunidade!</b><br /><br /><br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Dirigir veículo observando a rota estabelecida;</li><li>Realizar as entregas de acordo com as Notas Fiscais e Romaneios;</li><li>Acompanhar a conferência do pedido durante a entrega;</li><li>Cumprir as normas de saúde, segurança do trabalho e legislações de trânsito para exercício da função;</li><li>Executar outras atividades correlatas solicitadas pelo gestor.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>CNH categoria B.</li></ul><br /><br /><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Salário compatível com o mercado;</li><li>Produtividade sobre o desempenho;</li><li>Ticket alimentação;</li><li>Vale transporte;</li><li>Plano de saúde, odontológico e seguro de vida;</li><li>Participação nos Resultados;</li><li>Frota nova e com segurança de monitoramento;</li><li>Compra de produtos da empresa com desconto;</li><li>Educação corporativa;</li><li>Material escolar para filhos entre 5 e 10 anos.<br /><br /><br /></li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/unimarka/1373/motorista-de-veiculos-leves?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[65466539]]></companyId>
-    <city><![CDATA[Viana]]></city>
     <state><![CDATA[Espírito Santo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
@@ -35788,6 +35775,90 @@ Bem-vindo à Atlântica Agroindustrial!<br /><br /><b>Responsabilidades e atribu
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[bb19d7b7-61fa-4125-9147-29c65f9d6c96]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[bb19d7b7-61fa-4125-9147-29c65f9d6c96]]></partnerRequisitionId>
+    <company><![CDATA[PP&C]]></company>
+    <title><![CDATA[Programa de Estágio em Auditoria Externa (Audit) - Rio de Janeiro]]></title>
+    <posterEmail><![CDATA[nielson.inacio@ppc.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><strong>Vem ser PP&amp;C! Faça parte do time de Auditoria Externa</strong> e tenha acesso à um ambiente com suporte para desenvolvimento e crescimento de sua carreira, com oportunidades iguais no emprego, independentemente de raça, cor, religião, sexo, orientação sexual, nacionalidade, estado civil ou deficiência. A PP&amp;C acredita que um ambiente que valoriza as diferenças individuais e que encoraja a contribuição total de cada pessoa profissional, cria uma empresa mais forte.<br /><br /><b>Confira abaixo os detalhes da oportunidade: </b> <br /><ul><li>Horário de trabalho: disponibilidade para trabalhar de segunda a sexta, 06h00/dia;</li><li>Modelo: Híbrido;</li><li>Local: Região da Avenida Paulista.</li><li>Após seis meses, os estagiários serão avaliados, com possibilidade de efetivação no Programa de Trainee em Auditoria da PP&amp;C ou continuidade no estágio.</li></ul><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />Comece sua carreira em auditoria aprendendo como as empresas funcionam, onde estão seus riscos e como se dá segurança às demonstrações financeiras.<br /><br /><ul><li>Suas atividades:</li><li>Apoiar testes de auditoria e a conferência de documentos;</li><li>Preparar e controlar cartas de circularização;</li><li>Conferir somas e a consistência das demonstrações financeiras;</li><li>Acompanhar inventários físicos;</li><li>Organizar e documentar papéis de trabalho;</li><li>Participar de reuniões e visitas a clientes.</li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ciências Contábeis (preferencial), Administração ou Economia, a partir do 2º semestre</li><li>Vontade de desenvolver uma carreira em Auditoria Externa;</li><li>Interesse no autodesenvolvimento;</li><li>Comprometimento;</li><li>Responsabilidade;</li><li>Proatividade;</li><li>Resiliência;</li><li>Dinamismo;</li><li>Trabalho em equipe.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Refeição/Alimentação em cartão bandeirado Visa (com saldo flexível entre VR ou VA);</li><li>Seguro de vida;</li><li>Vale transporte;</li><li>PP&amp;C Academy: nossa universidade corporativa com diversos cursos para seu desenvolvimento profissional e pessoal;</li><li>Wellhub (Gympass): o benefício mais completo de bem-estar;</li><li>Vale-aniversário via cartão bandeirado Visa.</li></ul><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/carreiranappc/129/programa-de-estagio-em-auditoria-externa-audit-rio-de-janeiro?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[1013280]]></companyId>
+    <city><![CDATA[Rio de Janeiro]]></city>
+    <state><![CDATA[Rio de Janeiro]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <highEnd>
+          <amount><![CDATA[1600.00]]></amount>
+          <currencyCode>BRL</currencyCode>
+        </highEnd>
+        <lowEnd>
+          <amount><![CDATA[1600.00]]></amount>
+          <currencyCode>BRL</currencyCode>
+        </lowEnd>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[e0889e26-8618-40ad-8037-2865373abb7b]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[e0889e26-8618-40ad-8037-2865373abb7b]]></partnerRequisitionId>
+    <company><![CDATA[PP&C]]></company>
+    <title><![CDATA[Programa de Estágio em Auditoria Externa (Audit) - Ribeirão Preto]]></title>
+    <posterEmail><![CDATA[nielson.inacio@ppc.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><strong>Vem ser PP&amp;C! Faça parte do time de Auditoria Externa</strong> e tenha acesso à um ambiente com suporte para desenvolvimento e crescimento de sua carreira, com oportunidades iguais no emprego, independentemente de raça, cor, religião, sexo, orientação sexual, nacionalidade, estado civil ou deficiência. A PP&amp;C acredita que um ambiente que valoriza as diferenças individuais e que encoraja a contribuição total de cada pessoa profissional, cria uma empresa mais forte.<br /><br /><b>Confira abaixo os detalhes da oportunidade: </b> <br /><ul><li>Horário de trabalho: disponibilidade para trabalhar de segunda a sexta, 06h00/dia;</li><li>Modelo: Híbrido;</li><li>Local: Região da Avenida Paulista.</li><li>Após seis meses, os estagiários serão avaliados, com possibilidade de efetivação no Programa de Trainee em Auditoria da PP&amp;C ou continuidade no estágio.</li></ul><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />Comece sua carreira em auditoria aprendendo como as empresas funcionam, onde estão seus riscos e como se dá segurança às demonstrações financeiras.<br /><br /><ul><li>Suas atividades:</li><li>Apoiar testes de auditoria e a conferência de documentos;</li><li>Preparar e controlar cartas de circularização;</li><li>Conferir somas e a consistência das demonstrações financeiras;</li><li>Acompanhar inventários físicos;</li><li>Organizar e documentar papéis de trabalho;</li><li>Participar de reuniões e visitas a clientes.</li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ciências Contábeis (preferencial), Administração ou Economia, a partir do 2º semestre</li><li>Vontade de desenvolver uma carreira em Auditoria Externa;</li><li>Interesse no autodesenvolvimento;</li><li>Comprometimento;</li><li>Responsabilidade;</li><li>Proatividade;</li><li>Resiliência;</li><li>Dinamismo;</li><li>Trabalho em equipe.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Refeição/Alimentação em cartão bandeirado Visa (com saldo flexível entre VR ou VA);</li><li>Seguro de vida;</li><li>Vale transporte;</li><li>PP&amp;C Academy: nossa universidade corporativa com diversos cursos para seu desenvolvimento profissional e pessoal;</li><li>Wellhub (Gympass): o benefício mais completo de bem-estar;</li><li>Vale-aniversário via cartão bandeirado Visa.</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/carreiranappc/128/programa-de-estagio-em-auditoria-externa-audit-ribeirao-preto?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[1013280]]></companyId>
+    <city><![CDATA[Ribeirão Preto]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <highEnd>
+          <amount><![CDATA[1600.00]]></amount>
+          <currencyCode>BRL</currencyCode>
+        </highEnd>
+        <lowEnd>
+          <amount><![CDATA[1600.00]]></amount>
+          <currencyCode>BRL</currencyCode>
+        </lowEnd>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[3889bd6f-ab09-42eb-8b0e-a3a6fc721493]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[3889bd6f-ab09-42eb-8b0e-a3a6fc721493]]></partnerRequisitionId>
+    <company><![CDATA[PP&C]]></company>
+    <title><![CDATA[Programa de Estágio em Auditoria Externa (Audit) - São Paulo]]></title>
+    <posterEmail><![CDATA[nielson.inacio@ppc.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><strong>Vem ser PP&amp;C! Faça parte do time de Auditoria Externa</strong> e tenha acesso à um ambiente com suporte para desenvolvimento e crescimento de sua carreira, com oportunidades iguais no emprego, independentemente de raça, cor, religião, sexo, orientação sexual, nacionalidade, estado civil ou deficiência. A PP&amp;C acredita que um ambiente que valoriza as diferenças individuais e que encoraja a contribuição total de cada pessoa profissional, cria uma empresa mais forte.<br /><br /><b>Confira abaixo os detalhes da oportunidade: </b> <br /><ul><li>Horário de trabalho: disponibilidade para trabalhar de segunda a sexta, 06h00/dia;</li><li>Modelo: Híbrido;</li><li>Local: Região da Avenida Paulista.</li><li>Após seis meses, os estagiários serão avaliados, com possibilidade de efetivação no Programa de Trainee em Auditoria da PP&amp;C ou continuidade no estágio.</li></ul><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />Comece sua carreira em auditoria aprendendo como as empresas funcionam, onde estão seus riscos e como se dá segurança às demonstrações financeiras.<br /><br />Suas atividades:<br /><ul><li>Apoiar testes de auditoria e a conferência de documentos;</li><li>Preparar e controlar cartas de circularização;</li><li>Conferir somas e a consistência das demonstrações financeiras;</li><li>Acompanhar inventários físicos;</li><li>Organizar e documentar papéis de trabalho;</li><li>Participar de reuniões e visitas a clientes.</li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ciências Contábeis (preferencial), Administração ou Economia, a partir do 2º semestre</li><li>Vontade de desenvolver uma carreira em Auditoria Externa;</li><li>Interesse no autodesenvolvimento;</li><li>Comprometimento;</li><li>Responsabilidade;</li><li>Proatividade;</li><li>Resiliência;</li><li>Dinamismo;</li><li>Trabalho em equipe.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Refeição/Alimentação em cartão bandeirado Visa (com saldo flexível entre VR ou VA);</li><li>Seguro de vida;</li><li>Vale transporte;</li><li>PP&amp;C Academy: nossa universidade corporativa com diversos cursos para seu desenvolvimento profissional e pessoal;</li><li>Wellhub (Gympass): o benefício mais completo de bem-estar;</li><li>Vale-aniversário via cartão bandeirado Visa.</li></ul><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/carreiranappc/127/programa-de-estagio-em-auditoria-externa-audit-sao-paulo?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[1013280]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <highEnd>
+          <amount><![CDATA[1600.00]]></amount>
+          <currencyCode>BRL</currencyCode>
+        </highEnd>
+        <lowEnd>
+          <amount><![CDATA[1600.00]]></amount>
+          <currencyCode>BRL</currencyCode>
+        </lowEnd>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[54fcd664-1b31-4375-b966-b2d8fddcb681]]></partnerJobId>
     <partnerRequisitionId><![CDATA[54fcd664-1b31-4375-b966-b2d8fddcb681]]></partnerRequisitionId>
     <company><![CDATA[PP&C]]></company>
@@ -41712,83 +41783,6 @@ Abono de final de ano]]></description>
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[c3fd4705-7c6e-4338-9f79-292e44a3f9a5]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[c3fd4705-7c6e-4338-9f79-292e44a3f9a5]]></partnerRequisitionId>
-    <company><![CDATA[Bianchini]]></company>
-    <title><![CDATA[Assistente Administrativo]]></title>
-    <posterEmail><![CDATA[recrutamento.rg@bianchinisa.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos Assistente Administrativo para atuar na balança de
-recebimento de soja, sendo responsável pelo suporte administrativo das
-operações de recebimento de matéria-prima, garantindo a correta execução dos
-processos, controles, registros e fluxo de informações, contribuindo para a
-eficiência operacional e o cumprimento das normas e procedimentos da empresa.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul>
- <li>Realizar
-     o atendimento e suporte aos motoristas, transportadores e clientes
-     internos durante o processo de recebimento de soja;</li>
- <li>Efetuar
-     pesagens de entrada e saída de veículos, realizando os registros e
-     controles necessários;</li>
- <li>Emitir,
-     conferir, organizar e arquivar documentos relacionados ao recebimento de
-     grãos;</li>
- <li>Alimentar
-     e monitorar sistemas, planilhas, relatórios e bases de dados da área;</li>
- <li>Executar
-     e acompanhar rotinas administrativas e operacionais relacionadas à balança
-     e ao recebimento de soja;</li>
- <li>Preparar,
-     analisar, controlar e distribuir documentos e informações pertinentes à
-     operação;</li>
- <li>Realizar
-     lançamentos, levantamentos, controles e relatórios administrativos da
-     área;</li>
- <li>Subsidiar
-     gestores e demais áreas com dados e informações referentes às operações de
-     recebimento;</li>
- <li>Garantir
-     a correta conferência de documentos fiscais, romaneios e demais registros
-     operacionais;</li>
- <li>Consolidar
-     informações e apoiar o controle de despesas e indicadores da área;</li>
- <li>Zelar
-     pela organização, limpeza e conservação dos equipamentos e do ambiente de
-     trabalho;</li>
- <li>Cumprir
-     e garantir o atendimento às normas de segurança do trabalho, utilizando
-     corretamente os Equipamentos de Proteção Individual (EPIs);</li>
- <li>Atuar
-     em conformidade com as normas, procedimentos internos e Boas Práticas de
-     Fabricação.</li>
-</ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul>
- <li>Ensino
-     Médio completo ou Curso Técnico, preferencialmente nas áreas de
-     Administração, Contabilidade ou áreas afins;</li>
- <li>Conhecimento
-     em rotinas administrativas, emissão e conferência de documentos e
-     controles operacionais;</li>
- <li>Bons
-     conhecimentos em informática, especialmente em planilhas eletrônicas,
-     editores de texto e apresentações;</li>
- <li>Desejável
-     experiência em atividades de balança, logística, recebimento de grãos ou
-     operações agrícolas;</li>
- <li>Organização,
-     atenção aos detalhes, boa comunicação e capacidade de trabalhar em equipe.<br /><br /></li>
-</ul><br /><br /><b>Benefícios</b><br /><br />• Assistência médica<br />• Vale-alimentação<br />• Refeitório no local<br />• Transporte fretado]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bianchinivagas/301/assistente-administrativo?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[1352906]]></companyId>
-    <city><![CDATA[Rio Grande]]></city>
-    <state><![CDATA[Rio Grande do Sul]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[dc0cac1d-7203-4525-ad70-4348af34773e]]></partnerJobId>
     <partnerRequisitionId><![CDATA[dc0cac1d-7203-4525-ad70-4348af34773e]]></partnerRequisitionId>
     <company><![CDATA[Bianchini]]></company>
@@ -41837,27 +41831,6 @@ eficiência operacional e o cumprimento das normas e procedimentos da empresa.<b
     <description><![CDATA[<b>Descrição</b><br /><br />Venha fazer parte do nosso time como Assistente de Laboratório em uma empresa inovadora e em constante crescimento! Buscamos por profissionais dinâmicos, proativos e apaixonados por ciência, que desejam contribuir para avanços significativos em suas áreas de atuação. Aqui, você terá a oportunidade de desenvolver suas habilidades e conhecimentos, trabalhando em um ambiente colaborativo e desafiador. Se você se identifica com esse perfil e busca por uma oportunidade de crescimento profissional, venha fazer parte da nossa equipe. Estamos ansiosos para conhecer você e contar com o seu talento em nossa jornada de sucesso!<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Realizar análises laboratoriais de rotina conforme procedimentos estabelecidos;<br />- Preparar soluções, reagentes e materiais necessários para os testes;<br />- Monitorar estoque de materiais e solicitar reposições quando necessário;<br />- Registrar e arquivar corretamente os resultados das análises realizadas;<br />- Colaborar na manutenção da limpeza e organização do laboratório;<br />- Seguir padrões de segurança e normas de biossegurança durante as atividades laboratoriais.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Graduação em áreas relacionadas, como Química, Biologia, Farmácia, Engenharia Química ou Ciências Biológicas.</li><li>Conhecimento em técnicas laboratoriais básicas, como titulação e espectroscopia. 
 <br /></li><li>Habilidade em preparar e manipular amostras para análise.</li><li>Noções de normas de segurança no laboratório (ex.: uso de EPIs).</li><li>Familiaridade com equipamentos como balanças, pipetas e microscópios.</li><li>Capacidade de registrar dados de forma precisa em relatórios e cadernos de laboratório.</li><li>Conhecimento básico em ferramentas de escritório (Excel, Word).</li><li>Habilidade para colaborar em equipe e seguir instruções.</li><li>Disposição para aprender e se desenvolver na área.</li><li>Boa capacidade de organização e atenção aos detalhes.<br /></li><li><b>Disponibilidade para trabalhar em turnos </b></li><li><b>Experiência minima de 1 ano</b></li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Assistência médica,</li><li>Vale alimentação</li><li> Refeitório no local</li><li> Transporte fretado.</li></ul>]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bianchinivagas/294/analista-de-laboratorio-jr?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[1352906]]></companyId>
-    <city><![CDATA[Rio Grande]]></city>
-    <state><![CDATA[Rio Grande do Sul]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[9f4077f6-9b40-4e95-8db7-69756fd4399d]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[9f4077f6-9b40-4e95-8db7-69756fd4399d]]></partnerRequisitionId>
-    <company><![CDATA[Bianchini]]></company>
-    <title><![CDATA[Técnico em Produção SR]]></title>
-    <posterEmail><![CDATA[recrutamento.rg@bianchinisa.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Atuar no processo de industrialização da soja, executando atividades operacionais relacionadas ao controle, monitoramento e registro das etapas produtivas. O profissional será responsável por operar sistemas e equipamentos industriais, garantindo o bom funcionamento do processo, a qualidade do produto e o cumprimento das normas de segurança, meio ambiente e Boas Práticas de Fabricação. Atuar na área de pré-tratamento enzimático de óleo de soja.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><li>Executar atividades operacionais no processamento da soja conforme sua área de atuação;</li><li>Operar sistema supervisório (painel sinótico e instrumentação);</li><li>Controlar o fluxo de sólidos, líquidos, gases e vapores do processo;</li><li>Monitorar e controlar temperaturas, pressões, níveis, concentrações e vazões;</li><li>Realizar descarga de hexano conforme procedimentos operacionais;</li><li>Preparar, receber, conferir, controlar, distribuir e registrar materiais e operações;</li><li>Preencher, conferir e manter atualizadas planilhas e relatórios operacionais;</li><li>Coletar amostras para análises laboratoriais;</li><li>Zelar pela performance do processo, assegurando qualidade e rendimento;</li><li>Operar, limpar, conservar, organizar e manter máquinas, equipamentos e materiais;</li><li>Manter a limpeza e organização da área de trabalho;</li><li>Acompanhar e controlar as condições de segurança da área;</li><li>Cumprir rigorosamente as normas de segurança do trabalho;</li><li>Utilizar corretamente os EPIs e EPCs;</li><li>Atuar de acordo com os procedimentos e normas de Boas Práticas de Fabricação.</li><br /><br /><b>Requisitos e qualificações</b><br /><br /><b>Formação</b> - Ensino Médio/Técnico completo desejável em Química, Mecânica, Elétrica. Experiência desejável na produção de soja e função correlata no mercado e coordenação de equipes. 
-<br /><br /><br /><b>Benefícios</b><br /><br />• Assistência médica<br />• Vale-alimentação<br />• Refeitório no local<br />• Transporte fretado]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bianchinivagas/288/tecnico-em-producao-sr?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[1352906]]></companyId>
     <city><![CDATA[Rio Grande]]></city>
     <state><![CDATA[Rio Grande do Sul]]></state>
@@ -44624,26 +44597,6 @@ Garantir cumprimento de procedimentos internos, normas de segurança e complianc
           <amount><![CDATA[2600.00]]></amount>
           <currencyCode>BRL</currencyCode>
         </lowEnd>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[48d39f07-b018-49a0-bf35-a73bafa7351b]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[48d39f07-b018-49a0-bf35-a73bafa7351b]]></partnerRequisitionId>
-    <company><![CDATA[TRIUNFO LOGISTICA]]></company>
-    <title><![CDATA[MECÂNICO DE EQUIPAMENTOS]]></title>
-    <posterEmail><![CDATA[priscilla.veras@triunfologistica.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Executar manutenção preventiva e corretiva em equipamentos pesados (como escavadeiras, tratores, retroescavadeiras, caminhões, etc.), garantindo o funcionamento adequado, segurança e disponibilidade operacional.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />· Realizar diagnóstico de falhas mecânicas, hidráulicas e elétricas· Executar manutenção preventiva e corretiva· Substituir peças e componentes· Fazer ajustes e regulagens em sistemas mecânicos· Interpretar manuais técnicos e esquemas· Realizar testes de funcionamento após manutenção· Registrar serviços executados· Zelar pelas ferramentas e equipamentos de trabalho· Cumprir normas de segurança e meio ambiente<br /><br /><b>Requisitos e qualificações</b><br /><br />Escolaridade· Ensino médio completo· Curso técnico em mecânica (desejável)<br />· Experiência com manutenção de equipamentos pesados (linha amarela, caminhões, etc.)<br /><br /><b>Benefícios</b><br /><br /><b>Para sua saúde e de sua família:</b><ul><li> Assistência Médica e Odontológica (extensivo aos dependente diretos).</li><li> Alimentação no local</li><li> Vale transporte</li><li> Convênio Farmácia: desconto em medicamentos e produtos diversos para higiene pessoal</li></ul> <b>Para sua saúde e bem-estar:</b><ul><li>GymPass / Seguro de Vida.</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/triunfologistica114719/345/mecanico-de-equipamentos?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[3089272]]></companyId>
-    <city><![CDATA[Duque de Caxias]]></city>
-    <state><![CDATA[Rio de Janeiro]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
         <period><![CDATA[MONTHLY]]></period>
         <type><![CDATA[BASE_SALARY]]></type>
       </salary>
@@ -53393,32 +53346,6 @@ correlatas ao cargo ou função, a critério do seu superior imediato.<br /><br 
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[5d773e07-1356-48c0-b4e4-95caa90f2779]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[5d773e07-1356-48c0-b4e4-95caa90f2779]]></partnerRequisitionId>
-    <company><![CDATA[OSS Hospital do Tricentenário]]></company>
-    <title><![CDATA[SUPERVISOR DE ENSINO E PESQUISA - HOSPITAL REGIONAL RUY DE BARROS CORREIA - ARCOVERDE]]></title>
-    <posterEmail><![CDATA[rh@hrrbc.org.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br /><b>Período de inscrição: 14 a 18/12/2026 até às 16h</b><br /><b><br /></b><br /><b>Seleção para Cadastro de Reserva<br /></b><br /><br />Tipo de Contrato: <b>Por prazo indeterminado</b><br />Regime/Jornada de Trabalho:<b> Diarista 40h semanais</b><br /><b>Salário: Compatível praticado na instituição</b><br /><b><br /></b><br />Vaga destinada à ampla concorrência e para Pessoas com Deficiência (PCD).<br />Para participação como PCD, é necessário anexar o laudo médico no campo do currículo.<br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Supervisionar continuamente as atividades de
-ensino, pesquisa e educação permanente;</li><li>Executar mensalmente o planejamento das
-atividades de ensino e pesquisa, conforme as diretrizes e metas estabelecidas
-pela gestão;</li><li>Acompanhar periodicamente as necessidades de qualificação
-dos profissionais;</li><li>Intermediar periodicamente a<b> </b>articulação
-com facilitadores e com representantes das instituições de ensino;</li><li>Monitorar continuamente o desenvolvimento de
-projetos de pesquisa científica;</li><li>Incentivar continuamente a produção e divulgação científica;</li><li>Monitorar mensalmente os indicadores de ensino, pesquisa e educação permanente;</li><li>Orientar diariamente a equipe sob sua supervisão;</li><li>Elaborar mensalmente relatórios técnicos e gerenciais das atividades desenvolvidas;</li><li>Articular continuamente ações com as coordenações assistenciais, administrativas e demais áreas institucionais;</li><li>Acompanhar continuamente o cumprimento das normas institucionais, éticas e legais relacionadas às atividades de ensino e pesquisa;</li><li>Participar conforme demanda de reuniões, comissões e grupos de trabalho institucionais;</li><li>Executar outras tarefas correlatas ao cargo ou função, a critério do seu superior imediato.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Superior completo na área de saúde;</li><li>Pós-graduação lato sensu em Educação Permanente em Saúde, Gestão da Educação em Saúde, Gestão de Serviços ou áreas correlatas;</li><li>Declaração vigente de regularização no Conselho Regional Profissional correspondente à formação (nada consta);</li><li>Experiência mínima comprovada de 6 meses na função ou em funções correlatas.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Refeitório;</li><li>Seguro de vida;</li><li>Assistência médica UNIMED e Hapvida (opcional);</li><li>Assistência Odontológica (opcional);</li><li>Cartão Bulla;</li><li>Credenciamento com o SESC.</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagashtri/355/supervisor-de-ensino-e-pesquisa-hospital-regional-ruy-de-barros-correia-arcoverde?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[75944743]]></companyId>
-    <city><![CDATA[Arcoverde]]></city>
-    <state><![CDATA[Pernambuco]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[c42a86eb-8654-4b42-84a6-bc59b7d8b19b]]></partnerJobId>
     <partnerRequisitionId><![CDATA[c42a86eb-8654-4b42-84a6-bc59b7d8b19b]]></partnerRequisitionId>
     <company><![CDATA[OSS Hospital do Tricentenário]]></company>
@@ -54460,26 +54387,6 @@ Conhecimentos
     <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[3b894a94-08c4-4f97-9c7a-12896bba9ae2]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[3b894a94-08c4-4f97-9c7a-12896bba9ae2]]></partnerRequisitionId>
-    <company><![CDATA[BRAM OFFSHORE]]></company>
-    <title><![CDATA[Coordenador de Garantia de DP]]></title>
-    <posterEmail><![CDATA[iris.ribeiro@chouest.com]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um profissional com sólida experiência offshore para atuar como <b>Coordenador(a) de Garantia de Posicionamento Dinâmico</b>, com responsabilidade técnica sobre a integridade dos sistemas DP da frota. Esta função atuará em apoio direto à Gerência de Posicionamento Dinâmico (DP Authority), exercendo papel de Co-DP Authority. Disponibilidade para atuar no <b>Centro/RJ</b> ou no <b>Porto do Açu/RJ</b>.<br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Coordenar o programa de garantia de DP da frota;</li><li>Suportar tecnicamente auditorias (classe, cliente, bandeira);</li><li>Atuar como Co-DP Authority, com autonomia técnica em decisões operacionais;</li><li>Revisar e validar documentos técnicos e de risco (ASOG, CAMO, FMEA, etc);</li><li>Interface com Engenharia, Operações, QSMS e fornecedores.</li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Experiência comprovada como DPO ou Oficial de Máquinas (DPVM);</li><li>Atuação com sistemas DP2/DP3 e profundo conhecimento dos subsistemas de posicionamento dinâmico;</li><li>Domínio de documentos e ferramentas como: FMEA, DP Trials, Special Trials ASOG, CAMO, TAM — conforme diretrizes da IMCA;</li><li>Conhecimento das normas: IMO 1580 / 645, IMCA, OCIMF, MTS;</li><li>Bom nível de inglês para conversação, leitura e elaboração de documentação.</li></ul><br /><br /><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Plano de Saúde e Odontológico, extensivo aos dependentes;</li></ul><br /><br /><ul><li>Vale Alimentação/ Refeição;</li></ul><br /><br /><ul><li>Vale Transporte;</li></ul><br /><br /><ul><li>Previdência Privada;</li></ul><br /><br /><ul><li>Plataforma de cursos online para todos os colaboradores;</li></ul><br /><br /><ul><li>Plataforma para apoiar no cuidado a saúde mental;</li></ul><br /><br /><ul><li>Benefício de Academias e Plataforma de Incentivo a rotina saudável.</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bramoffshore/458/coordenador-de-garantia-de-dp?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[5672510]]></companyId>
-    <city><![CDATA[Rio de Janeiro]]></city>
-    <state><![CDATA[Rio de Janeiro]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[4032455a-7b67-496a-b3fa-141602b3da87]]></partnerJobId>
     <partnerRequisitionId><![CDATA[4032455a-7b67-496a-b3fa-141602b3da87]]></partnerRequisitionId>
     <company><![CDATA[BRAM OFFSHORE]]></company>
@@ -54507,26 +54414,6 @@ Conhecimentos
     <posterEmail><![CDATA[beatriz.santana@chouest.com]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um Gerente de Manutenção para liderar as atividades de manutenção da nossa frota, garantindo a disponibilidade, confiabilidade e conformidade técnica das embarcações.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Colaborar na definição de estratégias da área de PPCM (Planejamento, Programação e Controle de Manutenção) alinhadas a necessidade da empresa; </li><li>Aplicar ferramentas de controle e monitoramento das manutenções das embarcações, buscando mitigar os riscos e promovendo a confiabilidade e segurança operacional; </li><li>Garantir que as atividades de manutenção estejam programadas de acordo com as prioridades operacionais; </li><li>Responder auditorias externas da embarcação; </li><li>Emitir e analisar relatórios de causa raiz de acordo com os dados levantados com o Coordenador de Manutenção (executar RCA); </li><li>Gerenciar eventos de downtime com atualização periódica para a alta gestão; </li><li>Revisar e aprovar o planejamento de manutenção das grandes paradas realizadas pelo Coordenador de Manutenção; </li><li>Monitorar e controlar os projetos de melhorias das suas embarcações; </li><li>Liderar e avaliar o desempenho dos Coordenadores de Manutenção.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li><b>Ensino Superior Completo</b> em Engenharia Mecânica, Elétrica, Eletrônica, Mecatrônica, de Automação ou Naval.</li><li>Inglês intermediário/avançado</li><li>Experiência no setor de logística marítima</li></ul><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Trabalho híbrido (4x presencial e 1x remoto);</li></ul><br /><br /><ul><li>Plano de Saúde e Odontológico, extensivo aos dependentes;</li></ul><br /><br /><ul><li>Vale Alimentação/ Refeição;</li></ul><br /><br /><ul><li>Vale Transporte;</li></ul><br /><br /><ul><li>Previdência Privada;</li></ul><br /><br /><ul><li>Plataforma de cursos online para todos os colaboradores;</li></ul><br /><br /><ul><li>Plataforma para apoiar no cuidado a saúde mental;</li></ul><br /><br /><ul><li>Benefício de Academias e Plataforma de Incentivo a rotina saudável.</li></ul>]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bramoffshore/401/gerente-de-manutencao?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[5672510]]></companyId>
-    <city><![CDATA[São João da Barra]]></city>
-    <state><![CDATA[Rio de Janeiro]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[31990397-5860-4a0d-aa79-745d7b498ff5]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[31990397-5860-4a0d-aa79-745d7b498ff5]]></partnerRequisitionId>
-    <company><![CDATA[BRAM OFFSHORE]]></company>
-    <title><![CDATA[Coordenador de Operações]]></title>
-    <posterEmail><![CDATA[iris.ribeiro@chouest.com]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um Coordenador de Operações com experiência no setor <b>Naval/Offshore</b> para atuar em nossas embarcações, garantindo a eficiência e o bom desempenho das operações.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Garantir que as embarcações coloquem em prática a missão, visão, valores da empresa e as estratégias operacionais definidas</li><li>Garantir que as embarcações sejam tripuladas de acordo com a Administração e os regulamentos da bandeira</li><li>Garantir que as operações sejam realizadas com todos os procedimentos de QSMS da empresa</li><li>Desenhar procedimentos operacionais e seguir políticas estabelecidas;</li><li>Reforçar as premissas operacionais para as áreas de suporte, para que elas possam garantir as necessidades estabelecidas pelas embarcações</li><li>Acompanhar e monitorar a qualidade e prazo dos serviços das áreas de suporte, apresentando para o seu superior, seus principais desafios</li><li>Acompanhar as operações e a manutenção das embarcações diariamente</li><li>Acompanhar os tripulantes e interagir com os clientes</li><li>Planejar e acompanhar as trocas de turma</li><li>Acompanhar e monitorar auditorias e inspeções</li><li>Apoiar as práticas e procedimentos do Manual do Sistema de Gestão</li><li>Supervisionar e avaliar os tripulantes das embarcações</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Superior Completo</li><li>Inglês Intermediário/avançado</li><li>Experiência com Operações na área Naval/Offshore</li><li>Experiência com gestão de pessoas</li><li>Disponibilidade para viagens</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Trabalho Híbrido (4x presencial e 1x remoto)</li><li>Plano de Saúde e Odontológico, extensivo aos dependentes</li><li>Vale Alimentação/ Refeição</li><li>Vale Transporte</li><li>Previdência Privada</li><li>Plataforma de cursos online para todos os colaboradores</li><li>Plataforma para apoiar no cuidado a saúde mental</li><li>Benefício de Academias e Plataforma de Incentivo a rotina saudável</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bramoffshore/396/coordenador-de-operacoes?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[5672510]]></companyId>
     <city><![CDATA[São João da Barra]]></city>
     <state><![CDATA[Rio de Janeiro]]></state>
@@ -54626,6 +54513,26 @@ Conhecimento em telecomunicações e sistemas CFTV.</li></ul><br /><br /><b>Bene
     <posterEmail><![CDATA[iris.ribeiro@chouest.com]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />O profissional será responsável por conduzir os processos de desembaraço aduaneiro, acompanhar e controlar as operações de importação e exportação, garantindo o cumprimento das exigências legais, fiscais e regulatórias.<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Desembaraçar mercadorias e bagagens, acompanhando conferência física e retirada de amostra de mercadorias, pagando taxas e impostos e apresentando documentos à receita federal e aos demais órgãos pertinentes;</li><li>Classificar mercadorias, analisar amostras e verificar funções do uso e material constitutivo de mercadorias e enquadrá-las em sistemas de classificação e tarifação;</li><li>Operar sistemas de comércio exterior registrando informações da operação de importação e exportação de mercadorias e alimentar sistemas complementares, assessorando importadores e exportadores;</li><li>Elaborar documentos de importação e exportação e contratar serviços de terceiros e parceiros.<br /></li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Médio Completo;</li><li>Habilitação perante a Receita Federal para atuar como Despachante Aduaneiro;</li><li>Experiência na área.</li></ul><br /><br /><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Plano de Saúde e Odontológico, extensivo aos dependentes;</li></ul><br /><br /><ul><li>Vale Alimentação/ Refeição;</li></ul><br /><br /><ul><li>Vale Transporte;</li></ul><br /><br /><ul><li>Previdência Privada;</li></ul><br /><br /><ul><li>Plataforma de cursos online para todos os colaboradores;</li></ul><br /><br /><ul><li>Plataforma para apoiar no cuidado a saúde mental;</li></ul><br /><br /><ul><li>Benefício de Academias e Plataforma de Incentivo a rotina saudável.</li></ul><br /><br />]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bramoffshore/542/despachante-aduaneiro?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[5672510]]></companyId>
+    <city><![CDATA[Rio de Janeiro]]></city>
+    <state><![CDATA[Rio de Janeiro]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[6b87129f-edd6-4f22-9793-5f9a8ddf9993]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[6b87129f-edd6-4f22-9793-5f9a8ddf9993]]></partnerRequisitionId>
+    <company><![CDATA[BRAM OFFSHORE]]></company>
+    <title><![CDATA[Eletricista Marítimo]]></title>
+    <posterEmail><![CDATA[ellen.marques@chouest.com]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Você está em busca de um desafio no setor offshore? <br /><br /><br />O <b>Eletricista Marítimo</b> será responsável pelas instalações, manutenção e reparação de sistemas elétricos em embarcações.<br /><br /><br /><b>Local da vaga:</b> Offshore.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Auxiliar na manutenção do equipamento elétrico e eletrônico relacionados à geração de energia da embarcação, sistemas de engenharia e sistemas de propulsão;</li><li>Responsável pela iluminação de navegação e domésticos das embarcações e serviços de eletricidade a bordo;</li><li>Repare ou substituir os equipamentos, fiação,  ou acessórios, utilizando ferramentas manuais ou ferramentas elétricas;</li><li>Testar sistemas de ensaio elétrico ou de continuidade de circuitos na fiação elétrica, equipamentos ou instalações, utilizando dispositivos de teste, como ohmímetros, voltímetros, osciloscópios, para garantir a compatibilidade e a segurança do sistema;</li><li>Operar e realizar a manutenção de nível organizacional em equipamentos elétricos de geração de energia, bancos de carga, e conjuntos de holofote;</li><li>Identificar e responder às condições potencialmente perigosas.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Possuir CIR;</li><li>Regra - III/7;</li><li>Possuir passaporte válido;</li><li>Certificado Técnico Elétrico Reconhecido;</li><li>Sólidos conhecimentos de equipamento elétrico e eletrônico relacionados à geração de energia da embarcação, sistemas de engenharia e sistemas de propulsão</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Plano de Saúde Bradesco - Acomodação Quarto (coparticipação de 20% para consulta e exames simples)</li><li>Dental Bradesco - (com opção de Upgrade)</li><li>Alelo Alimentação</li><li>Seguro de Vida</li><li>Previdência Privada com Match de 5% da empresa</li><li>Ajuda Locomoção</li><li>Plataforma de cursos online para todos os colaboradores;</li><li>Plataforma para apoiar no cuidado a saúde mental;</li><li>Benefício de Academias e Plataforma de Incentivo a rotina saudável.</li></ul><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bramoffshore/538/eletricista-maritimo?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[5672510]]></companyId>
     <city><![CDATA[Rio de Janeiro]]></city>
     <state><![CDATA[Rio de Janeiro]]></state>
@@ -57077,14 +56984,14 @@ contribuir para uma sociedade melhor.<br /><br /><b>Responsabilidades e atribui�
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[6cc8d076-67cf-46b4-be12-2bce57323914]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[6cc8d076-67cf-46b4-be12-2bce57323914]]></partnerRequisitionId>
+    <partnerJobId><![CDATA[1dea5e70-f9d3-4d5c-b3c1-0538a2dcd738]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[1dea5e70-f9d3-4d5c-b3c1-0538a2dcd738]]></partnerRequisitionId>
     <company><![CDATA[Liga Álvaro Bahia Contra a Mortalidade Infantil - LABCMI]]></company>
-    <title><![CDATA[ANALISTA DE RH I]]></title>
+    <title><![CDATA[COORDENADOR ENGENHARIA CLÍNICA | HEC]]></title>
     <posterEmail><![CDATA[janine.sampaio@labcmi.org.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Planejar, conduzir e acompanhar os processos de Recrutamento e Seleção, incluindo alinhamento de perfil, divulgação de vagas, triagem curricular, entrevistas, avaliações técnicas e comportamentais e emissão de pareceres; fornecer feedback estruturado aos candidatos e apoiar as lideranças na tomada de decisão; gerenciar o banco de talentos, acompanhar indicadores, movimentações de pessoal e status das vagas, propondo melhorias contínuas; planejar e conduzir a integração de novos colaboradores, promovendo sua adaptação à cultura e aos processos institucionais; realizar o Levantamento de Necessidades de Treinamento (LNT) junto às lideranças; planejar, executar e acompanhar treinamentos e ações de desenvolvimento, gerenciando cronogramas, logística, recursos, fornecedores e registros; desenvolver e atualizar materiais didáticos e recursos de aprendizagem; administrar plataformas de ensino e trilhas de aprendizagem; aplicar avaliações de reação, monitorar indicadores e mensurar a efetividade das capacitações; apoiar e acompanhar os processos de Avaliação de Desempenho, Gestão por Competências e Avaliação do Período de Experiência; conduzir entrevistas de desligamento e analisar indicadores de turnover e retenção; desenvolver e apoiar programas de liderança, sucessão, gestão de talentos, clima organizacional e engajamento; planejar e executar campanhas internas, eventos corporativos e ações de endomarketing; elaborar e apresentar indicadores, relatórios gerenciais, dashboards e documentos técnicos; orientar e acompanhar as atividades do Assistente de Recursos Humanos, assegurando a padronização dos processos e o cumprimento dos prazos; atuar de forma integrada com as áreas institucionais, promovendo melhorias contínuas e garantindo a conformidade com as normas internas, a legislação vigente e as diretrizes estratégicas da organização.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />Planejar, conduzir e acompanhar os processos de Recrutamento e Seleção, incluindo alinhamento de perfil, divulgação de vagas, triagem curricular, entrevistas, avaliações técnicas e comportamentais e emissão de pareceres; fornecer feedback estruturado aos candidatos e apoiar as lideranças na tomada de decisão; gerenciar o banco de talentos, acompanhar indicadores, movimentações de pessoal e status das vagas, propondo melhorias contínuas; planejar e conduzir a integração de novos colaboradores, promovendo sua adaptação à cultura e aos processos institucionais; realizar o Levantamento de Necessidades de Treinamento (LNT) junto às lideranças; planejar, executar e acompanhar treinamentos e ações de desenvolvimento, gerenciando cronogramas, logística, recursos, fornecedores e registros; desenvolver e atualizar materiais didáticos e recursos de aprendizagem; administrar plataformas de ensino e trilhas de aprendizagem; aplicar avaliações de reação, monitorar indicadores e mensurar a efetividade das capacitações; apoiar e acompanhar os processos de Avaliação de Desempenho, Gestão por Competências e Avaliação do Período de Experiência; conduzir entrevistas de desligamento e analisar indicadores de turnover e retenção; desenvolver e apoiar programas de liderança, sucessão, gestão de talentos, clima organizacional e engajamento; planejar e executar campanhas internas, eventos corporativos e ações de endomarketing; elaborar e apresentar indicadores, relatórios gerenciais, dashboards e documentos técnicos; orientar e acompanhar as atividades do Assistente de Recursos Humanos, assegurando a padronização dos processos e o cumprimento dos prazos; atuar de forma integrada com as áreas institucionais, promovendo melhorias contínuas e garantindo a conformidade com as normas internas, a legislação vigente e as diretrizes estratégicas da organização.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />Superior Completo - Curso:
-Psicologia, Administração, Gestão de RH e área afins<br /><br /><b>Benefícios</b><br /><br />-]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/labcmicarreira/4934/analista-de-rh-i?applicationSource=0]]></applyUrl>
+    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um Coordenador de Engenharia Clínica para atuar no Hospital Estadual da Criança, em Feira de Santana (BA). Este profissional será responsável por coordenar e monitorar as atividades de Engenharia Clínica, acompanhar a manutenção preventiva e corretiva dos equipamentos hospitalares, supervisionar a equipe, acompanhar obras e projetos de instalações, gerenciar recursos e indicadores, além de contribuir para a segurança, qualidade e eficiência dos serviços prestados pela área.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />Reportar à Gerência de Engenharia assuntos relativos à coordenação de Engenharia Clínica, levando informações sobre a execução das atividades e os resultados da área para fins de controle e tomada de decisão; orientar e monitorar os colaboradores quanto à execução dos planos operacionais da área, visando garantir o atingimento das metas propostas pela gerência; realizar solicitações de compras com base nas necessidades de consumo da área, submetendo-as à aprovação da gerência; coordenar manutenções preventivas e corretivas dos equipamentos da instituição, em conjunto com técnicos, equipes de enfermagem e médicos, conforme cronograma; realizar reuniões periódicas com a equipe para avaliação de ocorrências, revisão de registros e alinhamento de procedimentos; orientar os colaboradores quanto à execução e apresentação dos serviços com eficiência, qualidade e utilização adequada de EPI e EPC; fiscalizar e acompanhar obras, realizando a leitura e interpretação dos projetos de arquitetura e instalações; elaborar e acompanhar a programação de escalas, férias, controle de frequência, treinamentos e contratações dos colaboradores diretos, com apoio da área de Gestão de Pessoas; identificar necessidades de contratação, alocação e desligamento de profissionais, submetendo-as à aprovação da gerência; avaliar permanentemente a equipe, administrando o quadro de pessoal e identificando necessidades de treinamento; zelar pelo cumprimento das disposições legais, ações, decisões, processos e fluxos institucionais; participar da elaboração do planejamento estratégico e orçamentário da instituição, contribuindo para o alcance das metas estabelecidas; gerar indicadores de desempenho e monitorar o progresso das metas, visando ao acompanhamento sistemático dos resultados; zelar pela segurança individual e coletiva, utilizando equipamentos de proteção adequados durante a execução dos serviços; zelar pela guarda, conservação, manutenção e limpeza dos equipamentos, instrumentos, materiais e do local de trabalho.<br /><br /><b>Requisitos e qualificações</b><br /><br />Superior Completo - Curso:
+Engenharias<br /><br /><b>Benefícios</b><br /><br /><ul><li>Totalpass</li><li>Vale transporte</li><li>Alimentação no local</li><li>Day off de aniversário</li><li>Plano de saúde</li><li>Plano odontológico.</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/labcmicarreira/4937/coordenador-engenharia-clinica-hec?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[24910672]]></companyId>
     <city><![CDATA[Feira de Santana]]></city>
     <state><![CDATA[Bahia]]></state>
@@ -57416,6 +57323,26 @@ em Fonoaudiologia.<br /><br /><b>Benefícios</b><br /><br /><ul><li>Totalpass </
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/labcmicarreira/3501/fonoaudiologo-hec?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[24910672]]></companyId>
     <city><![CDATA[Feira de Santana]]></city>
+    <state><![CDATA[Bahia]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[b08301a1-d56b-4139-b93d-a2f0f002f6ad]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[b08301a1-d56b-4139-b93d-a2f0f002f6ad]]></partnerRequisitionId>
+    <company><![CDATA[Liga Álvaro Bahia Contra a Mortalidade Infantil - LABCMI]]></company>
+    <title><![CDATA[ESTAGIÁRIO EM ENFERMAGEM | HMG]]></title>
+    <posterEmail><![CDATA[lais.sena@labcmi.org.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um(a) estagiário(a) de Enfermagem responsável, comprometido(a), proativo(a), organizado(a) e com interesse em desenvolver conhecimentos na área de pesquisa em saúde. Oportunidade para atuar no setor de Enfermagem, com atividades voltadas à pesquisa, na unidade <strong>Hospital Martagão Gesteira</strong>.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Coleta e do lançamento de dados clínicos e assistenciais;</li><li>Apoio na elaboração e aplicação de protocolos de pesquisa e formulários de coleta;</li><li>Participação em projetos de pesquisa;</li><li>Acompanhamento ético-regulatório e documental dos projetos;</li><li>Acompanhamento de indicadores institucionais de qualidade assistencial;</li><li>Apoio em ações educativas e elaboração de relatórios e apresentações;</li><li>Interface com equipe multiprofissional e Comitê de Etica em Pesquisa (CEP);</li><li>Participação em auditorias e contribuições científicas.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br />Cursando ensino superior em Enfermagem, a partir do 6º semestre.<br /><br /><b>Benefícios</b><br /><br />* Plano odontológico; <br />* Total Pass; <br />* Day Off no aniversário; <br />* Desconto em redes de farmácias;<br />* Desconto em cursos de graduação e pós-graduação.<br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/labcmicarreira/4936/estagiario-em-enfermagem-hmg?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[24910672]]></companyId>
+    <city><![CDATA[Salvador]]></city>
     <state><![CDATA[Bahia]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
@@ -89565,6 +89492,33 @@ estruturas.</li>
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[39fd16de-9697-4f10-9129-a6d9bb4d100f]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[39fd16de-9697-4f10-9129-a6d9bb4d100f]]></partnerRequisitionId>
+    <company><![CDATA[Enfil SA Controle Ambiental]]></company>
+    <title><![CDATA[Coordenador(a) de Licitações]]></title>
+    <posterEmail><![CDATA[elizabeth.braz@enfil.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Você está convidado(a) a fazer parte de uma equipe dinâmica e inovadora, onde seu talento e esforço serão valorizados. Em um ambiente que promove a colaboração e o desenvolvimento profissional, você terá a oportunidade de contribuir para o nosso crescimento, tornando-se uma peça fundamental na operação do dia a dia. Procuramos pessoas comprometidas, proativas e com vontade de aprender para se juntarem a nós e enfrentarem juntos os desafios que nos aguardam. Se você busca um local onde possa potencializar suas habilidades e fazer a diferença, esta é a sua chance.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Será responsável pelo planejamento, coordenação e controle da participação das empresas do grupo Enfil em licitações públicas e processos concorrenciais privados, como: Captação e análise de editais, TRs e matrizes de risco, parecer de viabilidade; pedidos de esclarecimento e impugnações, cadastros das empresas do grupo junto a órgãos públicos, estatais, clientes e associações; controle de certidões;</li><li>Dará suporte na coordenação das propostas técnicas e comerciais com Engenharia, Orçamentos, Jurídico e Financeiro, elaboração de Termos de Compromisso de Constituição de Consórcio (TCCC);</li><li>Participação em sessões públicas, pregões e concorrências; acompanhamento até a assinatura do contrato, análise de concorrentes e apoio ao Jurídico em recursos e contrarrazões;</li><li>Irá solicitar atestados parciais e finais junto aos clientes e gestão do acervo técnico (CATs), registro da empresa e profissionais no CREA, ARTs e Acervo Técnico, gestão documental das licitações e contratos;</li><li>Responsável pela liderança da equipe de licitações e de equipes multidisciplinares, estudos de mercado, relatórios gerenciais e indicadores (taxa de sucesso, prazos, motivos de perda).</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Necessário ensino superior completo, preferencialmente em Engenharia (aceitas
+Administração, Direito ou Economia); </li><li>Cursos e certificações em licitações, pregões e contratos
+administrativos;</li><li>Possuir domínio da Lei 14.133/2021, Lei 13.303/2016 e resoluções
+Confea/CREA (ART, CAT, acervo).</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul>
+ <li>Vale
+     refeição;</li>
+ <li>Wellhub.</li>
+</ul><br /><br /><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/enfil/52/coordenador-a-de-licitacoes?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[685095]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[50f805c9-6eb8-4a56-9544-2b76569343b4]]></partnerJobId>
     <partnerRequisitionId><![CDATA[50f805c9-6eb8-4a56-9544-2b76569343b4]]></partnerRequisitionId>
     <company><![CDATA[Enfil SA Controle Ambiental]]></company>
@@ -89764,7 +89718,7 @@ estruturas.</li>
     <company><![CDATA[Fucape Business School]]></company>
     <title><![CDATA[Estágio Tecnologia]]></title>
     <posterEmail><![CDATA[camilarafasky@fucape.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />A Fucape está com uma oportunidade de estágio na área de Tecnologia da Informação! Se você está cursando TI ou áreas afins e quer aplicar na prática o que aprende na faculdade, aprendendo com uma equipe experiente em suporte técnico, infraestrutura, sistemas e redes, essa vaga é para você.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Apoiar o atendimento de suporte técnico aos usuários, presencial e remoto, ajudando a diagnosticar e resolver problemas de hardware e software;</li><li>Auxiliar na instalação e configuração de sistemas operacionais, programas, aplicativos e periféricos;</li><li>Apoiar a manutenção preventiva e corretiva de computadores, notebooks, impressoras e demais equipamentos;</li><li>Auxiliar em formatação de máquinas e correção de erros em programas;</li><li>Apoiar a preparação, configuração e entrega de equipamentos para colaboradores, docentes e eventos;</li><li>Apoiar a configuração de equipamentos de rede e telefonia, os testes de conectividade e a organização do cabeamento estruturado;</li><li>Acompanhar o monitoramento de equipamentos, sistemas e redes, reportando falhas à equipe de TI;</li><li>Apoiar a preparação dos recursos tecnológicos de salas de aula, auditórios e laboratórios;</li><li>Auxiliar a área de sistemas (ERP, CRM e plataformas acadêmicas) em testes e resolução de problemas;</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Estar cursando ensino superior ou curso técnico em Ciência da Computação, Sistemas de Informação, Análise e Desenvolvimento de Sistemas, Engenharia da Computação, Redes de Computadores, Informática ou áreas afins;</li><li>Conhecimento em Pacote Office;</li><li>Conhecimento básico em Windows.</li></ul><br /><br /><b>Benefícios</b><br /><br />️Vale Alimentação<br />Plano de SaúdePlano Odontológico<br />PLR<br />Vale Transporte<br /> Desconto em cursos da Fucape<br />]]></description>
+    <description><![CDATA[<b>Descrição</b><br /><br />A Fucape está com uma oportunidade de estágio na área de Tecnologia da Informação! Se você está cursando TI ou áreas afins e quer aplicar na prática o que aprende na faculdade, aprendendo com uma equipe experiente em suporte técnico, infraestrutura, sistemas e redes, essa vaga é para você.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Apoiar o atendimento de suporte técnico aos usuários, presencial e remoto, ajudando a diagnosticar e resolver problemas de hardware e software;</li><li>Auxiliar na instalação e configuração de sistemas operacionais, programas, aplicativos e periféricos;</li><li>Apoiar a manutenção preventiva e corretiva de computadores, notebooks, impressoras e demais equipamentos;</li><li>Auxiliar em formatação de máquinas e correção de erros em programas;</li><li>Apoiar a preparação, configuração e entrega de equipamentos para colaboradores, docentes e eventos;</li><li>Apoiar a configuração de equipamentos de rede e telefonia, os testes de conectividade e a organização do cabeamento estruturado;</li><li>Acompanhar o monitoramento de equipamentos, sistemas e redes, reportando falhas à equipe de TI;</li><li>Apoiar a preparação dos recursos tecnológicos de salas de aula, auditórios e laboratórios;</li><li>Auxiliar a área de sistemas (ERP, CRM e plataformas acadêmicas) em testes e resolução de problemas;</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Estar cursando ensino superior ou curso técnico em Ciência da Computação, Sistemas de Informação, Análise e Desenvolvimento de Sistemas, Engenharia da Computação, Redes de Computadores, Informática ou áreas afins;</li><li>Conhecimento em Pacote Office;</li><li>Conhecimento básico em Windows.</li></ul><br /><br /><b>Benefícios</b><br /><br />Vale Transporte<br /><br /><br />]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/fucapecarreiras/42/estagio-tecnologia?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[819269]]></companyId>
     <city><![CDATA[Vitória]]></city>
@@ -99817,6 +99771,46 @@ Prêmio Assiduidade
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[f8c061d2-7dfb-491b-a23d-99257bcc9cbf]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[f8c061d2-7dfb-491b-a23d-99257bcc9cbf]]></partnerRequisitionId>
+    <company><![CDATA[Colégio Andrews]]></company>
+    <title><![CDATA[Analista Sênior de Eventos e Parcerias]]></title>
+    <posterEmail><![CDATA[vitoria.mendes@andrews.g12.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Planejar e executar estrategicamente os eventos institucionais do Colégio Andrews, garantindo experiências memoráveis, alinhadas à proposta pedagógica, à identidade institucional e aos objetivos da escola. Atuar como referência técnica da área de Eventos, promovendo inovação, excelência operacional e integração entre as áreas envolvidas.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />Planejar, coordenar e executar eventos institucionais de média e alta complexidade.<br />Gerenciar simultaneamente projetos, cronogramas, prazos e etapas de execução.<br />Elaborar e controlar orçamentos, buscando otimização de recursos e custos.<br />Negociar e acompanhar fornecedores, parceiros e serviços contratados.<br />Coordenar toda a logística dos eventos, incluindo infraestrutura, montagem e execução.<br />Atuar em parceria com Marketing e Comunicação nas estratégias de divulgação e engajamento.<br />Garantir experiências alinhadas à identidade e valores e a qualidade institucional da Escola.<br />Monitorar indicadores, avaliar resultados e propor melhorias para os eventos.<br />Desenvolver novas experiências e soluções para aprimorar os eventos institucionais.<br />Orientar e apoiar tecnicamente os Analistas de Eventos Júnior e Pleno.<br />Integrar as ações de Eventos à proposta pedagógica e às diferentes áreas da escola.<br />Apoiar a Coordenação do setor na organização de prioridades e acompanhamento de projetos.<br /><br /><b>Requisitos e qualificações</b><br /><br />• Ensino superior completo em Marketing, Administração, Comunicação Social, Relações Públicas, Produção Cultural, Turismo ou áreas correlatas;• Experiência consolidada em planejamento, coordenação e execução de eventos institucionais, corporativos ou educacionais;• Vivência em gestão de fornecedores, orçamento e cronogramas de eventos;• Experiência na condução de projetos simultâneos e eventos de médio e grande porte;<br /><br /><br /><b>Benefícios</b><br /><br />Vale transporte <br />Vale alimentação/refeição<br />Plano de saúde<br />Plano odontológico<br />Wellhub<br />Vale natal<br />Convênio SESC]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/trabalheconoscoandrews/18/analista-senior-de-eventos-e-parcerias?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[11541846]]></companyId>
+    <city><![CDATA[Rio de Janeiro]]></city>
+    <state><![CDATA[Rio de Janeiro]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[9a968c86-03f9-460c-84b7-417099a410ce]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[9a968c86-03f9-460c-84b7-417099a410ce]]></partnerRequisitionId>
+    <company><![CDATA[Colégio Andrews]]></company>
+    <title><![CDATA[Analista de Marketing Pleno]]></title>
+    <posterEmail><![CDATA[vitoria.mendes@andrews.g12.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Planejar, desenvolver e executar conteúdos e ações de comunicação digital do Colégio Andrews, integrando as estratégias de redes sociais, produção audiovisual e comunicação textual, de forma a fortalecer o posicionamento institucional, ampliar a presença digital da marca e contribuir para os objetivos de relacionamento, captação e fidelização de alunos.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />Planejar e executar o calendário editorial, desenvolvendo pautas e oportunidades de conteúdo.<br />Gerenciar canais digitais e redes sociais, produzindo e publicando conteúdos em diferentes formatos.<br />Criar, roteirizar, produzir e editar conteúdos textuais e audiovisuais para campanhas e canais institucionais.<br />Desenvolver textos, roteiros e narrativas alinhados à identidade e ao posicionamento do Colégio.<br />Produzir conteúdos para campanhas institucionais, matrículas, relacionamento e fortalecimento da marca.<br />Identificar histórias, projetos e experiências da comunidade escolar que possam gerar conteúdos relevantes.<br />Atuar em parceria com as equipes do marketing e demais áreas da escola para identificar demandas e oportunidades de comunicação.<br />Acompanhar cronogramas, campanhas e entregas, garantindo qualidade e cumprimento dos prazos.<br />Monitorar métricas e resultados das redes sociais e campanhas, propondo melhorias e estratégias de otimização.<br />Organizar fluxos de produção, demandas, arquivos e materiais de comunicação.<br />Acompanhar fornecedores e profissionais envolvidos nas produções, buscando aprimorar processos e entregas.<br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino superior completo em Comunicação Social, Jornalismo, Publicidade e Propaganda, Marketing ou áreas correlata</li><li>Experiência em produção de conteúdo e gestão de redes sociais;</li><li>Experiência em produção, roteirização e edição de conteúdos audiovisuais;</li><li>Vivência na elaboração de campanhas digitais, comunicação institucional e marketing de conteúdo;</li><li>Experiência na produção de textos para diferentes canais e públicos;</li></ul><br /><br /><b>Benefícios</b><br /><br />Vale transporte<br />Vale alimentação/refeiçãoPlano de saúde<br />Plano odontológico<br />Wellhub<br />Vale natal<br />Convênio SESC<br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/trabalheconoscoandrews/17/analista-de-marketing-pleno?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[11541846]]></companyId>
+    <city><![CDATA[Rio de Janeiro]]></city>
+    <state><![CDATA[Rio de Janeiro]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[b51a3259-caa4-4365-bc20-02928a69978a]]></partnerJobId>
     <partnerRequisitionId><![CDATA[b51a3259-caa4-4365-bc20-02928a69978a]]></partnerRequisitionId>
     <company><![CDATA[Colégio Andrews]]></company>
@@ -109721,6 +109715,34 @@ no ponto de venda.<br /><br /><b>Responsabilidades e atribuições</b><br /><br 
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[9eb63de9-2479-43bd-9433-5bb0f14b2dc2]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[9eb63de9-2479-43bd-9433-5bb0f14b2dc2]]></partnerRequisitionId>
+    <company><![CDATA[Comercial Amazônia de Petróleo Ltda]]></company>
+    <title><![CDATA[FRENTISTA ( Posto Amazonia 22 - Bairro: Ribeirão do Lipa)]]></title>
+    <posterEmail><![CDATA[rhgerencia@amazoniapetroleo.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /> VAGA: FRENTISTA<br /><br />Realizar o atendimento aos clientes na pista, efetuando o abastecimento de veículos, comercialização de produtos e serviços, garantindo a segurança das operações, a organização do ambiente de trabalho e a excelência no atendimento.<br /><br /> LOCAL DE TRABALHO<br />Amazônia Petróleo – Unidade 22<br /> Rod. Arquiteto Helder Candia, N° 44, Gleba,  Quarta-Feira - Região Vale dos Lírios - Ribeirão do Lipa<br />✅ Escala: 5x2 : 5 dias de trabalho por 2 dias de descanso remunerado por semana <br />Carga horária: na fase atual (42h/semana)<br /><br /> Venha fazer parte do time Amazônia Petróleo!#Vagas #AmazôniaPetróleo #Frentista #Cuiabá #Pedra90 #VagasDeEmprego #Emprego #Oportunidade #EstamosContratando #Recrutamento #RH #TrabalheConosco<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />Atender os clientes;<br />Realizar o abastecimento dos veículos;<br />Efetuar a venda de produtos de pista;<br />Executar a limpeza e organização da pista de abastecimento;<br />Realizar a medição volumétrica dos tanques;<br />Efetuar a calibragem dos pneus dos clientes, quando necessário;<br />Atuar conforme os Procedimentos Operacionais Padrão (POP);<br />Cumprir as normas de segurança previstas na NR-20.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />Boa comunicação e atendimento ao cliente.<br />Proatividade e comprometimento.<br />Responsabilidade e pontualidade.<br />Organização e atenção aos detalhes.<br />Trabalho em equipe.<br />Agilidade e dinamismo.<br />Ética e postura profissional.<br />Compromisso com a segurança e cumprimento das normas.<br /><br /><b>Benefícios</b><br /><br />Vale - CombustívelVale Alimentação / Refeição ( conforme política vigente)<br />Plano Odontológico<br />Convênio com faculdades, desconto de até 60%<br />Programa de Bonificação por produtividade<br />Oportunidade de crescimento interno<br />Ambiente estruturado e seguro para o trabalho<br /><br /><br /><br /><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/amazoniapetroleo/100/frentista-posto-amazonia-22-bairro-ribeirao-do-lipa?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[99857112]]></companyId>
+    <city><![CDATA[Cuiabá]]></city>
+    <state><![CDATA[Mato Grosso]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <highEnd>
+          <amount><![CDATA[2190.50]]></amount>
+          <currencyCode>BRL</currencyCode>
+        </highEnd>
+        <lowEnd>
+          <amount><![CDATA[1685.00]]></amount>
+          <currencyCode>BRL</currencyCode>
+        </lowEnd>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[d97bb163-0dd1-4655-862b-d53ca7c9ef74]]></partnerJobId>
     <partnerRequisitionId><![CDATA[d97bb163-0dd1-4655-862b-d53ca7c9ef74]]></partnerRequisitionId>
     <company><![CDATA[Comercial Amazônia de Petróleo Ltda]]></company>
@@ -110507,26 +110529,6 @@ Altos da Jangada, Jangada – MT<br /><br /> Jornada e Condições<br />✅ Segu
           <amount><![CDATA[1685.00]]></amount>
           <currencyCode>BRL</currencyCode>
         </lowEnd>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[d8d81007-8922-4a6f-8aa9-9ee6ac850f0b]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[d8d81007-8922-4a6f-8aa9-9ee6ac850f0b]]></partnerRequisitionId>
-    <company><![CDATA[Comercial Amazônia de Petróleo Ltda]]></company>
-    <title><![CDATA[CAIXA RODOVIA ( Posto Amazonia 44 - Rodovia BR 163/364 - Jangada MT)]]></title>
-    <posterEmail><![CDATA[rhgerencia@amazoniapetroleo.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br /> VAGA: CAIXA RODVIA<br /><br />Estamos contratando Caixa para atuar em nossa unidade localizada em rodovia. O profissional será responsável pelo atendimento aos clientes, operação e fechamento do caixa, recebimento de pagamentos, conferência de valores, emissão de cupons e notas fiscais, além de manter a organização do ambiente e apoiar nas demais atividades da unidade quando necessário. Buscamos uma pessoa responsável, organizada, ágil, atenciosa e com boa comunicação, que tenha facilidade para trabalhar em equipe e disponibilidade para atuar em escala. Experiência com atendimento ao cliente e operação de caixa será um diferencial.<br /><br /> LOCAL DE TRABALHO<br />Amazônia Petróleo – Unidade 44<br /> Rodovia BR-163/364, S/N- KM 499 Jangada - MT<br /><br />✅ Escala: 6x1 (1 folga semanal + 1 domingo de folga no mês)<br /> Horário: 14h20 às 22h40<br /> Domingos e feriados: pagamento em 100%<br />⏰ Horas extras: remuneradas conforme legislação<br /><br /> Venha fazer parte do time Amazônia Petróleo!#Vagas #AmazôniaPetróleo #Frentista #Cuiabá #jangada #VagasDeEmprego #Emprego #Oportunidade #EstamosContratando #Recrutamento #RH #TrabalheConosco<br /><br /><b>Responsabilidades e atribuições</b><br /><br />Receber pagamentos diversos;<br />Emitir notas fiscais e cupons fiscais;<br />Controlar numerários;<br />Realizar o fechamento de caixa, prestando contas dos valores recebidos;<br />Auxiliar no abastecimento de veículos, quando necessário.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />Receber pagamentos diversos;<br />Emitir notas fiscais e cupons fiscais;<br />Controlar numerários;<br />Realizar o fechamento de caixa, prestando contas dos valores recebidos;<br />Auxiliar no abastecimento de veículos, quando necessário.<br /><br /><br /><b>Benefícios</b><br /><br />Vale - CombustívelVale Alimentação / Refeição ( conforme política vigente)<br />Plano Odontológico<br />Convênio com faculdades, desconto de até 60%<br />Programa de Bonificação por produtividade<br />Oportunidade de crescimento interno<br />Ambiente estruturado e seguro para o trabalho<br /><br /><br /><br /><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/amazoniapetroleo/47/caixa-rodovia-posto-amazonia-44-rodovia-br-163-364-jangada-mt?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[99857112]]></companyId>
-    <city><![CDATA[Jangada]]></city>
-    <state><![CDATA[Mato Grosso]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
         <period><![CDATA[MONTHLY]]></period>
         <type><![CDATA[BASE_SALARY]]></type>
       </salary>
@@ -113637,6 +113639,26 @@ Também realizará o acompanhamento das condições físicas e operacionais dos 
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[85ca7370-8baa-4acc-99c3-e5b7038b1ec4]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[85ca7370-8baa-4acc-99c3-e5b7038b1ec4]]></partnerRequisitionId>
+    <company><![CDATA[Colégio Santa Úrsula]]></company>
+    <title><![CDATA[Professor de Física - Ensino Médio]]></title>
+    <posterEmail><![CDATA[helena.francelino@ursulinebrazil.com]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />O Colégio Santa Úrsula está em busca de um(a) <b>Professor(a) de Física</b> para integrar sua equipe pedagógica e contribuir com a formação acadêmica e científica dos estudantes do Ensino Médio.Buscamos um profissional apaixonado pela educação, com domínio dos conteúdos de Física, boa didática e capacidade de tornar a aprendizagem significativa, conectando os conceitos científicos às situações do cotidiano.Esperamos alguém que incentive o pensamento crítico, o raciocínio lógico, a investigação científica e o protagonismo dos estudantes, contribuindo também para sua preparação para o ENEM e os principais vestibulares.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Planejar e ministrar aulas de Física para as diferentes séries do Ensino Médio.</li><li>Desenvolver estratégias didáticas que articulem teoria, prática e experimentação.</li><li>Preparar os estudantes para o ENEM, Fuvest, Unesp e Unicamp.</li><li>Elaborar atividades, listas de exercícios, avaliações e simulados.</li><li>Acompanhar o desempenho dos estudantes e propor estratégias de recuperação e aprofundamento.</li><li>Desenvolver projetos interdisciplinares e atividades de investigação científica.</li><li>Participar de reuniões pedagógicas, conselhos de classe e momentos de formação.</li><li>Manter alinhamento e diálogo com a Coordenação Pedagógica e demais profissionais da instituição.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Licenciatura plena em Física ou formação legalmente habilitante para o componente curricular.</li><li>Experiência docente em Física, preferencialmente no Ensino Médio.</li><li>Domínio dos conteúdos de Física e Matemática aplicada.</li><li>Conhecimento da BNCC e dos principais exames vestibulares.</li><li>Boa comunicação, organização, planejamento e habilidade para trabalhar em equipe.</li></ul><br /><br /><b>Benefícios</b><br /><br />️ Vale-alimentação.<br /> Convênio médico Santa Casa, com subsídio de 50% do valor do plano para o colaborador, além de coparticipação.<br /> Convênio odontológico.<br /> Vale-transporte.<br /> Convênio com academias – Wellhub.<br />️ Seguro de vida.<br /> Presente de aniversário.<br /> Ambiente acolhedor, colaborativo e com oportunidades de desenvolvimento profissional.]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/colegiosantaursulavagas/27/professor-de-fisica-ensino-medio?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[19215840]]></companyId>
+    <city><![CDATA[Ribeirão Preto]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[537c407f-53c9-4f64-b3e6-e1306609f55f]]></partnerJobId>
     <partnerRequisitionId><![CDATA[537c407f-53c9-4f64-b3e6-e1306609f55f]]></partnerRequisitionId>
     <company><![CDATA[Colégio Santa Úrsula]]></company>
@@ -115782,6 +115804,74 @@ Organizar, classificar, digitalizar e arquivar documentos;
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[1a30861c-0d3d-41aa-b911-2d60e804eb3f]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[1a30861c-0d3d-41aa-b911-2d60e804eb3f]]></partnerRequisitionId>
+    <company><![CDATA[Grupo Pulsa]]></company>
+    <title><![CDATA[Enfermeiro(a) Jr.]]></title>
+    <posterEmail><![CDATA[lucas.pina@pulsa-spci.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><b>VAGA: ENFERMEIRO(A) JR.</b>
+
+<b>Empresa: Grupo Pulsa</b>
+
+O Grupo Pulsa está com oportunidade aberta para <b>Enfermeiro(a)
+Jr.</b>, para atuação na cidade de <b>Campinas – SP</b>.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul>
+ <li>Realizar
+     e supervisionar procedimentos de coleta de amostras de sangue, seguindo os
+     protocolos técnicos e de segurança.</li>
+ <li>Executar
+     e acompanhar procedimentos de triagem e avaliação dos pacientes para os
+     processos hemoterápicos.</li>
+ <li>Realizar
+     procedimentos de transfusão sanguínea, conforme protocolos institucionais
+     e legislação vigente.</li>
+ <li>Monitorar
+     e acompanhar os pacientes durante os procedimentos hemoterápicos,
+     identificando e atuando diante de possíveis reações transfusionais.</li>
+ <li>Identificar,
+     conferir, armazenar e controlar hemocomponentes, garantindo a
+     rastreabilidade e a segurança dos processos.</li>
+ <li>Prestar
+     assistência de enfermagem aos pacientes submetidos a procedimentos
+     hemoterápicos.</li>
+ <li>Realizar
+     registros e documentações referentes à assistência prestada e aos
+     procedimentos realizados.</li>
+ <li>Atuar
+     na identificação, notificação e acompanhamento de intercorrências e
+     reações transfusionais.</li>
+ <li>Zelar
+     pela qualidade, organização e segurança dos processos hemoterápicos.</li>
+ <li>Seguir
+     as normas de biossegurança, os procedimentos operacionais e as diretrizes
+     institucionais.</li>
+</ul><br /><br /><b>Requisitos e qualificações</b><br /><br />- Curso completo de Enfermagem- Coren ativo<br />- Experiência na área<br /><br /><br /><b>Benefícios</b><br /><br /><b>Insalubridade:</b> 20%.
+
+<ul>
+ <li>Vale-refeição;</li>
+ <li>Vale-alimentação;</li>
+ <li>Vale-transporte;</li>
+ <li>Convênio
+     médico;</li>
+ <li>Convênio
+     odontológico;</li>
+ <li>Seguro
+     de vida;</li>
+ <li>TotalPass.</li>
+</ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/grupopulsacarreiras/68/enfermeiro-a-jr?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[54295074]]></companyId>
+    <city><![CDATA[Campinas]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[959852ad-c3e5-4616-a8d3-fe0c354b9242]]></partnerJobId>
     <partnerRequisitionId><![CDATA[959852ad-c3e5-4616-a8d3-fe0c354b9242]]></partnerRequisitionId>
     <company><![CDATA[Grupo Pulsa]]></company>
@@ -116836,6 +116926,26 @@ e regras estabelecidos pela instituição.<br />]]></description>
           <amount><![CDATA[1200.00]]></amount>
           <currencyCode>BRL</currencyCode>
         </lowEnd>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[12fe38d0-582c-4921-b55e-11bfc72953c9]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[12fe38d0-582c-4921-b55e-11bfc72953c9]]></partnerRequisitionId>
+    <company><![CDATA[VIP PAPELÃO ONDULADO]]></company>
+    <title><![CDATA[Vaga exclusiva para PcD]]></title>
+    <posterEmail><![CDATA[thais.dias@vip-po.com]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><strong>Venha fazer parte do nosso time!</strong> <br />Acreditamos que a diversidade fortalece nossas equipes e que cada pessoa traz experiências, talentos e perspectivas únicas.Estamos em busca de profissionais que desejam crescer, desenvolver suas habilidades e construir uma trajetória de sucesso conosco!<br /><strong>O que buscamos:</strong><ul><li>Profissionais comprometidos e com vontade de aprender;</li><li>Interesse em desenvolver novas habilidades;</li><li>Facilidade para trabalhar em equipe;</li><li>Requisitos específicos conforme a oportunidade.</li></ul><br /><br /><strong>Nosso compromisso com a inclusão</strong><br />Valorizamos as diferenças e trabalhamos para construir um ambiente de respeito, igualdade de oportunidades e desenvolvimento profissional.Esta oportunidade é destinada exclusivamente a Pessoas com Deficiência (PcD).<br /><br /><strong>Interessou-se?</strong><br />Candidate-se e venha construir sua história conosco!<br /><br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />De acordo com a oportunidade aberta.<br /><br /><b>Requisitos e qualificações</b><br /><br /><br /><br /><ul><li>Interesse em aprender e desenvolver-se na área industrial/Administrativa;</li><li>Comprometimento, responsabilidade e pontualidade;</li><li>Capacidade de trabalhar em equipe;</li><li>Será necessário apresentar Laudo no momento da entrevista;</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Assistência médica sem desconto</li><li>Assistência odontológica</li><li>PPR (Programa de Participação nos Resultados)</li><li> Wellhub (Gympass)</li><li> Vale alimentação de R$ 568,00 sem desconto</li><li> Transporte fretado ou Vale Transporte sem desconto</li><li> Refeição no local gratuita</li><li> Bolsa de estudos</li><li> Auxílio farmácia (R$ 200,00)</li><li> Cartão presente de final de ano para filhos</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vipvagas/16/vaga-exclusiva-para-pcd?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[82154378]]></companyId>
+    <city><![CDATA[Vinhedo]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
         <period><![CDATA[MONTHLY]]></period>
         <type><![CDATA[BASE_SALARY]]></type>
       </salary>
