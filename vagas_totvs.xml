@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <source>
-  <lastBuildDate>Mon, 21 Dec 2026 12:23:03 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 13:23:29 GMT</lastBuildDate>
   <publisherUrl>https://www.totvs.com/</publisherUrl>
   <publisher>TOTVS</publisher>
-  <expectedJobCount><![CDATA[4386]]></expectedJobCount>
+  <expectedJobCount><![CDATA[4393]]></expectedJobCount>
   <job>
     <partnerJobId><![CDATA[f65e9225-da86-4ef9-b0f0-0fb387125d35]]></partnerJobId>
     <partnerRequisitionId><![CDATA[f65e9225-da86-4ef9-b0f0-0fb387125d35]]></partnerRequisitionId>
@@ -1026,6 +1026,46 @@ Salário + Produtividade;</li></ul>]]></description>
     <companyId><![CDATA[228296]]></companyId>
     <city><![CDATA[Joinville]]></city>
     <state><![CDATA[Santa Catarina]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[1b08e6eb-3ac7-41ed-a78f-8b1701e2e8bc]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[1b08e6eb-3ac7-41ed-a78f-8b1701e2e8bc]]></partnerRequisitionId>
+    <company><![CDATA[TOTVS]]></company>
+    <title><![CDATA[[Cyber] Analista de Segurança da Informação Pleno - Arquitetura e Projetos | T-Cloud (Remoto)]]></title>
+    <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um profissional com perfil técnico, hands-on, analítico e orientado à automação, com sólida experiência em administração de sistemas operacionais Windows e Linux, infraestrutura de TI e Segurança da Informação.O profissional atuará no time de Arquitetura de Segurança, sendo responsável pelo desenvolvimento, homologação, manutenção e evolução da metodologia de hardening aplicada aos ambientes da TOTVS Cloud, utilizando frameworks e boas práticas de mercado, como CIS Benchmarks, DISA STIG e NIST.Deverá possuir capacidade de investigar problemas técnicos, avaliar impactos de segurança, desenvolver scripts e automações, integrar ferramentas e utilizar inteligência artificial para otimizar processos, assessments e atividades relacionadas à Segurança da Informação.Trabalhará de forma integrada com equipes multidisciplinares de Segurança da Informação, Sistemas Operacionais, SRE, DevOps, Desenvolvimento, Redes, Banco de Dados, Virtualização, Storage, Backup e Nuvens Públicas.<br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Metodologia de hardening: Desenvolver, manter e evoluir a metodologia de hardening aplicada aos ambientes Cloud, considerando boas práticas de mercado, requisitos corporativos e particularidades dos produtos.</li><li>Hardening de sistemas operacionais: Desenvolver, revisar, homologar e manter baselines de segurança para sistemas operacionais Windows Server e Linux, considerando diferentes versões, aplicações e cenários de utilização.</li><li>Hardening de aplicações e serviços: Avaliar e desenvolver configurações seguras para aplicações, servidores web, bancos de dados, serviços de infraestrutura e demais componentes tecnológicos, em conjunto com as equipes responsáveis.</li><li>Automação de hardening: Desenvolver scripts, workflows e soluções automatizadas para aplicação, validação, auditoria e manutenção dos controles de hardening em ambientes de larga escala.</li><li>Inteligência artificial aplicada: Utilizar ferramentas corporativas de inteligência artificial para apoiar análises técnicas, desenvolvimento e revisão de scripts, troubleshooting, interpretação de frameworks de segurança, documentação e automação de processos.</li><li>Integrações e orquestração: Desenvolver automações e integrações utilizando APIs REST, plataformas de automação como n8n e demais ferramentas corporativas, visando aumentar a eficiência operacional e a escalabilidade dos processos de segurança.</li><li>Assessments de segurança: Realizar avaliações técnicas de novos produtos, sistemas operacionais, aplicações e serviços, identificando configurações inseguras, permissões excessivas, exposição desnecessária e oportunidades de redução da superfície de ataque.</li><li>Automação de assessments: Desenvolver mecanismos automatizados para coleta de informações, análise de configurações, validação de controles de segurança, identificação de não conformidades e geração de evidências técnicas.</li><li>Gestão de privilégios: Avaliar permissões de arquivos, diretórios, serviços, processos e usuários de serviço, garantindo a aplicação dos princípios de privilégio mínimo, segregação de acessos e redução de privilégios administrativos.</li><li>Homologação de controles: Realizar testes de compatibilidade, segurança e funcionamento das configurações de hardening em conjunto com os times de produtos, infraestrutura e desenvolvimento.</li><li>Troubleshooting: Investigar e solucionar problemas de compatibilidade, bloqueios, indisponibilidade e comportamento inadequado de aplicações ou serviços decorrentes da aplicação de controles de segurança.</li><li>Gestão de riscos e exceções: Identificar, avaliar e documentar riscos relacionados a configurações de segurança, propondo controles compensatórios e apoiando o processo de gestão de exceções de hardening.</li><li>Gestão de mudanças: Planejar e acompanhar a implementação de controles de hardening, considerando riscos, impactos, dependências, testes, estratégias de implantação gradual, rollback e validações pós-implementação.</li><li>Conformidade e Configuration Drift: Desenvolver mecanismos para identificar desvios em relação às baselines de segurança homologadas, contribuindo para a manutenção contínua da conformidade dos ambientes.</li><li>Gestão de vulnerabilidades: Apoiar a análise de vulnerabilidades relacionadas a configurações inseguras, identificando oportunidades de mitigação por meio de hardening e controles compensatórios.</li><li>Versionamento e qualidade: Garantir o versionamento das receitas, scripts e automações de hardening, aplicando boas práticas de desenvolvimento, revisão de código, testes e documentação.</li><li>Roadmap de hardening: Contribuir para a evolução do roadmap de hardening, identificando oportunidades de melhoria nas metodologias, tecnologias, automações e controles utilizados.</li><li>Documentação técnica: Elaborar e manter baselines de segurança, procedimentos operacionais, documentos de arquitetura, relatórios de assessment, evidências de homologação e registros técnicos.</li><li>Indicadores e dashboards: Desenvolver e acompanhar indicadores relacionados à cobertura de hardening, conformidade, evolução dos controles, exceções, riscos e eficiência das automações.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Experiência em Segurança da Informação, administração de sistemas, infraestrutura de TI, Security Engineering ou áreas correlatas.</li><li>Graduação completa ou em andamento em Segurança da Informação, Defesa Cibernética, Ciência da Computação, Sistemas de Informação, Redes de Computadores, Engenharia da Computação ou áreas correlatas.</li><li>Sólido conhecimento em administração, arquitetura e segurança de sistemas operacionais Windows Server e Linux.</li><li>Conhecimento de mecanismos de segurança do Windows, incluindo políticas locais, Registry, serviços, permissões NTFS, usuários e grupos, Windows Firewall, auditoria e controle de privilégios.</li><li>Conhecimento de mecanismos de segurança do Linux, incluindo permissões, usuários e grupos, sudo, SSH, systemd, PAM, auditoria, SELinux ou AppArmor.</li><li>Conhecimento de frameworks, benchmarks e boas práticas de segurança, como CIS Benchmarks, CIS Controls, DISA STIG e NIST.</li><li>Experiência prática com scripting e automação utilizando PowerShell e Shell Script ou Python.</li><li>Conhecimento de ferramentas de automação e gerenciamento de configurações, como Ansible ou equivalentes.</li><li>Conhecimento de Git, GitHub ou plataformas equivalentes de versionamento de código.</li><li>Conhecimento de APIs REST, JSON, YAML e integração entre sistemas.</li><li>Conhecimento de inteligência artificial generativa e sua aplicação no desenvolvimento de scripts, análises técnicas, troubleshooting e automação de processos.</li><li>Capacidade de avaliar criticamente, testar e validar códigos, análises e recomendações produzidos por ferramentas de inteligência artificial.</li><li>Conhecimento de boas práticas para utilização segura de IA, incluindo proteção de informações corporativas, credenciais e dados sensíveis.</li><li>Conhecimento de arquitetura de redes, protocolos TCP/IP, DNS, HTTP/HTTPS, TLS, segmentação e firewalls.</li><li>Conhecimento de servidores web, bancos de dados, virtualização e serviços de infraestrutura.</li><li>Conhecimento de ambientes Cloud, modelos de serviços IaaS e PaaS, multi-tenancy e responsabilidade compartilhada.</li><li>Conhecimento de ferramentas de monitoramento e observabilidade, como Grafana, Zabbix ou equivalentes.</li><li>Conhecimento de ferramentas de análise de vulnerabilidades e avaliação de configurações de segurança.</li><li>Conhecimento dos princípios de privilégio mínimo, defesa em profundidade, redução da superfície de ataque e segregação de acessos.</li><li>Capacidade de realizar troubleshooting de sistemas operacionais, aplicações e serviços.</li><li>Conhecimento de processos de gestão de mudanças, problemas e avaliação de riscos técnicos.</li><li>Inglês avançado, incluindo leitura, escrita e conversação, para participação em treinamentos, análise de documentação técnica e interação com fornecedores.</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13445/cyber-analista-de-seguranca-da-informacao-pleno-arquitetura-e-projetos-t-cloud-remoto?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[228296]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[40e31142-0456-4afd-9b33-c506047ae031]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[40e31142-0456-4afd-9b33-c506047ae031]]></partnerRequisitionId>
+    <company><![CDATA[TOTVS]]></company>
+    <title><![CDATA[[Dados] Especialista em Performance e Indicadores - Governança e Estratégia | Corporativo]]></title>
+    <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Garantir que o portfólio de Dados e Inteligência Artificial gere valor real e mensurável para o negócio, atuando como o elo estratégico entre a execução técnica e a tomada de decisão executiva. Mais do que garantir a entrega de projetos no prazo, a missão é investigar a verdadeira dor das áreas clientes, desafiar demandas superficiais e direcionar os recursos da companhia exclusivamente para iniciativas que maximizem a eficiência operacional, o retorno sobre o investimento (ROI) e o impacto positivo na DRE.<br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Problem Solving e Consultoria Interna: Atuar ativamente junto às áreas clientes para entender a verdadeira dor do negócio antes de receber ou iniciar uma demanda. Abstrair o "o que" (a entrega técnica) para focar no "por que" (o problema a ser resolvido).</li><li>Provocação de Resultados (Foco em Valor, não em Tarefas): Ir além do papel tradicional de gestão de cronogramas. Questionar continuamente se as iniciativas em andamento estão trazendo os resultados esperados. Se os resultados estiverem ruins, recalcular a rota; se estiverem bons, buscar formas de acelerar.</li><li>Facilitação e Decisões Estratégicas: Organizar e conduzir agendas executivas com stakeholders de peso para tomada de decisões críticas de portfólio. Avaliar e direcionar se um projeto deve continuar, ser ampliado ou ser paralisado, otimizando o capacity e o orçamento da companhia.</li><li>Analytics Translator: Ser a ponte entre os times técnicos de Dados &amp; IA e as áreas de negócio. Você não precisará programar, mas precisará traduzir as propostas tecnológicas para impacto financeiro e operacional real.</li><li>Governança de KPIs e OKRs: Desenhar e acompanhar métricas que comprovem o ROI e o valor gerado (ex: redução de custos, adoção, eficiência). Ter o senso crítico de olhar para um dashboard com indicadores "verdes" e, ainda assim, identificar riscos ocultos.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Senioridade e autonomia comprovadas na gestão de portfólio e projetos com foco absoluto em resultados (cultura de OKRs e KRs).</li><li>Experiência prévia em empresas com cultura ágil e forte orientação a dados e impacto de negócios.</li><li>Domínio na construção de Business Cases, discussões de orçamento e análise de viabilidade (ROI, eficiência, capacity).</li><li>Visão sistêmica apurada para compreender como os produtos de tecnologia impactam diretamente a DRE (Demonstração do Resultado do Exercício) da empresa.</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13453/dados-especialista-em-performance-e-indicadores-governanca-e-estrategia-corporativo?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[228296]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
+    <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
@@ -2677,6 +2717,26 @@ Você vai trabalhar ao lado de profissionais experientes, com contato direto com
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13423/vendas-gerente-de-contas-pleno-farmer-manufatura?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[228296]]></companyId>
     <city><![CDATA[São Carlos]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[51ec245c-c9fa-48e3-b843-2a0a236c132c]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[51ec245c-c9fa-48e3-b843-2a0a236c132c]]></partnerRequisitionId>
+    <company><![CDATA[TOTVS]]></company>
+    <title><![CDATA[[Vendas] Gerente de Contas Sênior - Hunter | Cross - Serviços Recorrentes]]></title>
+    <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Garantir o cumprimento das metas estabelecidas pela TOTVS por intermédio de uma eficiente prospecção de mercado e domínio na gestão de sua carteira de clientes, buscando seu maior nível de satisfação.<br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Prospectar e analisar o mapeamento de mercado oriundo de Operações e Torres de Segmentos, visando ampliar o Market Share TOTVS (Hunter); </li><li>Elaborar e executar o plano tático alinhado ao planejamento estratégico da DRG e dos resultados de vendas no segmento/região de atuação; </li><li>Elaborar propostas no CRM, negociando e fechando os contratos com o cliente/prospect;</li><li>Gerir o funil de vendas, identificando e qualificando oportunidades de negócio, a fim de garantir o atingimento das metas estabelecidas pela TOTVS; </li><li>Acompanhar e manter todos os dados relativos à trajetória dos clientes (empresas/oportunidades) atualizados no CRM, tais como: registro de visitas comerciais, follow up de atividades e fatos relevantes;</li><li>Antecipar e diagnosticar demandas de clientes e prospects, conhecendo as necessidades e tendências do mercado/segmento;</li><li>Facilitar a resolução de demandas dos clientes e prospects, articulando com profissionais ou áreas internas responsáveis; </li><li>Atender os leads gerados pela área de Negócios e Prospecção no ciclo completo de vendas; </li><li>Registar no CRM e comunicar a área de Estratégia Comercial/Operações e Segmentos, informações relevantes sobre mercado/carteira.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Superior Completo; </li><li><b><i>Conhecimento e vivência no segmento (Serviços)</i></b></li><li>Vivência com vendas complexas e consultivas B2B de software de tecnologia e ERP;</li><li>Conhecer os setores de uma empresa e ter conhecimento de negócio: Financeiro, RH, Contábil, Fiscal, Estoque e Backoffice; </li><li>Habilidade de negociação, comunicação e gestão de relacionamento com decisores;</li><li>Organização, proatividade, resiliência e orientação a resultados;</li><li>Alta autonomia, disciplina e senso de responsabilidade para gerenciar carteira, pipeline e agenda;</li><li><b>Disponibilidade para viagens e atuação em modelo híbrido.</b></li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Remuneração variável com potencial de ganho atrativa;</li><li>Universidade em Rede TOTVS, uma universidade Corporativa com conteúdos e certificações gratuitos para cada colaborador(a);</li><li>Programa +Saudáveis, que cuida de cada colaborador(a) com assessoria e ações voltadas para o bem estar em corpo, mente e finanças pessoais;</li><li>Programa +Vantagens, a maior rede de descontos da América Latina, exclusivos para colaboradores;</li><li>Programa + Cuidado, programa de apoio pessoal para colaboradores e familiares, com orientações em diversas especialidades como: psicologia, serviço social, pet consultoria...</li><li>Einstein Conecta, benefício de orientação médica online pelos médicos do Hospital Israelita Albert Einstein, totalmente gratuito;</li><li>Plano de saúde e odontológico;</li><li>Vale refeição e alimentação;</li><li>Vale transporte e fretados em algumas estações do metrô;</li><li>Licença maternidade e paternidade estendida;</li><li>Espaço de lactário;</li><li>Bicicletário;</li><li>Vestiário;</li><li>Seguro de vida;</li><li>Auxílio creche;</li><li>Previdência privada;</li><li>Escritório que estimula a criatividade e produtividade com ambientes para lanches, salas de jogos, mesas de bilhar e poltronas para relaxar;</li><li>Wellhub.</li></ul><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13417/vendas-gerente-de-contas-senior-hunter-cross-servicos-recorrentes?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[228296]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
     <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
@@ -4713,26 +4773,6 @@ Aqui acreditamos na inovação colaborativa, na excelência com integridade e no
     <companyId><![CDATA[65319208]]></companyId>
     <city><![CDATA[Brasília]]></city>
     <state><![CDATA[Distrito Federal]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[2ecde6ae-b894-4798-b9b4-be87673bd118]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[2ecde6ae-b894-4798-b9b4-be87673bd118]]></partnerRequisitionId>
-    <company><![CDATA[TOTVS Brasil Central]]></company>
-    <title><![CDATA[ANALISTA DE PRÉ VENDAS (SDR/BDR) | GOIÂNIA]]></title>
-    <posterEmail><![CDATA[paula.chagas@totvs.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Você é aquele tipo de profissional que não precisa de ninguém te empurrando, mantém o ritmo, segue o processo e busca aprender sempre?<br /><br />Na <b>TOTVS Brasil Central</b>, o Analista de <b>Pré-Vendas</b> é peça-chave na máquina comercial: prospecta, qualifica e abre portas para os Executivos de Contas fecharem negócio. Você vai trabalhar com <b>metodologias modernas de prospecção,</b> ferramentas de ponta e um time que valoriza consistência, adaptabilidade e resultado.<br /><br /><br /><b>A atuação é em Goiânia - GO, modelo presencial.</b><br /><br /><br />Aqui acreditamos na <b>inovação colaborativa</b>, na <b>excelência com integridade </b>e no poder das <b>pessoas como motor do crescimento</b>.<br /><br /><br /><i>Vem construir o futuro com a gente!</i><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Prospectar clientes e prospects utilizando <b>abordagens estratégicas</b> e personalizadas, apresentando a proposta de valor da TOTVS Brasil Central;</li><li>Saber identificar <b>ICP</b>, <b>segmento, tamanho de empresa</b>, <b>decisores e gatilhos de compra</b> para qualificar as oportunidades certas;</li><li>Atuar com base nas metodologias <b>SPIN Selling e Receita Previsível</b> para estruturar abordagens e garantir melhores resultados;</li><li>Manter o <b>funil sempre atualizado</b> na plataforma de enablement, com follow-up diário e acompanhamento detalhado;</li><li>Monitorar os leads do início do relacionamento até a <b>venda efetivada</b> <b>pelo Executivo de Contas;</b></li><li>Agendar<b> reuniões presenciais e online,</b> garantindo o cumprimento das metas e confirmando compromissos com os prospects;</li><li>Realizar <b>análises de WinLoss</b> para contas que saírem do funil, contribuindo para o aprendizado contínuo;</li><li>Representar a empresa em <b>eventos e campanhas,</b> ampliando o alcance da marca e as possibilidades de prospecção.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Graduação completa em Administração, Marketing, Relações Públicas, Economia ou áreas correlatas;</li><li><b>Residência em Goiânia - GO;</b></li><li>Conhecimento em <b>SPIN Selling e Receita Previsível;</b></li><li>Experiência com ferramentas de prospecção: <b>Exact Sales, Reev ou Meetime;</b></li><li>Domínio de Excel / Google Sheets — nível intermediário;</li><li>Perfil <b>autogerenciável</b>, resiliente e com consistência mesmo sem resultados imediatos.</li></ul><br /><br /><b>Benefícios</b><br /><br />Temos um pacote completo compatível com o mercado! Todos os detalhes sobre benefícios serão apresentados durante a entrevista.]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/tbc/149/analista-de-pre-vendas-sdr-bdr-goiania?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[65319208]]></companyId>
-    <city><![CDATA[Goiânia]]></city>
-    <state><![CDATA[Goiás]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
@@ -31534,26 +31574,6 @@ NEWCON; </li><li>LANÇAR AS SOLICITAÇÕES DE NEGOCIAÇÃO DE LANCE NO SISTEMA N
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[9cea4e51-4588-49ad-ad6d-7337986ede4b]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[9cea4e51-4588-49ad-ad6d-7337986ede4b]]></partnerRequisitionId>
-    <company><![CDATA[Grupo Canopus]]></company>
-    <title><![CDATA[ESTOQUISTA]]></title>
-    <posterEmail><![CDATA[alessandra.barros@grupocanopus.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />- Realizar a recepção, conferência e armazenagem de produtos.<br />- Controlar a entrada e saída de mercadorias, mantendo registros atualizados.<br />- Organizar e manter a arrumação do estoque, garantindo fácil acesso aos materiais.<br />- Realizar inventários periódicos e contagens cíclicas de produtos.<br />- Assegurar que as condições de armazenamento estejam de acordo com as normas de segurança e qualidade.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Realizar a recepção, conferência e armazenagem de produtos.<br />- Controlar a entrada e saída de mercadorias, mantendo registros atualizados.<br />- Organizar e manter a arrumação do estoque, garantindo fácil acesso aos materiais.<br />- Realizar inventários periódicos e contagens cíclicas de produtos.<br />- Assegurar que as condições de armazenamento estejam de acordo com as normas de segurança e qualidade.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />- Ensino Médio completo<br />- Experiência anterior em atividades de armazenamento e controle de estoque<br />- Conhecimento em informática e utilização de sistemas de gerenciamento de estoque<br /><br /><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Plano de Saúde.</li><li>Plano odontológico.</li><li>Vale Transporte.</li><li>Seguro de vida.</li><li>Vale Alimentação.</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/trabalheconoscogrupocanopus/3513/estoquista?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[2073549]]></companyId>
-    <city><![CDATA[Pontes e Lacerda]]></city>
-    <state><![CDATA[Mato Grosso]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[f7d5e347-db2d-49d5-8381-583d16483e5c]]></partnerJobId>
     <partnerRequisitionId><![CDATA[f7d5e347-db2d-49d5-8381-583d16483e5c]]></partnerRequisitionId>
     <company><![CDATA[Grupo Canopus]]></company>
@@ -36902,6 +36922,46 @@ alta performance, esta vaga é para você! Vamos conversar? <br /><br /><b>Resp
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[d960dd9f-1920-470a-8318-d844677eac1e]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[d960dd9f-1920-470a-8318-d844677eac1e]]></partnerRequisitionId>
+    <company><![CDATA[Delta Sucroenergia]]></company>
+    <title><![CDATA[Técnico de Enfermagem do Trabalho]]></title>
+    <posterEmail><![CDATA[giovanna.esmeralda@deltasucroenergia.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />A Delta Sucroenergia está em busca de um(a) profissional engajado(a) para se juntar à nossa equipe! Se você é apaixonado(a) pelo agronegócio, tem experiência na função e busca um ambiente de trabalho dinâmico e desafiador, essa pode ser a oportunidade ideal para você. Vem ser Delta!<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar atividades de assistência à saúde e primeiros socorros sob a orientação do enfermeiro e médico do trabalho;</li><li>Auxiliar nas rotinas do setor;</li><li>Realização e Planejamento de exames sejam eles admissionais, mudança de função e periódicos;</li><li>Auxiliar no desenvolvimento de Campanhas de Saúde;</li><li>Auxiliar no agendamento de consultas médicas e assistências;</li><li>Atender as demandas e necessidades dos colaboradores relacionados a prevenção e promoção de Saúde de modo a garantir o cumprimento da Norma Regulamentadora NR7;</li><li>Atendimentos e acompanhamentos em situações de acidente do trabalho;</li><li>Realizar inspeções de Saúde nas áreas.</li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Técnico em Enfermagem (será um diferencial obter especialização em Enfermagem do Trabalho);</li><li>Primeiros Socorros;</li><li>Conhecimento em Informática (pacote office será um diferencial);</li><li>Desejável Conhecimento no Sistema Totvs (RM) módulo Saúde e Segurança;</li><li>Possuir CNH- Categoria B (Desejável Habilitação para veículo de emergência);</li><li>Residir em: Conceição das Alagoas ou Uberaba;</li><li>Disponibilidade para Trabalhar em Regime de Turno.</li></ul><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Remuneração Competitiva</li><li>Vale Alimentação</li><li>Plano de Saúde </li><li>Plano Odontológico</li><li>Refeitório</li><li>Transporte Fretado</li><li>Convênio com farmácias, universidades e clubes</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasdelta/2314/tecnico-de-enfermagem-do-trabalho?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[2796119]]></companyId>
+    <city><![CDATA[Conceição das Alagoas]]></city>
+    <state><![CDATA[Minas Gerais]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[86bd7248-ad63-4ee9-b979-e1883dcf46d4]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[86bd7248-ad63-4ee9-b979-e1883dcf46d4]]></partnerRequisitionId>
+    <company><![CDATA[Delta Sucroenergia]]></company>
+    <title><![CDATA[Técnico de Segurança do Trabalho]]></title>
+    <posterEmail><![CDATA[giovanna.esmeralda@deltasucroenergia.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />A Delta Sucroenergia está em busca de um(a) profissional engajado(a) para se juntar à nossa equipe! Se você é apaixonado(a) pelo agronegócio, tem experiência na função e busca um ambiente de trabalho dinâmico e desafiador, essa pode ser a oportunidade ideal para você. Vem ser Delta!<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realização das integrações de segurança de colaboradores próprios e terceiros;</li><li>Realização de DDS's nos setores conforme cronograma;</li><li>Realizar treinamentos obrigatórios (NR's);</li><li>Realizar inspeção mensal de extintores de incêndio e hidrantes nas áreas conforme dimensionamento;</li><li>Realizar inspeção em alojamentos das empresas terceiras;</li><li>Realizar ou auxiliar no processo e gestão das CIPA e CIPATR da unidade.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Formação completa em técnico de segurança do trabalho e registro no MTE;</li><li>Conhecimento em Excel;</li><li>Residir em Conceição das Alagoas, Conquista, Delta, Igarapava, Conquista ou Uberaba;</li><li>Habilitação categoria B;</li><li>Conhecimento no setor de Segurança do Trabalho.</li><li>Disponibilidade para Trabalhar em Regime de Turno</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Remuneração Competitiva</li><li>Vale Alimentação</li><li>Plano de Saúde </li><li>Plano Odontológico</li><li>Refeitório</li><li>Transporte Fretado</li><li>Convênio com farmácias, universidades e clubes</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasdelta/2312/tecnico-de-seguranca-do-trabalho?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[2796119]]></companyId>
+    <city><![CDATA[Conceição das Alagoas]]></city>
+    <state><![CDATA[Minas Gerais]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[57add3d0-c7c6-4a95-99db-a9ad66564a00]]></partnerJobId>
     <partnerRequisitionId><![CDATA[57add3d0-c7c6-4a95-99db-a9ad66564a00]]></partnerRequisitionId>
     <company><![CDATA[Delta Sucroenergia]]></company>
@@ -37499,6 +37559,26 @@ alta performance, esta vaga é para você! Vamos conversar? <br /><br /><b>Resp
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasdelta/1341/banco-de-talentos-agua-comprida?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[2796119]]></companyId>
     <city><![CDATA[Conceição das Alagoas]]></city>
+    <state><![CDATA[Minas Gerais]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[62558700-f42a-4856-9594-4cafdc8113e0]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[62558700-f42a-4856-9594-4cafdc8113e0]]></partnerRequisitionId>
+    <company><![CDATA[Delta Sucroenergia]]></company>
+    <title><![CDATA[Técnico de Segurança do Trabalho]]></title>
+    <posterEmail><![CDATA[kauany.cardoso@deltasucroenergia.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />A Delta Sucroenergia está em busca de um(a) profissional engajado(a) para se juntar à nossa equipe! Se você é apaixonado(a) pelo agronegócio, tem experiência na função e busca um ambiente de trabalho dinâmico e desafiador, essa pode ser a oportunidade ideal para você. Vem ser Delta!<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realização das integrações de segurança de colaboradores próprios e terceiros;</li><li>Realização de DDS's nos setores conforme cronograma;</li><li>Realizar treinamentos obrigatórios (NR's);</li><li>Realizar inspeção mensal de extintores de incêndio e hidrantes nas áreas conforme dimensionamento;</li><li>Realizar inspeção em alojamentos das empresas terceiras;</li><li>Realizar ou auxiliar no processo e gestão das CIPA e CIPATR da unidade.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Formação completa em técnico de segurança do trabalho e registro no MTE;</li><li>Conhecimento em Excel;</li><li>Residir em Conquista, Delta, Igarapava, Conquista ou Uberaba;</li><li>Habilitação categoria B;</li><li>Conhecimento no setor de Segurança do Trabalho.</li><li>Disponibilidade para Trabalhar em Regime de Turno</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Remuneração Competitiva</li><li>Vale Alimentação</li><li>Plano de Saúde </li><li>Plano Odontológico</li><li>Refeitório</li><li>Transporte Fretado</li><li>Convênio com farmácias, universidades e clubes</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasdelta/2313/tecnico-de-seguranca-do-trabalho?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[2796119]]></companyId>
+    <city><![CDATA[Delta]]></city>
     <state><![CDATA[Minas Gerais]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
@@ -40650,6 +40730,26 @@ informática básica<br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Depr
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[81b5a0ef-79a5-4c42-a32e-ba244291bfbc]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[81b5a0ef-79a5-4c42-a32e-ba244291bfbc]]></partnerRequisitionId>
+    <company><![CDATA[Grupo EP]]></company>
+    <title><![CDATA[Analista de Contas a Pagar Júnior]]></title>
+    <posterEmail><![CDATA[paola.baptista@eptv.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Atuar na área Financeira apoiando o controle e a execução das rotinas de contas a pagar, garantindo a pontualidade dos pagamentos. Auxiliar na conciliação bancária, na organização de documentos e no atendimento a fornecedores, clientes internos e auditorias, contribuindo para a conformidade dos processos e o desenvolvimento técnico junto à equipe.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Processar contas a pagar, realizando conferência de notas fiscais e boletos, lançamentos no sistema e agendamento de pagamentos dentro dos prazos;</li><li>Apoiar a conciliação bancária diária e mensal, identificando divergências e realizando ajustes sob supervisão;</li><li>Controlar e arquivar documentos financeiros e comprovantes, garantindo fácil acesso para consultas;</li><li>Atender fornecedores e clientes internos para esclarecer dúvidas sobre prazos, e pagamentos;</li><li>Alinhar informações financeiras com as áreas contábil e fiscal para os fechamentos mensais e registros contábeis;</li><li>Dar suporte a auditorias internas e externas, reunindo extratos, documentos e relatórios solicitados;</li><li>Elaborar relatórios e controles básicos de programação financeira;</li><li>Validar a exatidão dos dados inseridos no sistema financeiro, evitando erros de pagamento, juros ou multas;</li><li>Manter-se atualizado quanto às tendências, ferramentas e recursos da área;</li><li>Identificar oportunidades de melhoria nas rotinas financeiras e propor automações, utilizando ferramentas de Inteligência Artificial e recursos do Excel para ganhar agilidade, reduzir retrabalho e minimizar erros;</li><li>Executar outras atividades correlatas a critério da liderança imediata.</li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Superior em andamento ou completo em Administração, Ciências Contábeis, Economia, Gestão Financeira ou áreas correlatas.</li></ul><br /><br /><b>Benefícios</b><br /><br /><li>Convênio Médico;</li><li>Convênio Odontológico;</li><li>Seguro de Vida;</li><li>Vale Refeição e/ou Restaurante;</li><li>Vale Transporte;</li><li>Programa de Bem-Estar;</li><li>Day Off de Aniversário;</li><li>Licença Maternidade e Paternidade estendida;</li><li>Wellhub.</li>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/talentosgrupoep/358/analista-de-contas-a-pagar-junior?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[58795]]></companyId>
+    <city><![CDATA[Campinas]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[fad8bbf7-1776-4f7b-8da0-803342a4a0a6]]></partnerJobId>
     <partnerRequisitionId><![CDATA[fad8bbf7-1776-4f7b-8da0-803342a4a0a6]]></partnerRequisitionId>
     <company><![CDATA[Grupo EP]]></company>
@@ -41777,26 +41877,6 @@ Abono de final de ano]]></description>
     <posterEmail><![CDATA[recrutamento.rg@bianchinisa.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Profissional responsável por executar atividades técnicas na sua área de atuação, realizando manutenções preventivas e corretivas em máquinas, equipamentos e veículos. Atua no controle, calibração e conservação de ferramentas e materiais, além de preparar e registrar documentos necessários ao funcionamento da área. Deve seguir rigorosamente as normas de segurança, utilizar os equipamentos de proteção, manter o ambiente de trabalho limpo e organizado e garantir que todas as atividades estejam em conformidade com as Boas Práticas de Fabricação (BPF).<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Executar atividades técnicas de acordo com sua área de atuação- Identificar necessidades e realizar manutenção preventiva e corretiva de máquinas, equipamentos e veículos<br />- Controlar, regular, calibrar e conservar ferramentas, equipamentos e materiais<br />- Preparar, conferir e registrar dados e documentos necessários ao funcionamento da área<br />- Especificar e solicitar materiais<br />- Seguir normas de segurança do trabalho e usar os equipamentos de proteção<br />- Zelar pela limpeza e conservação do ambiente de trabalho<br />- Atuar conforme as Boas Práticas de Fabricação<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />- Ensino Médio/Técnico completo, preferencialmente em Mecânica<br />- Desejável experiencia de 1 ano na função<br />- Foco, atenção a detalhes e organização- Disponibilidade para trabalhar em turno 4x2 <br /><br /><br /><b>Benefícios</b><br /><br />• Assistência médica<br />• Vale-alimentação<br />• Refeitório no local<br />• Transporte fretado]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bianchinivagas/305/tecnico-de-manutencao-pl?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[1352906]]></companyId>
-    <city><![CDATA[Rio Grande]]></city>
-    <state><![CDATA[Rio Grande do Sul]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[5dd72826-540d-4126-8580-9177cab5ffaf]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[5dd72826-540d-4126-8580-9177cab5ffaf]]></partnerRequisitionId>
-    <company><![CDATA[Bianchini]]></company>
-    <title><![CDATA[Técnico de Manutenção Jr]]></title>
-    <posterEmail><![CDATA[recrutamento.rg@bianchinisa.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de profissionais motivados e comprometidos para se juntarem à nossa equipe.Se você é uma pessoa que gosta de desafios e busca crescer profissionalmente, essa pode ser a oportunidade perfeita para você. Neste cargo, você terá a chance de desenvolver suas habilidades, aprender com profissionais experientes e contribuir para projetos empolgantes. <br />Se você é proativo, possui espírito de equipe e está em busca de novos desafios, venha fazer parte do nosso time. <br />Aplique agora e Faça parte dessa jornada de crescimento e sucesso!<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />Executar atividades técnicas de acordo com a sua área de atuação; Identificar a necessidade e realizar manutenção preventiva e corretiva de máquinas, equipamentos e veículos, de acordo com sua área de atuação; Controlar, preservar, regular, calibrar e manter em bom estado de conservação as ferramentas, equipamentos e materiais da Empresa; Preparar, receber, controlar, conferir e registrar dados e documentos necessários ao funcionamento da sua área de atuação e da Bianchini; Especificar e solicitar a compra de materiais; Realizar suas atividades de acordo com as normas de segurança do trabalho; Utilizar os equipamentos de proteção individual e coletivos recomendados na sua área de atuação, orientando os colegas sobre a importância do uso dos mesmos; Zelar pela limpeza e conservação da sua área de trabalho; Realizar suas atividades em consonância com as normas e procedimentos de Boas Práticas de Fabricação.<br /><br /><b>Requisitos e qualificações</b><br /><br />Ensino Médio/Técnico completo ou cursando em Mecânica e/ou cursos profissionalizantes na área. Experiência desejável - 2 anos como Auxiliar de Manutenção ou em função correlata no mercado. Aplicação correta dos conhecimentos exigidos pela natureza do trabalho. Habilidade para executar tarefas que exijam destreza manual.<br /><br /><b>Benefícios</b><br /><br />• Assistência médica<br />• Vale-alimentação<br />• Refeitório no local<br />• Transporte fretado]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bianchinivagas/304/tecnico-de-manutencao-jr?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[1352906]]></companyId>
     <city><![CDATA[Rio Grande]]></city>
     <state><![CDATA[Rio Grande do Sul]]></state>
@@ -54450,6 +54530,26 @@ Conhecimentos
     <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[4866c5cb-58cd-4c70-b3d4-83c922b11cf4]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[4866c5cb-58cd-4c70-b3d4-83c922b11cf4]]></partnerRequisitionId>
+    <company><![CDATA[BRAM OFFSHORE]]></company>
+    <title><![CDATA[Coordenador de Sustentabilidade]]></title>
+    <posterEmail><![CDATA[beatriz.santana@chouest.com]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um Coordenador de Sustentabilidade para coordenar as iniciativas ambientais, sociais e de governança (ESG) da companhia, garantindo a conformidade com requisitos legais e regulatórios, o desenvolvimento de projetos socioambientais e o acompanhamento dos indicadores estratégicos da área.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Coordenar as iniciativas e projetos de sustentabilidade da companhia, garantindo alinhamento com a estratégia corporativa</li><li>Coordenar e analisar as demandas de PCP da frota mensalmente</li><li>Coordenar a elaboração anual do inventário do GHG e certificação do mesmo</li><li>Coordenar a elaboração anual e realizar a entrega do RAPP (Relatório de Atividades Potencialmente Poluidoras) ao IBAMA</li><li>Monitorar e acompanhar as iniciativas e relatórios de controle de espécies invasoras (PPCEX) da frota</li><li>Planejar, desenvolver e acompanhar projetos socioambientais e avaliar sua viabilidade técnica e operacional</li><li>Promover e fortalecer a cultura de sustentabilidade corporativa por meio de programas, campanhas e treinamentos internos</li><li>Coordenar e acompanhar as iniciativas relacionadas aos pilares Ambientais, Sociais e de Governança (ASG)</li><li>Consolidar e acompanhar planos de ação relacionados às metas ASG estabelecidas pela companhia</li><li>Monitorar e analisar indicadores de sustentabilidade, elaborando relatórios gerenciais e de desempenho</li><li>Mapear riscos, oportunidades e gaps relacionados à sustentabilidade e propor melhorias</li><li>Acompanhar e orientar os grupos de trabalho internos ligados às iniciativas ASG</li><li>Apoiar a comunicação e o engajamento interno e externo das ações de sustentabilidade</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Superior Completo em <b>Biologia</b>, Engenharia Ambiental, Gestão Ambiental ou áreas correlatas</li><li>Experiência no segmento de óleo e gás ou offshore</li><li>Inglês Avançado</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Plano de Saúde e Odontológico, extensivo aos dependentes</li></ul><br /><br /><ul><li>Vale Alimentação/ Refeição</li></ul><br /><br /><ul><li>Vale Transporte</li></ul><br /><br /><ul><li>Previdência Privada</li></ul><br /><br /><ul><li>Plataforma de cursos online para todos os colaboradores</li></ul><br /><br /><ul><li>Plataforma para apoiar no cuidado a saúde mental</li></ul><br /><br /><ul><li>Benefício de Academias e Plataforma de Incentivo a rotina saudável</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/bramoffshore/345/coordenador-de-sustentabilidade?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[5672510]]></companyId>
+    <city><![CDATA[Rio de Janeiro]]></city>
+    <state><![CDATA[Rio de Janeiro]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[21db0934-5eff-41c0-a71a-f55cb864742b]]></partnerJobId>
     <partnerRequisitionId><![CDATA[21db0934-5eff-41c0-a71a-f55cb864742b]]></partnerRequisitionId>
     <company><![CDATA[BRAM OFFSHORE]]></company>
@@ -57124,26 +57224,6 @@ materiais e ambiente de trabalho.<br /><br /><b>Requisitos e qualificações</b>
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[cdd547ae-f019-4c8d-b3b1-ae7f145996e3]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[cdd547ae-f019-4c8d-b3b1-ae7f145996e3]]></partnerRequisitionId>
-    <company><![CDATA[Liga Álvaro Bahia Contra a Mortalidade Infantil - LABCMI]]></company>
-    <title><![CDATA[ENFERMEIRO DO TRABALHO | HEC]]></title>
-    <posterEmail><![CDATA[julio.silva@labcmi.org.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Oportunidade para atuar como Enfermeiro do Trabalho, na unidade do Hospital Estadual da Criança (HEC), em Feira de Santana.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />Realizar lançamentos e registros das atividades e procedimentos executados no Serviço de Medicina Ocupacional. Acompanhar o estado de saúde dos trabalhadores, levantando informações sobre doenças ocupacionais, lesões, doenças epidemiológicas, absenteísmo e afastamentos previdenciários. Organizar a agenda de atendimento do médico do trabalho e acompanhar a realização de exames complementares e consultas ocupacionais. Realizar atividades inerentes à sua função quando solicitadas pelo superior imediato, de acordo com a necessidade da instituição.<br /><br /><b>Requisitos e qualificações</b><br /><br />Superior Completo em Enfermagem e Pós-graduação em Enfermagem do Trabalho.<br /><br /><b>Benefícios</b><br /><br />* Plano de saúde e odontológico; <br />* Refeitório na unidade<br />* Total Pass; <br />* Day Off no aniversário; <br />* Desconto em redes de farmácias;<br />* Desconto em cursos de graduação e pós-graduação.<br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/labcmicarreira/4897/enfermeiro-do-trabalho-hec?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[24910672]]></companyId>
-    <city><![CDATA[Feira de Santana]]></city>
-    <state><![CDATA[Bahia]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[c9b5eed4-8334-4a92-9483-c1065cc1d200]]></partnerJobId>
     <partnerRequisitionId><![CDATA[c9b5eed4-8334-4a92-9483-c1065cc1d200]]></partnerRequisitionId>
     <company><![CDATA[Liga Álvaro Bahia Contra a Mortalidade Infantil - LABCMI]]></company>
@@ -58884,6 +58964,45 @@ para o cliente e crescimento sustentável para o negócio.<br /><br /><b>Respons
     <companyId><![CDATA[1204811]]></companyId>
     <city><![CDATA[Rio de Janeiro]]></city>
     <state><![CDATA[Rio de Janeiro]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[ad93e155-6d83-478e-bc96-ef933c34ef8f]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[ad93e155-6d83-478e-bc96-ef933c34ef8f]]></partnerRequisitionId>
+    <company><![CDATA[Pensalab]]></company>
+    <title><![CDATA[COORDENADOR VENDAS (EQUIPAMENTOS LABORATORIO E ONLINE)]]></title>
+    <posterEmail><![CDATA[thiago.jose@pensalab.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Coordenar a equipe comercial de Pós-Venda da Pensalab, sendo responsável pelo desenvolvimento de negócios relacionados à comercialização de peças, consumíveis, serviços técnicos e contratos de manutenção de equipamentos de instrumentação analítica. Atuar estrategicamente na expansão da receita recorrente, maximização do potencial da base instalada, fidelização dos clientes e crescimento sustentável da área, garantindo excelência comercial e integração com a Assistência Técnica.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><strong>Gestão comercial e liderança</strong><ul><li>Coordenar, desenvolver e acompanhar a equipe de vendedores de Pós-Venda.</li><li>Estabelecer metas individuais e coletivas, acompanhando indicadores de desempenho e produtividade.</li><li>Realizar reuniões periódicas de acompanhamento comercial, pipeline e forecast de vendas.</li><li>Desenvolver estratégias para aumento da conversão de propostas comerciais.</li><li>Acompanhar negociações estratégicas, apoiando os vendedores no fechamento de negócios.</li><li>Desenvolver competências técnicas e comerciais da equipe.</li></ul><strong>Contratos de manutenção e serviços</strong><ul><li>Desenvolver estratégias para comercialização de contratos de manutenção preventiva e corretiva.</li><li>Ampliar a cobertura de contratos de manutenção sobre a base instalada.</li><li>Gerenciar a carteira de contratos, acompanhando vencimentos, reajustes, renovações e oportunidades de expansão.</li><li>Desenvolver novos modelos de contratos e pacotes de serviços, considerando as necessidades dos clientes.</li><li>Avaliar a rentabilidade dos contratos em conjunto com a Assistência Técnica.</li><li>Identificar oportunidades de geração de receita recorrente.</li></ul><strong>Desenvolvimento de mercado e base instalada</strong><ul><li>Estruturar ações comerciais proativas para venda de peças, consumíveis e serviços.</li><li>Mapear o potencial de negócios da base instalada por cliente, segmento, fabricante e equipamento.</li><li>Desenvolver estratégias de recuperação de clientes inativos.</li><li>Identificar oportunidades de cross-selling e up-selling.</li><li>Realizar visitas a clientes estratégicos, fortalecendo o relacionamento comercial.</li><li>Desenvolver campanhas comerciais em conjunto com a área de Marketing.</li></ul><strong>Gestão de processos e resultados</strong><ul><li>Garantir a utilização adequada do CRM e a qualidade das informações comerciais.</li><li>Acompanhar faturamento, margem de contribuição, carteira de pedidos e rentabilidade.</li><li>Desenvolver e implementar melhorias nos processos comerciais de Pós-Venda.</li><li>Atuar de forma integrada com as áreas de Assistência Técnica, Comercial de Equipamentos, Logística e Suprimentos.</li><li>Contribuir para o planejamento de estoque de peças e consumíveis, considerando a demanda e a base instalada.</li><li>Elaborar relatórios gerenciais e apresentações de resultados para a Diretoria.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Formação superior em gestão de liderança de equipes comerciais B2B;</li><li>Experiência na comercialização de serviços, peças de reposição e contratos de manutenção, será diferencial ter atuado com Petrobras;</li><li>Conhecimento de técnicas de negociação e gestão de indicadores comerciais;</li><li>Experiência com ferramentas de CRM e gestão de pipeline;</li><li>Capacidade analítica e visão de negócios;</li><li>Disponibilidade para viagens;</li><li>Experiência no mercado de instrumentação analítica, automação industrial ou equipamentos de laboratório e processo;</li><li>Conhecimento dos segmentos de óleo e gás, petroquímico, mineração, alimentos e bebidas, farmacêutico e químico;</li><li>Experiência na estruturação de negócios de receita recorrente;</li><li>Conhecimento de contratos de manutenção de equipamentos de alta complexidade tecnológica;</li><li>Inglês intermediário ou avançado - contato com fornecedores internacionais.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul>
+ <li>Jornada de trabalho:
+     Hibrida;</li>
+ <li>Vale Alimentação/Refeição -
+     R$: 1.090,00</li>
+ <li>Plano de Saúde;</li>
+ <li>Plano Odontológico;</li>
+ <li>Seguro de Vida;</li>
+ <li>Vale transporte;</li>
+ <li>Day Off de aniversário;</li>
+ <li>Wellhub;</li>
+ <li>Política parental (Empresa
+     Cidadã);</li>
+ <li>Participação nos Resultados;</li>
+ <li>Vacina da gripe;</li>
+ <li>Gift de Natal.</li>
+ <li><b>Local de
+     trabalho:
+</b>     Perdizes / próximo metro Barra Funda</li>
+</ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/pensalab/158/coordenador-vendas-equipamentos-laboratorio-e-online?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[1204811]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
+    <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
@@ -60682,6 +60801,26 @@ Comprometimento, responsabilidade e atenção no trânsito.</li><br /><br /><b>B
           <amount><![CDATA[1769.57]]></amount>
           <currencyCode>BRL</currencyCode>
         </highEnd>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[5c9c198e-4d0d-4e95-a0df-8e81d6ff821a]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[5c9c198e-4d0d-4e95-a0df-8e81d6ff821a]]></partnerRequisitionId>
+    <company><![CDATA[Auto Peças Padre Cicero]]></company>
+    <title><![CDATA[VENDEDOR - FORTALEZA]]></title>
+    <posterEmail><![CDATA[kairo.nascimento@pecicero.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um <b>Vendedor </b>para atuar no atendimento especializado e na conversão de vendas da loja. O profissional será responsável por identificar as necessidades dos clientes, interpretar catálogos técnicos e montar orçamentos precisos. Seu foco será o acompanhamento de metas, a fidelização da carteira de clientes e a oferta de soluções que aumentem o ticket médio, garantindo um atendimento ágil e de confiança no balcão e canais digitais.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Atendimento a clientes, oferecendo informações sobre produtos e serviços.<br />- Prospecção de novos clientes e mercados.<br />- Auxílio na identificação das necessidades dos clientes para propor soluções adequadas.<br />- Realização de vendas diretas e acompanhar o fechamento de negócios.<br />- Elaboração de orçamentos e propostas comerciais.<br />- Manutenção do relacionamento com clientes, realizando follow-up e fidelização.<br />- Participação em ações de merchandising e promoção de vendas.<br />- Acompanhamento de indicadores de vendas e metas estabelecidas.<br />- Colaboração com as equipes de marketing e logística para garantir a satisfação do cliente.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />- Ensino médio completo.<br />- Experiência comprovada em vendas.<br />- Habilidade de negociação e persuasão.<br />- Capacidade de trabalhar em equipe.<br />- Boa comunicação verbal e escrita.<br />- Facilidade em lidar com metas e resultados.<br />- Conhecimento básico em informática e ferramentas de vendas.<br />- Organização e autogerenciamento.<br /><br /><br /><b>Benefícios</b><br /><br />Faixa Salarial a combinar.<br />Regime de contratação - CLT<br /><br /><br /><b>Benefícios:</b><ul><li><b>Vale Transporte</b> </li><li><b>Vale Refeição</b> </li><li><b>Plano de Saúde </b></li><li><b>Plano Odontológico</b> </li><li><b>Descontos em farmácias</b> </li><li><b>Incentivo à educação</b>, com apoio para cursos e capacitações</li><li><b>Incentivo à saúde</b>, com acesso ao programa Total Pass (academias)</li><li><b>Cartão Libercard</b>, com vantagens exclusivas para compras e serviços</li></ul><br /><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagaspecicero/95/vendedor-fortaleza?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[24859610]]></companyId>
+    <city><![CDATA[Fortaleza]]></city>
+    <state><![CDATA[Ceará]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
         <period><![CDATA[MONTHLY]]></period>
         <type><![CDATA[BASE_SALARY]]></type>
       </salary>
@@ -79667,6 +79806,26 @@ Disponibilidade para deslocamentos entre unidades, quando necessário.</li></ul>
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[ed5f8575-40a1-4dee-9a18-6862b4c0e58b]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[ed5f8575-40a1-4dee-9a18-6862b4c0e58b]]></partnerRequisitionId>
+    <company><![CDATA[Colégio GGE]]></company>
+    <title><![CDATA[PROFESSOR (a) FILOSOFIA - 2027]]></title>
+    <posterEmail><![CDATA[selecaorh3@ggeweb.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Se você é apaixonado(a) por ensinar e deseja impactar a vida de estudantes através do conhecimento, temos uma excelente oportunidade para você! Estamos em busca de profissionais comprometidos(as) e motivados(as) para se juntar ao nosso time. Venha fazer parte de uma equipe que busca transformar o ensino e inspirar os alunos a alcançarem seus objetivos.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Avaliar o desempenho dos alunos de forma contínua e fornecer feedback construtivo.<br /> - Desenvolver atividades extracurriculares que complementem a aprendizagem.<br /> - Colaborar com colegas e equipes pedagógicas para o aprimoramento do ensino.<br /> - Manter-se atualizado sobre as novas metodologias de ensino e as diretrizes educacionais.<br /> - Promover a disciplina e o respeito mútuo entre os alunos.<br /> - Participar de reuniões e eventos da instituição para contribuir com a comunidade escolar.<br /> - Registrar e organizar a documentação pedagógica, como planos de aula e avaliações.<br /> - Estimular o interesse dos alunos pela aprendizagem e pelo conhecimento.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />- Formação superior em Filosofia ou áreas correlatas.<br /> - Experiência prévia em docência ou atividades pedagógicas.<br /> - Domínio de teorias filosóficas e capacidade de análise crítica.<br /> <br /><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasgge/331/professor-a-filosofia-2027?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[84804947]]></companyId>
+    <city><![CDATA[João Pessoa]]></city>
+    <state><![CDATA[Paraíba]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[3505cad1-04fd-463a-8bab-48baf5b73962]]></partnerJobId>
     <partnerRequisitionId><![CDATA[3505cad1-04fd-463a-8bab-48baf5b73962]]></partnerRequisitionId>
     <company><![CDATA[Colégio GGE]]></company>
@@ -82712,26 +82871,6 @@ contribuir para o nosso sucesso coletivo.<br /><br /><b>Responsabilidades e atri
     <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[88ade8ee-f861-4162-9344-1b9663c872f9]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[88ade8ee-f861-4162-9344-1b9663c872f9]]></partnerRequisitionId>
-    <company><![CDATA[E-inscrição Tecnologia e Inovação]]></company>
-    <title><![CDATA[Gerente de Marketing Sênior (Remoto)]]></title>
-    <posterEmail><![CDATA[people@e-inscricao.com]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />A E-inscrição é uma empresa de tecnologia que ajuda igrejas, ministérios e organizadores de eventos cristãos a gerenciar inscrições e vender ingressos. Buscamos uma pessoa para liderar o Marketing com duas responsabilidades centrais: gerar demanda qualificada de forma contínua para o time comercial e liderar a estratégia da E-inscrição.A principal missão da posição é fazer com que mais organizadores com potencial de se tornar clientes conheçam a E-inscrição, se interessem pela plataforma e avancem para uma conversa comercial. Isso envolve assumir metas de geração de leads e oportunidades, identificar os canais com melhor retorno e acompanhar, junto com Growth e Vendas, quantos desses contatos se tornam clientes e quanta receita geram para a empresa.<br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Construir o plano de geração de demanda a partir das metas de vendas, definindo quantos leads qualificados e oportunidades cada canal precisa gerar, em quais prazos e com qual investimento.</li><li>Liderar a estratégia de marketing da E-inscrição e integrar as frentes de geração de demanda, eventos, redes sociais, conteúdo, design e produção de vídeo para fortalecer a marca e gerar oportunidades comerciais.</li><li>Liderar campanhas de aquisição por meio de mídia paga, conteúdo, busca orgânica, e-mail, indicações, parcerias e eventos, com mensagens direcionadas aos diferentes perfis de organizadores.</li><li>Desenvolver páginas de campanha, formulários e fluxos de nutrição para captar contatos e manter o relacionamento com organizadores que estejam planejando seus próximos eventos.</li><li>Definir com Growth os critérios de qualificação e a passagem dos leads para o Comercial. Ouvir o retorno de quem faz a abordagem e ajustar as campanhas conforme o perfil e o interesse dos contatos recebidos.</li><li>Acompanhar semanalmente o volume de leads qualificados, o custo por lead e por oportunidade, as conversões em reuniões e vendas e a receita gerada por canal. Identificar desvios e agir quando os resultados ficarem abaixo da meta.</li></ul><ul><li>Liderar o calendário de eventos próprios da E-inscrição e definir, junto à liderança, em quais congressos, feiras e encontros do segmento a empresa deve participar.</li><li>Fazer dos eventos um canal de geração de demanda. Antes de cada ação, definir quais organizadores queremos alcançar e preparar, com o Comercial, os convites, a abordagem e o agendamento de conversas.</li><li>Conduzir o pós-evento com Growth e Vendas, garantindo que os contatos sejam registrados no CRM e recebam acompanhamento. Avaliar cada iniciativa pelo investimento, pelas oportunidades abertas, pelos negócios fechados e pelos aprendizados para a próxima edição.</li></ul><ul><li>Liderar e desenvolver o time de Marketing, definir prioridades, distribuir o orçamento entre canais e eventos e acompanhar a qualidade das entregas.</li><li>Fortalecer o posicionamento da E-inscrição no mercado cristão, traduzindo os diferenciais da plataforma em mensagens relevantes para igrejas, ministérios e produtores de eventos.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Experiência em liderança de marketing B2B, com responsabilidade direta por metas de geração de leads qualificados e oportunidades comerciais.</li><li>Conhecimento do mercado cristão e experiência com eventos voltados a igrejas, ministérios ou organizadores desse segmento.</li><li>Histórico de campanhas de aquisição com resultados mensuráveis e capacidade de explicar como as decisões de marketing influenciaram a conversão e as vendas.</li><li>Domínio de CRM, automação de marketing e análise de funil para identificar gargalos e direcionar investimentos.</li><li>Experiência em gestão de equipe e atuação próxima a Growth, com capacidade de definir a estratégia e participar da execução.</li><li>Boa comunicação e sensibilidade para dialogar com o público cristão e compreender a realidade de quem organiza congressos, retiros e conferências.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Day-Off no seu aniversário</li><li>Descanso Remunerado de 20 dias úteis</li><li>Participe de iniciativas de bem-estar</li><li>Cresça conosco! Desenvolva sua trajetória profissional com nosso plano de carreira</li><li>Contratação PJ (Flexibilidade e autonomia)</li><li>Trabalho Remoto (com presença em alguns eventos)</li><li>Ações internas com premiações em dinheiro</li><li>Premiação trimestral de destaque da área</li><li>87% dos colaboradores satisfeitos com a liderança (Pesquisa anônima)</li><li>Headhunter (valor por indicação de colaborador que passar do período de experiência)</li><li>Wellhub (Gympass)</li><li>Onhappy (descontos em hotéis e passagens)</li><li>Seguro de vida</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/einscricao/47/gerente-de-marketing-senior-remoto?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[16255638]]></companyId>
-    <city><![CDATA[Barueri]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[bc685dcf-5b10-4cb5-8f2b-062fedd1f16f]]></partnerJobId>
     <partnerRequisitionId><![CDATA[bc685dcf-5b10-4cb5-8f2b-062fedd1f16f]]></partnerRequisitionId>
     <company><![CDATA[E-inscrição Tecnologia e Inovação]]></company>
@@ -82965,6 +83104,46 @@ sistemas de cadastro).<br /><br /><b>Benefícios</b><br /><br />- Vale Refeiçã
     <posterEmail><![CDATA[gabriela.araujo@ibatitude.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Ministrar aulas de artes integralmente no idioma inglês, planejando e desenvolvendo atividades pedagógicas adequadas aos diferentes níveis de aprendizagem dos alunos, com foco no desenvolvimento das habilidades e na promoção de um ambiente de aprendizagem dinâmico, estimulante e eficaz.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Ministrar aulas de artes 100% em inglês;<br />- Planejar e conduzir aulas de artes para alunos do Fundamental I, criando um ambiente de aprendizado estimulante e eficaz;<br />- Familiaridade com metodologias ativas de ensino;<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />- Formação superior completa em <b>Artes;</b><br />- Certificação de <b>proficiência em língua inglesa – nível mínimo B2;</b><br />- Excelente habilidade de comunicação na língua;<br />- Formação em Pedagodia ou Formação de Professores será um diferencial. <br /><br /><br /><b>Benefícios</b><br /><br />- Vale Transporte]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/carreirasiba/55/professor-a-artes-bilingue?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[13985838]]></companyId>
+    <city><![CDATA[Rio de Janeiro]]></city>
+    <state><![CDATA[Rio de Janeiro]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[2c94c17d-fa88-4856-9a96-809021f55abd]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[2c94c17d-fa88-4856-9a96-809021f55abd]]></partnerRequisitionId>
+    <company><![CDATA[IGREJA BATISTA ATITUDE]]></company>
+    <title><![CDATA[Almoxarife Sênior]]></title>
+    <posterEmail><![CDATA[annie.cardoso@ibatitude.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Se você é uma pessoa apaixonada por organização, desempenhando um papel fundamental na logística e armazenagem, temos uma oportunidade incrível esperando por você! Buscamos um profissional experiente em gestão de almoxarifados, que deseje fazer parte de uma equipe dinâmica e inovadora. Aqui, você encontrará um ambiente estimulante, onde terá a chance de desenvolver suas habilidades e contribuir para o sucesso da operação.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />Coordenar as rotinas de recebimento, conferência, armazenamento e distribuição de materiais, validando pedidos de compra, notas fiscais e produtos recebidos;<br />Registrar e acompanhar as movimentações de entrada e saída de materiais no TOTVS, garantindo a acuracidade entre o estoque físico e o sistema;<br />Gerenciar o controle patrimonial, incluindo tombamento, identificação, movimentação e acompanhamento dos bens permanentes;<br />Planejar e executar inventários periódicos, cíclicos e específicos para eventos, analisando divergências e propondo ações corretivas;<br />Monitorar níveis de estoque, itens críticos, consumo por categoria e necessidades de reposição;<br />Elaborar relatórios gerenciais e indicadores de estoque e patrimônio, apresentando resultados à gestão;<br />Orientar e supervisionar as atividades do Auxiliar de Almoxarife e dos jovens aprendizes, distribuindo tarefas e acompanhando a execução dos processos.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />Ensino superior completo ou cursando em Administração, Logística e áreas afins; <br />Experiência comprovada em almoxarifado e controle de estoque;<br />Experiência com controle e gestão de patrimônio;<br />Conhecimento intermediário do sistema TOTVS, especialmente em movimentações de estoque, relatórios e controle patrimonial;<br />Conhecimento em inventários, conferências e análise de divergências;<br />Experiência na orientação de equipes ou distribuição de atividades.<br /><br /><br /><b>Benefícios</b><br /><br />Vale Refeição;Vale transporte ou mobilidade;<br />Plano de saúde - Amil;<br />Plano de Odontológico;<br />Wellhub;<br />Seguro de vida;<br />Folga de aniversário. <br /><br /><br /><br /><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/carreirasiba/54/almoxarife-senior?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[13985838]]></companyId>
+    <city><![CDATA[Rio de Janeiro]]></city>
+    <state><![CDATA[Rio de Janeiro]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[57f56e2a-2a28-495b-9b44-1e1a32aaf5f2]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[57f56e2a-2a28-495b-9b44-1e1a32aaf5f2]]></partnerRequisitionId>
+    <company><![CDATA[IGREJA BATISTA ATITUDE]]></company>
+    <title><![CDATA[Professor(a) de Inglês Bilíngue]]></title>
+    <posterEmail><![CDATA[gabriela.araujo@ibatitude.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Ministrar aulas de inglês integralmente no idioma, planejando e desenvolvendo atividades pedagógicas adequadas aos diferentes níveis de aprendizagem dos alunos, com foco no desenvolvimento das habilidades linguísticas e na promoção de um ambiente de aprendizagem dinâmico, estimulante e eficaz.<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Ministrar aulas de inglês 100% em inglês;<br />- Planejar e conduzir aulas de inglês para alunos de diferentes níveis, criando um ambiente de aprendizado estimulante e eficaz;<br />- Familiaridade com metodologias ativas de ensino;<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />- Formação superior completa em <b>Pedagogia</b> ou <b>Letras – Português/Inglês</b>;<br />- Certificação de <b>proficiência em língua inglesa – nível mínimo C1;</b><br />- Excelente habilidade de comunicação na língua.<br /><br /><br /><b>Benefícios</b><br /><br />- Vale Transporte]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/carreirasiba/51/professor-a-de-ingles-bilingue?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[13985838]]></companyId>
     <city><![CDATA[Rio de Janeiro]]></city>
     <state><![CDATA[Rio de Janeiro]]></state>
@@ -87453,26 +87632,6 @@ Boa comunicação, capacidade analítica e facilidade para relacionamento com cl
     <companyId><![CDATA[11691971]]></companyId>
     <city><![CDATA[Benevides]]></city>
     <state><![CDATA[Pará]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[8f5ab94d-1682-4e21-b3b0-61ac1147f6ae]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[8f5ab94d-1682-4e21-b3b0-61ac1147f6ae]]></partnerRequisitionId>
-    <company><![CDATA[L'auto Cargo]]></company>
-    <title><![CDATA[Supervisor Operacional]]></title>
-    <posterEmail><![CDATA[a.clara.silva@lauto.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Está pronto(a) para dar o próximo passo na sua carreira? Temos uma oportunidade em um ambiente dinâmico, colaborativo e cheio de desafios! Se você é proativo(a), gosta de aprender e quer crescer junto com a nossa equipe, essa vaga é para você. <br /><br />Envie seu currículo e venha construir sua jornada de sucesso conosco!<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><li>Supervisionar as atividades operacionais da empresa, garantindo eficiência e qualidade nos processos.</li><li>Planejar e distribuir tarefas entre a equipe, assegurando cumprimento de prazos e metas.</li><li>Monitorar indicadores de desempenho (produtividade, custos, qualidade, segurança).</li><li>Implementar melhorias contínuas nos processos operacionais.</li><li>Garantir conformidade com normas internas, regulamentos e políticas de segurança.</li><li>Apoiar a integração entre áreas como logística, produção, manutenção e atendimento ao cliente.</li><li>Treinar e desenvolver colaboradores, promovendo engajamento e capacitação.</li><li>Elaborar relatórios gerenciais e apoiar a tomada de decisão da coordenação/gerência.</li><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Formação superior em Administração, Engenharia de Produção, Logística ou áreas correlatas (ou técnico com experiência sólida).</li><li>Experiência prévia em supervisão de operações ou liderança de equipes.</li><li>Conhecimento em indicadores de performance e ferramentas de gestão.</li><li>Organização, atenção aos detalhes e responsabilidade.</li><li>Excel Avançado.</li><li>Boa comunicação e habilidade de liderança.</li></ul><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Vale-transporte (opcional)</li><li>Vale Alimentação ou Refeição</li><li>Parceria com o SEST SENAT<br /></li><li>Parceria com farmácias, universidades e restaurantes.<br /></li><li>Possibilidade de Crescimento.</li></ul><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/oportunidadeslautocargo/291/supervisor-operacional?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[11691971]]></companyId>
-    <city><![CDATA[Conde]]></city>
-    <state><![CDATA[Paraíba]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
       <salary>
