@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Error><Code>SignatureDoesNotMatch</Code><Message>Access denied.</Message><Details>The request signature we calculated does not match the signature you provided. Check your Google secret key and signing method.</Details><StringToSign>GOOG4-RSA-SHA256
-20261226T010025Z
+20261226T015122Z
 20261226/auto/storage/goog4_request
-9cd351df7fbe482b4ada0013b94efcde2189426c31829c74d3d11598b9d32d8f</StringToSign><CanonicalRequest>GET
+a67925fa316af207b12e8c22c7a8d5bd86dece98b6f3a4dd4149f07edec4f6e6</StringToSign><CanonicalRequest>GET
 /rh-atracao-talentos-prd/Documents/ats-candidate/ats/c6092e14-9e36-4666-b3bc-89e6ba9e9ed6.xml
-X-Goog-Algorithm=GOOG4-RSA-SHA256&amp;X-Goog-Credential=rh-atracao-talentos-prd%40tab1784-service-53-322963.iam.gserviceaccount.com%2F20261226%2Fauto%2Fstorage%2Fgoog4_request&amp;X-Goog-Date=20261226T010025Z&amp;X-Goog-Expires=1800&amp;X-Goog-SignedHeaders=host
+X-Goog-Algorithm=GOOG4-RSA-SHA256&amp;X-Goog-Credential=rh-atracao-talentos-prd%40tab1784-service-53-322963.iam.gserviceaccount.com%2F20261226%2Fauto%2Fstorage%2Fgoog4_request&amp;X-Goog-Date=20261226T015122Z&amp;X-Goog-Expires=1800&amp;X-Goog-SignedHeaders=host
 host:storage.googleapis.com
 
 host
