@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <source>
-  <lastBuildDate>Wed, 30 Dec 2026 13:22:32 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 14:22:28 GMT</lastBuildDate>
   <publisherUrl>https://www.totvs.com/</publisherUrl>
   <publisher>TOTVS</publisher>
-  <expectedJobCount><![CDATA[4424]]></expectedJobCount>
+  <expectedJobCount><![CDATA[4425]]></expectedJobCount>
   <job>
     <partnerJobId><![CDATA[f65e9225-da86-4ef9-b0f0-0fb387125d35]]></partnerJobId>
     <partnerRequisitionId><![CDATA[f65e9225-da86-4ef9-b0f0-0fb387125d35]]></partnerRequisitionId>
@@ -1223,26 +1223,6 @@ Salário + Produtividade;</li></ul>]]></description>
     <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um profissional com perfil técnico, hands-on, generalista, elevada capacidade analítica e sólida experiência em infraestrutura e operações de Segurança da Informação.O profissional será responsável pela sustentação, administração, otimização e evolução operacional das soluções de segurança que protegem os ambientes computacionais da TOTVS Cloud.Deverá possuir autonomia para investigar problemas complexos, compreender as interdependências entre os diferentes componentes da infraestrutura, avaliar riscos e impactos, propor soluções e conduzir sua implementação de ponta a ponta.Esperamos um profissional com forte senso de ownership, capacidade de antecipar problemas, questionar processos existentes e transformar atividades operacionais em soluções padronizadas, automatizadas e escaláveis.Deverá atuar como referência técnica para os demais integrantes da equipe, apoiando decisões, disseminando conhecimento, revisando entregas e contribuindo para o desenvolvimento dos profissionais de menor senioridade.Trabalhará de forma integrada com as equipes de Arquitetura de Segurança, SOC, DevSecOps, Redes, Sistemas Operacionais, Virtualização, Hardware, Storage, Backup, Banco de Dados, SRE, Desenvolvimento e Nuvens Públicas.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Referência técnica: Atuar como referência técnica do time de SecOps Servidores, conduzindo demandas de alta complexidade, apoiando decisões técnicas e orientando profissionais de menor senioridade.</li><li>Sustentação e evolução de soluções de segurança: Garantir a disponibilidade, eficiência, escalabilidade, resiliência e efetividade das ferramentas de Segurança da Informação.</li><li>Administração avançada de EDR: Gerenciar e evoluir políticas, estratégias de atualização, cobertura, integridade e performance dos agentes de segurança, considerando a criticidade dos ambientes produtivos.</li><li>Administração avançada de Application Allowlisting: Avaliar e otimizar políticas de controle de execução, investigar bloqueios complexos e propor melhorias que equilibrem segurança e disponibilidade.</li><li>Administração e evolução de SIEM: Garantir a confiabilidade das integrações, fontes de logs, mecanismos de coleta, processamento e disponibilidade dos eventos de segurança, propondo melhorias na qualidade e cobertura das informações.</li><li>Administração de PAM e cofre de senhas: Sustentar e aprimorar os controles de gerenciamento de acessos privilegiados, credenciais e integrações.</li><li>Gestão estratégica de agentes de segurança: Definir estratégias operacionais de implantação, atualização, monitoramento e recuperação de agentes em ambientes de larga escala.</li><li>Troubleshooting avançado: Conduzir investigações de alta complexidade envolvendo sistemas operacionais, aplicações, redes, storage, virtualização e soluções de segurança.</li><li>Análise de causa raiz: Conduzir análises de problemas recorrentes e incidentes operacionais, identificando causas, fatores contribuintes e ações preventivas.</li><li>Apoio técnico à resposta a incidentes: Atuar em conjunto com o SOC na investigação e resolução de incidentes complexos, fornecendo suporte especializado e conduzindo ações técnicas de contenção e recuperação.</li><li>Gestão de mudanças críticas: Planejar, avaliar e conduzir mudanças de alta complexidade, considerando riscos, impactos, dependências, capacidade da infraestrutura, estratégias de implantação gradual e rollback.</li><li>Qualidade das entregas: Estabelecer critérios técnicos de validação, revisar entregas, identificar inconsistências e promover boas práticas para redução de falhas operacionais e retrabalho.</li><li>Automação e engenharia de segurança: Desenvolver soluções, scripts e workflows escaláveis para automatizar processos, reduzir atividades manuais e aumentar a capacidade operacional da equipe.</li><li>Inteligência artificial aplicada: Propor e implementar soluções baseadas em IA para análise de informações, troubleshooting, geração e revisão de scripts, documentação, automação e apoio às operações de segurança.</li><li>Integrações e orquestração: Desenvolver integrações entre plataformas de segurança, APIs REST, ferramentas de ITSM e plataformas de automação, como n8n ou equivalentes.</li><li>Segurança das automações: Garantir boas práticas de desenvolvimento, versionamento, tratamento de erros, proteção de credenciais, controle de acesso, rastreabilidade e validação das automações.</li><li>Melhoria contínua: Avaliar a efetividade dos controles de segurança, identificar riscos e oportunidades de evolução e propor planos de ação em conjunto com as áreas responsáveis.</li><li>Indicadores e métricas: Desenvolver e aprimorar indicadores relacionados à cobertura, disponibilidade, conformidade, performance e efetividade das soluções de segurança.</li><li>Gestão técnica de fornecedores: Conduzir escalonamentos críticos, discussões técnicas, análise de problemas e acompanhamento de planos de ação junto aos fabricantes.</li><li>Documentação e padronização: Desenvolver e revisar procedimentos operacionais, runbooks, padrões técnicos e bases de conhecimento.</li><li>Mentoria técnica: Compartilhar conhecimento, orientar profissionais de menor senioridade e contribuir para o desenvolvimento técnico e a autonomia da equipe.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><br /><ul><li>Experiência consolidada em Security Operations, Security Engineering, Segurança da Informação ou áreas correlatas.</li><li>Experiência avançada na administração e sustentação de soluções EDR/XDR/Allowlisting em ambientes produtivos (CrowdStrike Falcon, ThreatLocker).</li><li>CyberArk e soluções de Privileged Access Management.</li><li>Conhecimento dos princípios de Zero Trust, Defense in Depth, Least Privilege e redução da superfície de ataque.</li><li>Conhecimento de ameaças cibernéticas, técnicas de ataque e mecanismos de defesa.</li><li>Elastic Stack, agentes e infraestrutura de coleta de logs.</li><li>Public Cloud Provider - OCI, AWS, Azure ou GCP.</li></ul>Sistemas operacionais e infraestrutura<ul><li>Conhecimento avançado de administração, arquitetura e troubleshooting de sistemas operacionais Windows Server e Linux.</li><li>Conhecimento de processos, serviços, permissões, logs, políticas de segurança, gerenciamento de recursos e mecanismos de autenticação.</li><li>Conhecimento de redes e protocolos, incluindo TCP/IP, DNS, HTTP/HTTPS e TLS.</li><li>Conhecimento de virtualização, storage, alta disponibilidade, backup e recuperação de ambientes.</li><li>Experiência com ambientes Cloud, modelos IaaS e PaaS e conceitos de responsabilidade compartilhada.</li><li>Capacidade de diagnosticar problemas complexos de infraestrutura, conectividade, performance e disponibilidade.</li><li>Administração de soluções de segurança em ambientes com milhares de servidores.</li></ul><ul><li>Conhecimento de Active Directory, LDAP, AAA, MFA, RBAC e gerenciamento de identidades e acessos.</li><li>Conhecimento de certificados digitais, PKI, criptografia e mecanismos de autenticação.</li><li>Familiaridade com protocolos de autenticação e federação de identidades.</li></ul><ul><li>Experiência prática no desenvolvimento de scripts e automações utilizando PowerShell, Python ou Bash.</li><li>Experiência com APIs REST, JSON e integração entre sistemas.</li><li>Conhecimento de Git, versionamento de código e boas práticas de desenvolvimento de automações.</li><li>Experiência com ferramentas de monitoramento e observabilidade, como Grafana, Zabbix ou equivalentes.</li><li>Uso do n8n e desenvolvimento de agentes de inteligência artificial.</li><li>Capacidade de analisar logs, métricas e eventos para diagnóstico de problemas e identificação de anomalias.</li><li>Familiaridade com inteligência artificial generativa aplicada a atividades técnicas, considerando seus riscos e limitações.</li></ul>Governança e operações<ul><li>Experiência em gestão de incidentes, problemas, mudanças e análise de causa raiz.</li><li>Experiência no planejamento de implantações, atualizações e mudanças críticas em ambientes produtivos.</li><li>Conhecimento de metodologias de testes, validação, contingência e rollback.</li><li>Conhecimento de frameworks e boas práticas de segurança, como CIS Controls, CIS Benchmarks, NIST, ISO 27001 e MITRE ATT&amp;CK.</li><li>Inglês avançado para leitura de documentação, escrita e condução de discussões técnicas com fabricantes internacionais.</li></ul>COMPETÊNCIAS COMPORTAMENTAIS<ul><li>Elevada capacidade analítica e pensamento crítico.</li><li>Autonomia técnica e capacidade de tomada de decisão.</li><li>Senso de responsabilidade e comprometimento com os resultados.</li><li>Perfil investigativo, proativo e orientado à resolução definitiva de problemas.</li><li>Capacidade de antecipar riscos e avaliar impactos técnicos e operacionais.</li><li>Visão sistêmica da infraestrutura e das necessidades do negócio.</li><li>Liderança técnica e capacidade de influenciar decisões.</li><li>Capacidade de conduzir problemas complexos de forma estruturada.</li><li>Planejamento, organização e capacidade de priorização.</li><li>Comunicação clara, objetiva e adequada a diferentes públicos.</li><li>Capacidade de atuar sob pressão em situações críticas.</li><li>Habilidade para compartilhar conhecimento e desenvolver tecnicamente outros profissionais.</li><li>Trabalho colaborativo com equipes multidisciplinares.</li><li>Perfil autodidata, inovador e orientado à melhoria contínua.</li><li>Capacidade de adaptação a mudanças de cenário e prioridades.</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13391/cyber-analista-de-seguranca-da-informacao-senior-secops-servidores?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[228296]]></companyId>
-    <city><![CDATA[São Paulo]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Remote]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[564a7414-5280-445e-9dbf-3d473d19c83c]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[564a7414-5280-445e-9dbf-3d473d19c83c]]></partnerRequisitionId>
-    <company><![CDATA[TOTVS]]></company>
-    <title><![CDATA[[Cyber] Analista em Segurança de Aplicações Pleno - AppSec | Corporativo (Remoto)]]></title>
-    <posterEmail><![CDATA[renata.cardozo@totvs.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Buscamos um Analista de Security By Design para atuar de forma estratégica e operacional na gestão de vulnerabilidades em aplicações, na análise de reportes externos (Bug Bounty / divulgação responsável) e na comunicação de riscos de Security by Design, apoiando os times de produto na prevenção de incidentes e no desenvolvimento seguro das soluções TOTVS.<br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />O QUE VOCÊ VAI FAZER:<br /><ul><li>Gestão de Vulnerabilidades em Aplicações: Priorizar, acompanhar e assegurar a remediação de vulnerabilidades identificadas em sistemas e aplicações, trabalhando em parceria próxima com os times de desenvolvimento e produto.</li><li>Divulgação Responsável e Bug Bounty: Analisar, validar (triagem) e classificar reportes de vulnerabilidades enviados por pesquisadores externos e programas de Bug Bounty, conduzindo o fluxo de divulgação responsável até a correção.</li><li>Comunicados de Riscos (Security by Design): Elaborar e disseminar comunicados técnicos e executivos sobre riscos de segurança, alertas de vulnerabilidades críticas e recomendações preventivas para as squads de produto.</li><li>Governança e Indicadores: Manter registros atualizados do ciclo de vida das vulnerabilidades nos processos estabelecidos e gerar indicadores (KPIs) para acompanhar a evolução da maturidade e do SLA de correção</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><b>O QUE ESPERAMOS DE VOCÊ:</b><b><br /></b><ul><li>Formação: Ensino Superior completo ou em andamento nas áreas de Tecnologia da Informação, Segurança da Informação ou correlatas.</li><li>Experiência: Vivência consolidada na área de Segurança da Informação, com experiência prática em segurança de aplicações (AppSec), gestão de vulnerabilidades em software e atuação junto a times de desenvolvimento.</li><li>Processos de gestão de vulnerabilidades em aplicações (triagem, classificação de severidade/CVSS, acompanhamento de SLA e validação de correção).</li><li>Análise e resposta a programas de Bug Bounty e processos de Divulgação Responsável (CVD).</li><li>Conceitos de Security by Design, Privacy by Design e ciclo de vida de desenvolvimento seguro (SSDLC).</li><li>Familiaridade com ferramentas de análise de segurança de código e aplicações (SAST, DAST, SCA ou IAST) e vulnerabilidades web/API (OWASP Top 10).</li><li>Noções de arquitetura e design de soluções em nuvem e ambientes corporativos.</li><li>Conhecimento em automação de fluxos e integração de ferramentas (APIs, scripts ou plataformas low-code/no-code) e uso aplicado de IA generativa/agentes para produtividade em AppSec. </li><li>Idiomas: Inglês técnico (leitura e escrita para análise de reportes de pesquisadores, documentações de CVEs e comunicados).</li></ul><br /><br /><b>Benefícios</b><br /><br /><b>Saúde &amp; Bem-Estar:</b><br /><ul><li>Plano médico e odontológico;<br /></li><li>Atendimento médico online 24/7;<br /></li><li>1 dia off por ano (Reset Day);<br /></li><li>Parceria com academias e apps de saúde (Wellhub);<br /></li><li>Programa de apoio psicológico, financeiro e jurídico.<br /></li></ul><b>Alimentação e Mobilidade:</b><br /><ul><li>Vale-refeição e alimentação;<br /></li><li>Vale-transporte e fretado em estações do metrô de SP (Santana e Barra Funda);<br /></li><li>Bicicletário e vestiário no escritório de SP.<br /></li></ul><b>Desenvolvimento e capacitação contínua:</b><br /><ul><li>Programas e trilhas internas de aprendizagem;<br /></li><li>Universidade Corporativa;<br /></li><li>Ciclos de avaliação de desenvolvimento e performance.<br /></li></ul><b>Família:</b><br /><ul><li>Extensão de parte dos benefícios para dependentes legais (plano médico, plano odontológico e Wellhub);<br /></li><li>Parceria com plano de saúde pet;<br /></li><li>Licença parental expandida;<br /></li><li>Auxílio creche mensal;<br /></li><li>Programa interno de orientação e grupos de apoio;<br /></li><li>Seguro de vida e apoio à família.<br /></li></ul><b>Finanças:</b><br /><ul><li>Participação nos Lucros e Resultados (PLR);<br /></li><li>Previdência privada TOTVS;<br /></li><li>Taxas diferenciadas em empréstimo e financiamento (Itaú);<br /></li><li>Descontos exclusivos em empresas parceiras.<br /></li></ul><br /><ul><li><i>Os benefícios podem variar de acordo com o modelo de trabalho, localidade e elegibilidade.</i></li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vempratotvs/13361/cyber-analista-em-seguranca-de-aplicacoes-pleno-appsec-corporativo-remoto?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[228296]]></companyId>
     <city><![CDATA[São Paulo]]></city>
     <state><![CDATA[São Paulo]]></state>
@@ -16136,26 +16116,6 @@ auditoria externa; </li><li>Proficiência avançada em Microsoft Excel; </li><li
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[6e7a56b2-bc02-4a69-9dac-ab25c77ce648]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[6e7a56b2-bc02-4a69-9dac-ab25c77ce648]]></partnerRequisitionId>
-    <company><![CDATA[Unimarka Distribuidora]]></company>
-    <title><![CDATA[Operador de Logística]]></title>
-    <posterEmail><![CDATA[rh@unimarka.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Você é uma pessoa ativa, gosta de estar sempre em movimento e tem vontade de atuar na área de separação e expedição da Logística? <b>Então essa vaga é para você!</b><br /><br /><b><br /></b><br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Atuar no processo logístico de movimentação das mercadorias;</li><li>Realizar a organização, armazenagem e separação dos pedidos;</li><li>Organizar a avaliar o acondicionamento das mercadorias nos veículos.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Atenção concentrada a detalhes; </li><li>Foco em resultados;</li><li>Iniciativa; </li><li>Responsabilidade e compromisso.</li></ul><br /><br /><b>Benefícios</b><br /><br />Salário compatível com o mercado;<br />Produtividade sobre o desempenho;<br />Ticket alimentação; <br />Participação nos resultados;<br />Plano de saúde e odontológico;<br />️Seguro de vida;<br />Transporte gratuito Colatina e Marilândia;<br />Compra de produtos da empresa com desconto;<br />Educação corporativa;<br />Biblioteca na empresa;<br />☕Café da manhã e da tarde;<br />Material escolar para filhos entre 5 e 10 anos;<br />Kit baby;<br />‍♀️Convênio com o Sesc.<br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/unimarka/1445/operador-de-logistica?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[65466539]]></companyId>
-    <city><![CDATA[Colatina]]></city>
-    <state><![CDATA[Espírito Santo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
     <partnerJobId><![CDATA[396f91f7-d5d4-4684-aebb-13ebaec09b91]]></partnerJobId>
     <partnerRequisitionId><![CDATA[396f91f7-d5d4-4684-aebb-13ebaec09b91]]></partnerRequisitionId>
     <company><![CDATA[Unimarka Distribuidora]]></company>
@@ -17758,6 +17718,26 @@ continuidade nas operações.</li></ul><br /><br /><b>Requisitos e qualificaçõ
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[f5e35fba-edbb-4c16-a6b1-e972639286f7]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[f5e35fba-edbb-4c16-a6b1-e972639286f7]]></partnerRequisitionId>
+    <company><![CDATA[Expresso Nepomuceno]]></company>
+    <title><![CDATA[Ajudante - Varginha MG - Vaga também para PcD]]></title>
+    <posterEmail><![CDATA[cintiacarvalho@expressonepomuceno.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Ajudar nas atividades operacionais da área, auxiliando em todo processo de carga e/ou descarga, recebimento, conferência, armazenagem e organização no depósito. Zelar pela manutenção e limpeza da sua área de trabalho. Cuidar da organização e limpeza dos depósitos e pátios.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Acompanhar o descarregamento, orientando o motorista sobre a área apropriada para estacionar o caminhão, impedindo que o mesmo estacione fora da sequência;</li><li>Conferir a sequência numérica das cargas, a fim de não prejudicar a sequência operacional;</li><li>Apurar a existência de danos ocorridos com a carga, verificando a existência de Kits danificados; durante o trajeto;</li><li>Acompanhar a liberação do caminhão, mediante conferência das respectivas NF´s;</li><li>Acompanhar a montagem da carga, ajudando na amarração dos kits e verificando a existência de eventuais defeitos até a montagem final nos veículos;</li><li>Apurar e posicionar seu gestor sobre eventuais irregularidades na sequência das operações</li><li>Ajudar na abertura dos sideres em dias de chuvas; destravando as fivelas e as catracas;</li><li>Responsabilizar-se pelo atendimento aos aspectos de Saúde Segurança Meio Ambiente e Qualidade (SSMAQ) em suas atividades diárias e garantir o melhor atendimento a seus clientes, internos e externos.</li><li>Realizar outras atividades profissionais correlatas e inerentes ao cargo, conforme orientação e solicitação do superior imediato.</li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Fundamental Completo;</li><li>Experiencia na função.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>️ Vale Alimentação - Receba um auxílio para garantir suas refeições diárias com mais tranquilidade e bem-estar.</li><li> Vale Transporte - Mobilidade sem preocupações, desloque-se com facilidade para o trabalho com a ajuda do nosso vale-transporte.</li><li> Plano de Saúde - Cuide da sua saúde e da sua família com um plano completo, que oferece ampla cobertura em hospitais e clínicas de excelência.</li><li>️ Seguro de Vida - Tranquilidade para você e seus entes queridos com um seguro de vida completo, garantindo proteção em momentos inesperados.</li><li>️‍♂️ WELLHUB: Acesso a diversas academias e centros esportivos para cuidar do corpo e da mente, onde e quando quiser.</li><li>️ SEST/SENAT - Benefícios exclusivos para profissionais do transporte, como serviços de saúde, lazer e capacitação.</li><li> Convênio com Instituições de Ensino - Invista no seu futuro com descontos especiais em cursos de graduação, pós-graduação e especializações.</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/expressonepomuceno/33/ajudante-varginha-mg-vaga-tambem-para-pcd?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[1318467]]></companyId>
+    <city><![CDATA[Varginha]]></city>
+    <state><![CDATA[Minas Gerais]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[c52ff162-070c-4cc6-bc4e-5816ea7f4eda]]></partnerJobId>
     <partnerRequisitionId><![CDATA[c52ff162-070c-4cc6-bc4e-5816ea7f4eda]]></partnerRequisitionId>
     <company><![CDATA[Expresso Nepomuceno]]></company>
@@ -18189,26 +18169,6 @@ Boa comunicação e trabalho em equipe.</li></ul>]]></description>
     <posterEmail><![CDATA[anderson.oliveira@guaraves.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de profissionais dedicados e comprometidos para integrar nossa equipe como Auxiliar de Produção. Se você é uma pessoa proativa, gosta de desafios e busca oportunidades de crescimento profissional, essa vaga é para você! Aqui, você terá a chance de fazer parte de um ambiente dinâmico, colaborativo e repleto de aprendizados. Venha fazer a diferença em nossa equipe, contribuindo para o sucesso de nossos projetos e crescendo junto conosco. Não perca essa oportunidade de fazer parte de um time que valoriza o trabalho em equipe e a busca constante por excelência. Junte-se a nós e venha fazer a diferença!<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Realizar a montagem de produtos de acordo com as especificações da empresa.<br />- Auxiliar na organização e controle do estoque de materiais.<br />- Apoiar nas atividades de produção, seguindo as normas de segurança estabelecidas.<br />- Executar tarefas auxiliares no processo produtivo.<br />- Zelar pela limpeza e organização do ambiente de trabalho.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />- Ensino Fundamental.<br />- Capacidade de trabalho em equipe.<br />- Proatividade e disposição para aprender.<br />- Disponibilidade para atuar em diferentes turnos.<br />- Residir próximo à empresa.<br />]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasguaraves/320/aux-producao-banco-de-talentos?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[6994713]]></companyId>
-    <city><![CDATA[Guarabira]]></city>
-    <state><![CDATA[Paraíba]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[2ab3794f-6585-4195-b9a8-7a99ff348902]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[2ab3794f-6585-4195-b9a8-7a99ff348902]]></partnerRequisitionId>
-    <company><![CDATA[Grupo Guaraves]]></company>
-    <title><![CDATA[Encarregado de Refeitório]]></title>
-    <posterEmail><![CDATA[anderson.oliveira@guaraves.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Acompanhar a equipe do refeitório de forma a garantir a produção de refeições, com foco<br />na qualidade e atendimento aos comensais, controlando a reposição e abastecimento de<br />alimentos, acompanhando os recursos financeiros do restaurante.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Elaborar o cardápio diário, composto por desjejum, almoço, jantar e ceia.</li><li>Treinar a equipe nos programas de BPF e Manipulação de alimentos.</li><li>Monitorar e realizar pedidos de insumos para o preparo das refeições.</li><li>Controlar as sobras diárias.</li><li>Promover programas de alimentação saudável aos funcionários.</li><li>Realizar pesquisas de satisfação com os clientes internos.</li><li>Realizar controle de entradas de insumos.</li><li>Acompanhar a fiscalização realizada por órgão fiscalizador, quando necessário.</li><li>Controlar planilhas de temperaturas de alimentos e equipamentos.</li><li>Controlar as Prenotas de entradas de insumos e utensílios.</li><li>Criar, implementar e controlar as MBPF e POP’S do setor.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Superior completo em Nutrição; Registro ativo no CRN.</li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasguaraves/197/encarregado-de-refeitorio?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[6994713]]></companyId>
     <city><![CDATA[Guarabira]]></city>
     <state><![CDATA[Paraíba]]></state>
@@ -37725,13 +37685,13 @@ garantindo qualidade e segurança em todas as etapas do trabalho.<b></b><strong>
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[ac759080-ac3d-408b-b6dc-186330772197]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[ac759080-ac3d-408b-b6dc-186330772197]]></partnerRequisitionId>
+    <partnerJobId><![CDATA[deae4883-8c27-4a4e-acb6-2307aa6872bc]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[deae4883-8c27-4a4e-acb6-2307aa6872bc]]></partnerRequisitionId>
     <company><![CDATA[Shineray do Brasil]]></company>
-    <title><![CDATA[Operador I]]></title>
+    <title><![CDATA[Jovem Aprendiz]]></title>
     <posterEmail><![CDATA[jamilysousa@grupobci.rec.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de talentos apaixonados e comprometidos para se juntarem à nossa equipe em um ambiente dinâmico e colaborativo. Se você é uma pessoa proativa, com desejo de contribuir para um time que valoriza a inovação e a excelência, esta é a sua chance! Ao integrar nossa equipe, você terá a chance de fazer parte de projetos impactantes e de trabalhar com profissionais altamente qualificados. Venha fazer a diferença e crescer conosco! Candidate-se e dê o próximo passo na sua trajetória profissional!<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Executar processo de montagem e desmontagem de motocicletas;<br />- Operar esteiras de desembalagem de motocicletas;<br />- Inventariar peças sobressalentes (excedentes) na Linha de Montagem e setor de Abastecimento de Materiais;<br />- Conferir insumos abastecidos na linha de montagem;<br />- Executar atividades descritas nas instruções de trabalho, lendo e interpretando desenhos seguindo normas de qualidade e segurança;<br />- Garantir uma eficaz comunicação com seus gestores imediatos, informando quaisquer problemas na linha de montagem;<br /> - Zelar pela qualidade dos produtos operacionalizados de acordo com os padrões de controle, bem como pelos equipamentos à sua disposição; <br />- Executar outras atividades correlatas ao seu campo de atuação.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />- Ensino médio ou técnico completo; <br />- Conhecimento na área mecânica ou produção (diferencial); <br />- Habilidades com trabalho em equipe, capacidade para aprender, organização, proatividade e dinamismo. <br /><br /><br /><b>Benefícios</b><br /><br />- Plano de Saúde; <br />- Plano Odontológico; <br />- Refeitório no local;<br />- Seguro de Vida; <br />- Vale Transporte ou Auxílio Combustível.<br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagashineraydobrasil/223/operador-i?applicationSource=0]]></applyUrl>
+    <description><![CDATA[<b>Descrição</b><br /><br />Se você está em busca de uma oportunidade que ofereça um ambiente dinâmico e a chance de fazer parte de uma equipe comprometida com a excelência, temos a vaga ideal para você! Aqui, promovemos um espaço onde todos têm a chance de se desenvolver, aprender e crescer profissionalmente. Valorizamos a dedicação e o entusiasmo, proporcionando um suporte contínuo para que cada colaborador possa brilhar. Ao se juntar a nós, você estará contribuindo para um processo produtivo que é essencial para o nosso sucesso. Se você é uma pessoa motivada e disposta a contribuir, venha conhecer um pouco mais sobre nós e descubra como pode fazer a diferença. Estamos ansiosos para receber seu contato e iniciar essa jornada juntos!<br /><br /><b>Responsabilidades e atribuições</b><br /><br />-<br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Médio completo</li><li>Ter entre 18 a 22 anos</li><li>Ter disponibilidade de horário para atuar 4h diárias.</li><li>Ser a primeira oportunidade como jovem aprendiz</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Refeitório no local; </li><li>Seguro de Vida; </li><li>Vale Transporte ou Auxílio Combustível. </li></ul><br /><br /><br /><br /><br /><br /><br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagashineraydobrasil/222/jovem-aprendiz?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[82658351]]></companyId>
     <city><![CDATA[Cabo de Santo Agostinho]]></city>
     <state><![CDATA[Pernambuco]]></state>
@@ -37745,13 +37705,13 @@ garantindo qualidade e segurança em todas as etapas do trabalho.<b></b><strong>
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
-    <partnerJobId><![CDATA[deae4883-8c27-4a4e-acb6-2307aa6872bc]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[deae4883-8c27-4a4e-acb6-2307aa6872bc]]></partnerRequisitionId>
+    <partnerJobId><![CDATA[14ca9f2c-5601-4511-aecd-5a6a01a2c3a1]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[14ca9f2c-5601-4511-aecd-5a6a01a2c3a1]]></partnerRequisitionId>
     <company><![CDATA[Shineray do Brasil]]></company>
-    <title><![CDATA[Jovem Aprendiz]]></title>
+    <title><![CDATA[Separador]]></title>
     <posterEmail><![CDATA[jamilysousa@grupobci.rec.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Se você está em busca de uma oportunidade que ofereça um ambiente dinâmico e a chance de fazer parte de uma equipe comprometida com a excelência, temos a vaga ideal para você! Aqui, promovemos um espaço onde todos têm a chance de se desenvolver, aprender e crescer profissionalmente. Valorizamos a dedicação e o entusiasmo, proporcionando um suporte contínuo para que cada colaborador possa brilhar. Ao se juntar a nós, você estará contribuindo para um processo produtivo que é essencial para o nosso sucesso. Se você é uma pessoa motivada e disposta a contribuir, venha conhecer um pouco mais sobre nós e descubra como pode fazer a diferença. Estamos ansiosos para receber seu contato e iniciar essa jornada juntos!<br /><br /><b>Responsabilidades e atribuições</b><br /><br />-<br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Médio completo</li><li>Ter entre 18 a 22 anos</li><li>Ter disponibilidade de horário para atuar 4h diárias.</li><li>Ser a primeira oportunidade como jovem aprendiz</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Refeitório no local; </li><li>Seguro de Vida; </li><li>Vale Transporte ou Auxílio Combustível. </li></ul><br /><br /><br /><br /><br /><br /><br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagashineraydobrasil/222/jovem-aprendiz?applicationSource=0]]></applyUrl>
+    <description><![CDATA[<b>Descrição</b><br /><br />Você é organizado, ágil e proativo? Temos uma oportunidade perfeita para você! Estamos em busca de profissionais para integrar nossa equipe como Separador, contribuindo para a eficiência e organização do nosso setor de peças. Se você é comprometido com a qualidade do trabalho, gosta de trabalhar em equipe e busca por um ambiente dinâmico, essa é a sua chance de fazer parte de uma empresa que valoriza e reconhece o talento de seus colaboradores. Venha crescer conosco e desenvolver sua carreira em um ambiente desafiador e repleto de oportunidades. Junte-se a nós e faça a diferença!<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Separar os produtos de acordo com os pedidos de compras recebidos; <br />- Realizar conferência dos produtos separados para evitar erros de entrega; <br />- Disponibilizar os pedidos separados para expedição; <br />- Zelar pelo cumprimento das normas de segurança e utilização de EPIs, bem como pela organização, limpeza e arrumação do ambiente de trabalho; <br />- Zelar pela qualidade dos produtos processados de acordo com os padrões de controle; <br />- Executar outras atividades correlatas em seu campo de atuação.<br /><br /><b>Requisitos e qualificações</b><br /><br />- Ensino médio completo;<br />- Possuir experiência com coletor de dados será um diferencial; <br /> - Capacidade de organização e atenção aos detalhes;<br /> - Agilidade e habilidade para trabalhar em equipe. <br /><br /><br /><b>Benefícios</b><br /><br />- Plano de Saúde; <br />- Plano Odontológico; <br />- Refeitório no local; <br />- Seguro de Vida; <br />- Vale Transporte ou Auxílio Combustível. <br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagashineraydobrasil/218/separador?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[82658351]]></companyId>
     <city><![CDATA[Cabo de Santo Agostinho]]></city>
     <state><![CDATA[Pernambuco]]></state>
@@ -49693,6 +49653,26 @@ a sistemas de esgotamento sanitário e investimentos da PPP Espírito Santo Sane
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasgsinima/698/operador-a-de-eta-ete-saa-e-ses?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[36870042]]></companyId>
     <city><![CDATA[Paraibuna]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[18d29686-aee2-447d-9ec4-0668ec048a6d]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[18d29686-aee2-447d-9ec4-0668ec048a6d]]></partnerRequisitionId>
+    <company><![CDATA[GS Inima Brasil]]></company>
+    <title><![CDATA[Auxiliar de Limpeza]]></title>
+    <posterEmail><![CDATA[ricardo.jovenato@gsinima.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />❇️Executar atividades de limpeza, higienização, conservação e organização dos ambientes internos e externos da empresa, contribuindo para manter espaços limpos, seguros e agradáveis para colaboradores, visitantes e demais pessoas que utilizam nossas instalações. Atuar na limpeza de salas, sanitários, áreas comuns e demais dependências, realizando a coleta de resíduos, reposição de materiais de higiene e conservação dos equipamentos utilizados. Preparar e servir café, além de organizar e higienizar os espaços destinados ao consumo de bebidas, contribuindo para o acolhimento e bem-estar das pessoas no ambiente de trabalho. Seguir os procedimentos de segurança, higiene e sustentabilidade, utilizando corretamente os produtos e equipamentos de limpeza e contribuindo para a conservação das instalações.<br /><br />⏱️ <b>Horário: </b>De segunda a sexta-feira, das 06h00 às 15h54, com 1h30 de intervalo para refeição e descanso.<b><br /></b><br />️ <b>Vale Alimentação / Refeição</b> – apoio para suas refeições diárias;<br /> <b>Cesta de Natal </b>– um carinho especial no fim do ano;<br /> <b>Plano de Saúde</b> – cuidado completo para você;<br /> <b>Plano Odontológico</b> – saúde bucal sempre em dia;<br />️ <b>Seguro de Vida sem custo</b> – proteção para você e sua família;<br /> <b>Vale Transporte</b> – facilidade no deslocamento diário;<br /> <b>Auxílio Medicamento</b> – suporte financeiro para tratamentos e prescrições;<br />️ <b>Wellhub</b> – acesso a academias e atividades físicas;<br /> <b>Pluxee Cuida</b> – apoio psicológico, social, nutricional e consultorias jurídica e financeira;<br /> <b>Previdência Privada </b>– com 100% de contribuição no aporte da empresa;<br /> <b>Participação nos Lucros e Resultados (PLR)</b> – reconhecimento pelo seu desempenho.<br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Executar a limpeza, higienização e conservação de ambientes internos e externos, seguindo as rotinas e os procedimentos estabelecidos pela empresa;</li><li>Realizar a limpeza de salas administrativas, salas de reunião, recepções, corredores, áreas de circulação e espaços de convivência;</li><li>Higienizar sanitários, lavatórios, vestiários e demais instalações de uso coletivo, utilizando produtos e materiais adequados;</li><li>Limpar pisos, paredes laváveis, portas, janelas acessíveis, divisórias, mobiliários e superfícies, respeitando as características de cada material;</li><li>Executar atividades de varrição, lavagem, remoção de poeira e limpeza úmida ou seca, conforme a necessidade dos ambientes;</li><li>Preparar café e outras bebidas simples disponibilizadas pela empresa, seguindo as orientações internas e as boas práticas de higiene;</li><li>Organizar, limpar e conservar os espaços destinados ao preparo e consumo de café, incluindo utensílios, bancadas, cafeteiras e demais equipamentos de uso cotidiano;</li><li>Repor café, açúcar, adoçante, copos e demais materiais de consumo, comunicando ao responsável eventuais necessidades de abastecimento;</li><li>Recolher, separar e acondicionar resíduos comuns e recicláveis, encaminhando-os aos pontos de armazenamento definidos pela empresa;</li><li>Repor materiais de higiene, como papel higiênico, papel-toalha, sabonete e outros itens necessários à utilização dos ambientes;</li><li>Utilizar corretamente produtos saneantes, utensílios e equipamentos de limpeza, respeitando as orientações de uso, diluição e armazenamento;</li><li>Organizar, higienizar e conservar os materiais, equipamentos e espaços destinados ao armazenamento dos produtos de limpeza;</li><li>Apoiar a organização e preparação dos ambientes utilizados para reuniões, treinamentos e outras atividades corporativas;</li><li>Realizar a limpeza e conservação de calçadas, acessos e áreas externas autorizadas, respeitando os limites de segurança estabelecidos;</li><li>Sinalizar áreas em processo de limpeza e utilizar os equipamentos de proteção individual aplicáveis, contribuindo para a prevenção de acidentes;</li><li>Identificar e comunicar à liderança necessidades de manutenção, reposição de materiais, danos aparentes e condições inadequadas de conservação;</li><li>Cumprir os procedimentos de segurança, saúde ocupacional, coleta seletiva, uso racional de recursos e boas práticas ambientais, conforme as diretrizes do Sistema de Gestão Integrada.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br />*️⃣ Ensino Fundamental Completo (Ensino Médio será considerado um diferencial);<br />*️⃣ CNH e veículo próprio serão considerados diferenciais, devido à localização da empresa e à disponibilidade limitada de transporte público.<br />*️⃣ Conhecimentos básicos de limpeza, higienização e conservação de ambientes;<br />*️⃣ Conhecimento sobre utilização de produtos e materiais de limpeza, incluindo cuidados com manuseio, diluição e armazenamento;<br />*️⃣ Conhecimentos básicos de higienização de sanitários, pisos, mobiliários e áreas de uso coletivo;<br />*️⃣ Noções de coleta, separação e descarte adequado de resíduos;<br />*️⃣ Conhecimentos básicos de higiene e segurança na execução de atividades de limpeza;<br />*️⃣ Disponibilidade para realizar atividades de limpeza, conservação, organização de ambientes e preparo de café;<br />*️⃣ Capacidade de seguir orientações, procedimentos operacionais e rotinas de trabalho;<br />*️⃣ Organização, atenção aos detalhes e cuidado com materiais, equipamentos e instalações.<br /><br /><br /><b>Benefícios</b><br /><br /> Vale Alimentação / Refeição;<br /> Cesta de Natal;<br /> Plano de Saúde;<br /> Plano Odontológico;<br /> Seguro de Vida sem custo;<br /> Vale Transporte;<br /> Auxílio Medicamento;<br /> Wellhub;<br /> Pluxee Cuida;<br /> Previdência Privada;<br /> Participação nos Lucros e Resultados (PLR).<br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasgsinima/729/auxiliar-de-limpeza?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[36870042]]></companyId>
+    <city><![CDATA[Ribeirão Preto]]></city>
     <state><![CDATA[São Paulo]]></state>
     <country><![CDATA[Brasil]]></country>
     <salaries>
@@ -64423,6 +64403,102 @@ procedimentos de limpeza específicos quando exigido.<br /><br /><b>Requisitos e
           <amount><![CDATA[1680.00]]></amount>
           <currencyCode>BRL</currencyCode>
         </lowEnd>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[9ab4ace6-f8fc-4008-b1da-52b3f824fc4a]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[9ab4ace6-f8fc-4008-b1da-52b3f824fc4a]]></partnerRequisitionId>
+    <company><![CDATA[Rede Reis de Supermercados]]></company>
+    <title><![CDATA[AUXILIAR DE AÇOUGUE OU PADARIA - LOJA 11 SÃO JOÃO – CATALÃO/GO.]]></title>
+    <posterEmail><![CDATA[solange.rh@supreis.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><b>É responsável
+por apoiar nas atividades operacionais do setor de açougue ou panificação, incluindo
+preparação,  embalagem e organização dos produtos. Atua
+seguindo as orientações da liderança, garantindo a higiene,
+qualidade dos itens produzidos e o bom atendimento ao cliente.</b><br /><br /><b>Responsabilidades e atribuições</b><br /><br />·        
+Auxiliar na produção conforme receitas e
+orientações. ·        
+Apoiar no preparo e finalização de produtos. <br />·        
+Embalar, etiquetar e
+organizar os produtos nas vitrines e gôndolas. <br />·        
+Manter o ambiente de
+trabalho limpo, higienizado e organizado conforme normas sanitárias. <br />·        
+Apoiar o atendimento ao
+cliente no balcão quando necessário. <br />·        
+Controlar a validade e a
+apresentação dos produtos expostos. <br />·        
+Auxiliar na reposição de
+ingredientes e materiais de produção. <br />·        
+Cumprir os padrões de
+segurança alimentar, uso de EPIs e boas práticas de manipulação. <br />·        
+Zelar pela guarda,
+conservação, limpeza e segurança dos equipamentos, instrumentos e utensílios
+peculiares ao trabalho, bem como dos locais. sua integridade física e de
+todos os colaboradores.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino fundamental completo ou cursando ensino médio;</li><li>Experiência prévia em funções similares;</li><li>Capacidade de multitarefa e organização;</li><li>Iniciativa, ética e disponibilidade de horário.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Uniodonto;  </li><li>Vale-alimentação;</li><li>Convênio com Universidades;  </li><li>Prêmio Assiduidade e </li><li>SESC</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasredereis/205/auxiliar-de-acougue-ou-padaria-loja-11-sao-joao-catalao-go?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[64786094]]></companyId>
+    <city><![CDATA[Catalão]]></city>
+    <state><![CDATA[Goiás]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[ac95d480-e4b5-4440-93cc-270e01e19f16]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[ac95d480-e4b5-4440-93cc-270e01e19f16]]></partnerRequisitionId>
+    <company><![CDATA[Rede Reis de Supermercados]]></company>
+    <title><![CDATA[SERVIÇOS GERAIS - LOJA 11 SÃO JOÃO – CATALÃO/GO.]]></title>
+    <posterEmail><![CDATA[solange.rh@supreis.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br /><b>Responsável por
+executar atividades diversas de limpeza, conservação, organização e apoio
+operacional nos ambientes internos e externos da empresa. Atua em colaboração
+com outros setores para garantir condições adequadas de higiene, segurança e
+funcionalidade do local de trabalho.</b><br /><br /><b>Responsabilidades e atribuições</b><br /><br />·  Realizar a limpeza e
+conservação de salas, escritórios, banheiros, áreas comuns, corredores, pátios
+e dependências da empresa;
+
+·      Efetuar coleta de lixo,
+separação de recicláveis e descarte adequado de resíduos conforme normas
+internas e ambientais; 
+
+·       Repor materiais de higiene
+(sabonetes, papel higiênico, papel toalha, etc.);
+
+·     Apoiar a organização de
+ambientes, movimentação de móveis e montagem de salas ou espaços conforme a
+necessidade do local;
+
+·      Executar pequenos reparos
+ou comunicar a necessidade de manutenção predial (lâmpadas, vazamentos, entre
+outros);
+
+·        
+Manter os equipamentos de
+limpeza em boas condições de uso e zelar pela sua guarda;
+
+·        
+Apoiar em eventos internos
+ou mudanças de layout;
+
+·        
+Cumprir as normas de
+segurança, uso de EPIs e procedimentos de limpeza específicos quando exigido.<br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino fundamental completo ou cursando ensino médio;</li><li>Experiência prévia em funções similares é desejável;</li><li>Capacidade de multitarefa e organização;</li><li>Iniciativa, ética e disponibilidade de horário.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Uniodonto;  </li><li>Vale-alimentação;  </li><li>Convênio com Universidades;  </li><li>Prêmio Assiduidade e </li><li>SESC</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasredereis/204/servicos-gerais-loja-11-sao-joao-catalao-go?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[64786094]]></companyId>
+    <city><![CDATA[Catalão]]></city>
+    <state><![CDATA[Goiás]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
         <period><![CDATA[MONTHLY]]></period>
         <type><![CDATA[BASE_SALARY]]></type>
       </salary>
@@ -81134,26 +81210,6 @@ familiares e alunos nas questões pedagógicas.<br /><br /><b>Responsabilidades 
       </salary>
     </salaries>
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[ab66258f-43cc-46ea-97f3-9e2a2d2f90cc]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[ab66258f-43cc-46ea-97f3-9e2a2d2f90cc]]></partnerRequisitionId>
-    <company><![CDATA[TRATON Financial Services Brasil]]></company>
-    <title><![CDATA[Advogado(a)]]></title>
-    <posterEmail><![CDATA[jennifer.amaral@tratonfs.com]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Responsável pelo núcleo comercial e de contratos da TRATON Financial Services Brasil, assegurando o adequado suporte jurídico às atividades e operações das áreas internas do Banco TRATON Brasil S.A. e da TFS Serviços, bem como, pontualmente, dar suporte às demais empresas do grupo de Financial Services vinculadas à marca Volkswagen Truck &amp; Bus em outros mercados, com o objetivo de mitigar riscos legais, regulatórios e contratuais, garantir a conformidade com a legislação e regulamentação aplicáveis e contribuir para a tomada de decisões e o atingimento dos objetivos estratégicos da TRATON Financial Services Brasil e do grupo TRATON. <br /><br /><br /><br /><br /><b>Responsabilidades e atribuições</b><br /><br />OPERAÇÕES, PRODUTOS E SOLUÇÕES FINANCEIRAS<br /><br /><br />Prestar o suporte jurídico à estruturação, implementação e evolução das operações, produtos e soluções financeiras e não financeiras relacionadas às atividades do Banco e ao ecossistema da marca, incluindo operações de Tesouraria e Funding, produtos de financiamento e demais soluções vinculadas ao modelo de banco cativo.<br /><br /><br />Assegurar a adequada estruturação e revisão dos instrumentos jurídicos aplicáveis, avaliando aspectos legais, regulatórios, contratuais e consumeristas, bem como participar de projetos estratégicos, lançamento de novos produtos e iniciativas de diversificação de funding, conciliando segurança jurídica, requisitos regulatórios e objetivos do negócio.<br /><br /><br />CONTRATOS COMERCIAIS <br /><br /><br />Liderar e coordenar a análise, elaboração e negociação de contratos comerciais relevantes, prestando assessoria jurídica às diferentes áreas do Banco, incluindo Compras, Tecnologia da Informação e áreas de negócio, com foco na adequada alocação de responsabilidades, mitigação de riscos e proteção dos interesses da organização, definindo quais atividades são caracterizadas Outsourcing atuando preventivamente para evitar litígios jurídicos.<br /><br /><br />GARANTIAS<br /><br /><br />Assegurar o suporte jurídico à definição, estruturação e revisão dos instrumentos de garantia utilizados nas operações financeiras do Banco, participando da definição de políticas, modelos contratuais e processos relacionados à constituição, manutenção, execução e liberação de garantias, em conjunto com as áreas responsáveis.<br /><br /><br />SOCIETÁRIO E GOVERNANÇA<br /><br /><br />Coordenar os assuntos societários e jurídicos relacionados à governança do Banco e das demais empresas sob responsabilidade da área, incluindo elaboração e formalização de atos societários, manutenção dos livros e registros aplicáveis e realização dos registros perante os órgãos e autoridades competentes, assegurando sua regularidade e tempestividade.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Formação em Direto</li><li>Experiência em Direito Bancário, Societário, Empresarial e Contratual e regulamentação aplicável a instituições financeiras</li><li>Conhecimento do modelo de negócio de bancos cativos e de seus principais produtos e operações financeiras, é diferencial</li><li>Governança corporativa e suporte jurídico à Alta Administração</li><li>Estruturação e negociação de contratos, operações e projetos estratégicos</li><li>Gestão de assessores jurídicos e escritórios externos</li><li>Atuação jurídica em ambiente corporativo internacional e multicultural</li><li>Inglês avançado</li></ul><br /><br /><br /><br /><br /><br /><br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>VR e VA</li><li>Auxílio Mobilidade</li><li>Auxílio home office</li><li>Plano médico e odontológico</li><li>Previdência Privada</li><li>Seguro de vida</li><li>PLR</li><li>Wellhub/Totalpass</li><li>Dayoff aniversário</li><li>Frutas no café da manhã</li><li>Trabalho híbrido </li></ul>]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/tratonfsbrasil/24/advogado-a?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[107919700]]></companyId>
-    <city><![CDATA[São Paulo]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[Hybrid]]></workplaceTypes>
   </job>
   <job>
     <partnerJobId><![CDATA[78346a01-0136-4a95-8661-3d75ab055d0c]]></partnerJobId>
@@ -98240,6 +98296,26 @@ Conhecimento das NR 20, NR 23, NR 30, NR 33 e NR 35</li></ul><br /><br /><b>Bene
     <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
   </job>
   <job>
+    <partnerJobId><![CDATA[aef52b1f-3dd4-4234-b5e1-4ec09a432037]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[aef52b1f-3dd4-4234-b5e1-4ec09a432037]]></partnerRequisitionId>
+    <company><![CDATA[Monfredini Transportes]]></company>
+    <title><![CDATA[Auxiliar Logístico]]></title>
+    <posterEmail><![CDATA[maria.sjulia@monfredinitransportes.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Prestar suporte às operações de transporte, auxiliando no planejamento, acompanhamento e controle das viagens, garantindo a eficiência operacional, o cumprimento dos prazos e a qualidade no atendimento aos clientes e motoristas.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Apoiar a programação e o acompanhamento das coletas e entregas.</li><li>Realizar o cadastro e atualização de informações em sistemas de transporte (TMS).</li><li>Emitir e conferir documentos de transporte, como CT-e, MDF-e e ordens de coleta, quando aplicável.</li><li>Acompanhar o rastreamento de veículos e prestar suporte durante as viagens.</li><li>Manter contato com motoristas para alinhamento de rotas, horários e ocorrências.</li><li>Registrar e acompanhar ocorrências operacionais, reportando desvios à equipe responsável.</li><li>Auxiliar na roteirização e no planejamento das operações de transporte.</li><li>Apoiar o controle da jornada dos motoristas e o cumprimento dos horários de carregamento e entrega.</li><li>Atender clientes internos e externos, fornecendo informações sobre o status das operações.</li><li>Elaborar e atualizar controles, indicadores e relatórios operacionais.</li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Médio completo.</li><li>Desejável estar cursando Ensino Superior ou Técnico em Logística, Administração ou áreas correlatas.</li><li>Conhecimento básico do Pacote Office, principalmente Excel.</li><li>Desejável experiência em transportadoras ou operações de transporte.</li><li>Perfil proativo.</li><li><b>Disponibilidade para trabalhar em turno e escala 12x36.</b></li></ul><br /><br /><br /><b>Benefícios</b><br /><br /> PLR duas vezes ao ano Plano de saúde e odontológico<br /> TotalPass<br /> Vale-refeição<br /> Vale-transporte<br /> Seguro de vida<br /> Plano de encarreiramento<br />]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasmonfredini/38/auxiliar-logistico?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[97839514]]></companyId>
+    <city><![CDATA[São José dos Campos]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
     <partnerJobId><![CDATA[36d0457f-f43d-434e-83f9-2a74d83b99d8]]></partnerJobId>
     <partnerRequisitionId><![CDATA[36d0457f-f43d-434e-83f9-2a74d83b99d8]]></partnerRequisitionId>
     <company><![CDATA[Monfredini Transportes]]></company>
@@ -98334,26 +98410,6 @@ Pacote Office intermediário.</li></ul>
           <amount><![CDATA[1800.00]]></amount>
           <currencyCode>BRL</currencyCode>
         </lowEnd>
-        <period><![CDATA[MONTHLY]]></period>
-        <type><![CDATA[BASE_SALARY]]></type>
-      </salary>
-    </salaries>
-    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
-  </job>
-  <job>
-    <partnerJobId><![CDATA[54b01374-82eb-48a6-9ad8-24062d88c2d0]]></partnerJobId>
-    <partnerRequisitionId><![CDATA[54b01374-82eb-48a6-9ad8-24062d88c2d0]]></partnerRequisitionId>
-    <company><![CDATA[Monfredini Transportes]]></company>
-    <title><![CDATA[Auxiliar Logístico]]></title>
-    <posterEmail><![CDATA[ana.texeira@monfredinitransportes.com.br]]></posterEmail>
-    <description><![CDATA[<b>Descrição</b><br /><br />Prestar suporte às operações de transporte, auxiliando no planejamento, acompanhamento e controle das viagens, garantindo a eficiência operacional, o cumprimento dos prazos e a qualidade no atendimento aos clientes e motoristas.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Apoiar a programação e o acompanhamento das coletas e entregas.</li><li>Realizar o cadastro e atualização de informações em sistemas de transporte (TMS).</li><li>Emitir e conferir documentos de transporte, como CT-e, MDF-e e ordens de coleta, quando aplicável.</li><li>Acompanhar o rastreamento de veículos e prestar suporte durante as viagens.</li><li>Manter contato com motoristas para alinhamento de rotas, horários e ocorrências.</li><li>Registrar e acompanhar ocorrências operacionais, reportando desvios à equipe responsável.</li><li>Auxiliar na roteirização e no planejamento das operações de transporte.</li><li>Apoiar o controle da jornada dos motoristas e o cumprimento dos horários de carregamento e entrega.</li><li>Atender clientes internos e externos, fornecendo informações sobre o status das operações.</li><li>Elaborar e atualizar controles, indicadores e relatórios operacionais.</li></ul><br /><br /><br /><b>Requisitos e qualificações</b><br /><br /><ul><li>Ensino Médio completo.</li><li>Desejável estar cursando Ensino Superior ou Técnico em Logística, Administração ou áreas correlatas.</li><li>Conhecimento básico do Pacote Office, principalmente Excel.</li><li>Desejável experiência em transportadoras ou operações de transporte.</li><li><b>Regime de escala 12X36.</b></li></ul><br /><br /><b>Benefícios</b><br /><br /> PLR duas vezes ao ano Plano de saúde e odontológico<br /> TotalPass<br /> Vale-refeição<br /> Vale-transporte<br /> Seguro de vida<br /> Plano de encarreiramento<br />]]></description>
-    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/vagasmonfredini/26/auxiliar-logistico?applicationSource=0]]></applyUrl>
-    <companyId><![CDATA[97839514]]></companyId>
-    <city><![CDATA[São José dos Campos]]></city>
-    <state><![CDATA[São Paulo]]></state>
-    <country><![CDATA[Brasil]]></country>
-    <salaries>
-      <salary>
         <period><![CDATA[MONTHLY]]></period>
         <type><![CDATA[BASE_SALARY]]></type>
       </salary>
@@ -118503,6 +118559,26 @@ inovar continuamente.</li></ul>]]></description>
     <posterEmail><![CDATA[maryna.oliveira@chamfer.com.br]]></posterEmail>
     <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de profissionais motivados e qualificados para se juntarem à nossa equipe em um ambiente dinâmico e colaborativo. Se você é apaixonado pela área de eletromecânica e busca uma oportunidade de crescimento em um setor inovador, essa é a sua chance. Oferecemos um espaço onde a criatividade e o conhecimento são valorizados, além de um ambiente que incentiva o desenvolvimento contínuo e a troca de experiências. Seja parte de um time que trabalha em projetos desafiadores e que se dedica a superar expectativas, enquanto contribui para a eficiência e a evolução de nossos processos. Venha construir uma carreira sólida e fazer a diferença em uma organização que preza pelo talento e pela diversidade. Junte-se a nós e descubra novas possibilidades!<br /><br /><b>Responsabilidades e atribuições</b><br /><br />- Realizar a manutenção preventiva e corretiva em máquinas e equipamentos eletromecânicos.<br /> - Diagnosticar falhas e implementar soluções técnicas para otimizar o funcionamento dos sistemas.<br /> - Executar serviços de montagem e desmontagem de componentes mecânicos e elétricos.<br /> - Interpretar esquemas elétricos e diagramas de controle para identificação de problemas.<br /> - Colaborar com a equipe de manutenção para garantir a segurança durante as atividades.<br /> - Registrar informações sobre manutenções realizadas e acompanhar cronogramas de serviços.<br /> - Contribuir na melhoria contínua dos processos e na implementação de novos procedimentos.<br /> - Garantir a conformidade com normas de segurança, saúde e meio ambiente durante as operações.<br /><br /><br /><b>Requisitos e qualificações</b><br /><br />- Formação técnica em Eletromecânica, Engenharia Elétrica ou áreas afins.<br /> - Experiência anterior comprovada em manutenção eletromecânica.<br /> - Conhecimento em leitura e interpretação de esquemas elétricos e mecânicos.<br /> - Habilidade em utilizar ferramentas manuais e elétricas específicas para manutenção.<br /> - Conhecimento em sistemas pneumáticos e hidráulicos.<br /> - Capacidade de trabalhar em equipe e boa comunicação.<br /> - Disponibilidade para trabalhar em turnos, se necessário.<br /> - Noções de segurança do trabalho.<br /><br /><br /><b>Benefícios</b><br /><br /><ul><li>Vale-transporte</li><li>Vale-alimentação</li><li>Auxílio Farmácia</li><li>Plano odontológico</li><li>Estacionamento</li><li>Participação nos Resultados (PLR)</li><li>Programas de premiações mensal</li></ul>]]></description>
     <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/chamfervagas/11/eletromecanico?applicationSource=0]]></applyUrl>
+    <companyId><![CDATA[24866946]]></companyId>
+    <city><![CDATA[São Paulo]]></city>
+    <state><![CDATA[São Paulo]]></state>
+    <country><![CDATA[Brasil]]></country>
+    <salaries>
+      <salary>
+        <period><![CDATA[MONTHLY]]></period>
+        <type><![CDATA[BASE_SALARY]]></type>
+      </salary>
+    </salaries>
+    <workplaceTypes><![CDATA[On-Site]]></workplaceTypes>
+  </job>
+  <job>
+    <partnerJobId><![CDATA[add1a00c-0a11-40dd-9a2b-b4232de2cc37]]></partnerJobId>
+    <partnerRequisitionId><![CDATA[add1a00c-0a11-40dd-9a2b-b4232de2cc37]]></partnerRequisitionId>
+    <company><![CDATA[CHAMFER]]></company>
+    <title><![CDATA[Analista Comercial - Pós-vendas]]></title>
+    <posterEmail><![CDATA[maryna.oliveira@chamfer.com.br]]></posterEmail>
+    <description><![CDATA[<b>Descrição</b><br /><br />Estamos em busca de um <strong>Analista Comercial </strong>para integrar nosso time! Procuramos alguém com o perfil executor, organizado, comunicativo e com boa capacidade de articulação entre áreas, que goste de trabalhar com múltiplas demandas e tenha foco em garantir uma experiência ágil e eficiente para nossos clientes.<br /><br /><b>Responsabilidades e atribuições</b><br /><br /><ul><li>Realizar o acompanhamento diário da carteira de pedidos, garantindo atualização constante do status.</li><li>Manter clientes e equipe comercial informados sobre produção, prazos e entregas.</li><li>Atuar como elo entre as áreas Comercial, PCP, Logística e Produção, assegurando fluidez nas operações.</li><li>Monitorar lead times, programação e previsões de entrega, antecipando riscos e propondo soluções.</li><li>Apoiar o controle de pedidos críticos e demandas prioritárias do time comercial.</li><li>Acompanhar níveis de estoque de produtos acabados e materiais gráficos.</li><li>Registrar e atualizar informações em ERP e demais sistemas internos.</li><li>Auxiliar na tratativa de ocorrências e na resolução de problemas junto aos clientes.</li><li>Garantir comunicação clara, ágil e assertiva entre todas as áreas envolvidas.</li></ul><br /><br /><b>Requisitos e qualificações</b><br /><br /><br /><ul><li>Experiência prévia em atendimento ao cliente, pós-vendas, SAC ou rotinas administrativas.</li><li>Boa comunicação verbal e escrita.</li><li>Organização e capacidade de lidar com múltiplas demandas simultâneas.</li><li>Conhecimento intermediário em Excel.</li><li>Perfil colaborativo, proatividade e forte senso de prioridade.</li></ul><br /><br /><b>Benefícios</b><br /><br /><ul><li>Vale-transporte</li><li>Vale-alimentação</li><li>Plano odontológico</li><li>Estacionamento</li><li>Participação nos Resultados (PLR)</li><li>programa de Prêmiação mensal</li></ul>]]></description>
+    <applyUrl><![CDATA[https://atracaodetalentos.totvs.app/chamfervagas/9/analista-comercial-pos-vendas?applicationSource=0]]></applyUrl>
     <companyId><![CDATA[24866946]]></companyId>
     <city><![CDATA[São Paulo]]></city>
     <state><![CDATA[São Paulo]]></state>
